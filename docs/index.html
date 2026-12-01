@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#235ddd">
+  <meta name="description" content="每天读懂 GitHub 热门开源项目，发现 AI 应用与效率工具。">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>GitHub 每日热榜</title>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">GITHUB HOT DAILY</p>
+        <h1>每天，发现一点新可能。</h1>
+        <p class="muted">GitHub 每日热榜 · 中文速读与开源灵感</p>
+      </div>
+      <label class="theme">
+        外观
+        <select id="theme" aria-label="外观模式">
+          <option value="auto">跟随系统</option>
+          <option value="light">浅色</option>
+          <option value="dark">深色</option>
+        </select>
+      </label>
+    </header>
+
+    <nav class="tabs" aria-label="榜单">
+      <button type="button" data-tab="overall" aria-pressed="true">全站最火 Top 5</button>
+      <button type="button" data-tab="focus" aria-pressed="false">AI 与效率精选</button>
+      <button type="button" data-tab="favorites" aria-pressed="false">我的收藏</button>
+    </nav>
+
+    <section class="toolbar" aria-label="日期与筛选">
+      <div class="dates">
+        <button type="button" id="previous" aria-label="上一天">←</button>
+        <select id="date" aria-label="历史日期"></select>
+        <button type="button" id="next" aria-label="下一天">→</button>
+      </div>
+      <input id="search" type="search" placeholder="搜索项目、语言、标签或简介" aria-label="搜索项目">
+      <button type="button" id="focus-only" aria-pressed="false">仅看 AI / 效率</button>
+    </section>
+
+    <p id="meta" class="muted"></p>
+    <p id="status" role="status" aria-live="polite">正在加载今日热榜…</p>
+    <section id="cards" aria-label="项目列表"></section>
+
+    <footer>
+      每日北京时间 08:30 启动更新 · 数据来自 GitHub<br>
+      手机浏览器菜单中选择“添加到主屏幕”，随时打开阅读。
+    </footer>
+  </main>
+  <script defer src="app.js"></script>
+</body>
+</html>

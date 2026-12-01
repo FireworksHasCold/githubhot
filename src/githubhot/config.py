@@ -1,0 +1,26 @@
+"""Environment configuration. Secrets are never persisted."""
+import os
+from dataclasses import dataclass
+
+
+@dataclass
+class Config:
+    github_token: str = ''
+    site_url: str = ''
+    wecom_webhook_url: str = ''
+    wxpusher_app_token: str = ''
+    wxpusher_uids: tuple = ()
+    llm_api_base: str = 'https://api.openai.com/v1'
+    llm_api_key: str = ''
+    llm_model: str = 'gpt-4o-mini'
+    disable_auto_translate: bool = False
+
+    @classmethod
+    def from_env(cls):
+        values = {key: os.getenv(key.upper(), '').strip() for key in
+                  ('github_token', 'site_url', 'wecom_webhook_url', 'wxpusher_app_token', 'llm_api_key')}
+        values.update(wxpusher_uids=tuple(x.strip() for x in os.getenv('WXPUSHER_UIDS', '').split(',') if x.strip()),
+                      llm_api_base=os.getenv('LLM_API_BASE', '').strip() or cls.llm_api_base,
+                      llm_model=os.getenv('LLM_MODEL', '').strip() or cls.llm_model,
+                      disable_auto_translate=os.getenv('DISABLE_AUTO_TRANSLATE', '').lower() in ('1', 'true'))
+        return cls(**values)
