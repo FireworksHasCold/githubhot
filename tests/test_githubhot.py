@@ -178,6 +178,7 @@ class NotifyTests(unittest.TestCase):
 
     def test_bark_parsing_payload_and_delivery(self):
         self.assertEqual(parse_bark('https://api.day.app/AbCd12345678/这里改成你自己的推送内容'), ('https://api.day.app/push', 'AbCd12345678'))
+        self.assertEqual(parse_bark('curl "https://api.day.app/AbCd12345678/Test Title/Body"'), ('https://api.day.app/push', 'AbCd12345678'))
         self.assertEqual(parse_bark('AbCd12345678'), ('https://api.day.app/push', 'AbCd12345678'))
         self.assertEqual(parse_bark('https://bark.example.com:8080/MyKey9999/'), ('https://bark.example.com:8080/push', 'MyKey9999'))
         self.assertEqual(parse_bark('not a url'), (None, None))

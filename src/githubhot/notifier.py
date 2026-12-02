@@ -35,7 +35,8 @@ def parse_bark(raw):
         return None, None
     if re.fullmatch(r'[A-Za-z0-9_-]{8,128}', value):
         return 'https://api.day.app/push', value
-    parsed = urlparse(value)
+    match = re.search(r'https?://[^\s"\'<>]+', value)
+    parsed = urlparse(match.group(0) if match else value)
     if parsed.scheme not in ('http', 'https') or not parsed.netloc:
         return None, None
     segments = [seg for seg in parsed.path.split('/') if seg]
