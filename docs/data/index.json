@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-02",
-  "updated_at": "2026-12-02T08:26:33.254687+08:00",
+  "latest_date": "2026-12-03",
+  "updated_at": "2026-12-03T05:51:50.011877+08:00",
   "dates": [
+    {
+      "date": "2026-12-03",
+      "overall_top1": "elementalsouls/Claude-BugHunter",
+      "top1_stars_today": 1593,
+      "focus_in_overall": 5,
+      "file": "daily/2026-12-03.json"
+    },
     {
       "date": "2026-12-02",
       "overall_top1": "elementalsouls/Claude-BugHunter",
