@@ -166,6 +166,8 @@ class NotifyTests(unittest.TestCase):
         self.assertIn('2026-12-01', call.call_args_list[1].args[1]['summary'])
         with patch('githubhot.notifier.post', return_value={'errcode': 1}):
             self.assertEqual(notify(daily(), Config(wecom_webhook_url='x')), {'企业微信': False})
+        with patch('githubhot.notifier.post', return_value={'code': 1000, 'data': [{'code': 1005, 'status': '用户未关注应用'}]}):
+            self.assertEqual(notify(daily(), Config(wxpusher_app_token='t', wxpusher_uids=('u',))), {'WxPusher': False})
 
     def test_dry_run_and_unconfigured(self):
         with patch('githubhot.notifier.post') as post, patch('sys.stdout', new_callable=io.StringIO) as output:

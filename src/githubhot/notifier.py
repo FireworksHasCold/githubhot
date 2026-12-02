@@ -34,6 +34,19 @@ def post(url, payload):
         return json.load(response)
 
 
+def check_response(name, response, key, success):
+    if response.get(key) != success:
+        LOG.warning('%s 推送失败，返回码 %s', name, response.get(key))
+        return False
+    if name == 'WxPusher' and isinstance(response.get('data'), list):
+        failed = [item for item in response['data'] if isinstance(item, dict) and item.get('code') != 1000]
+        if failed:
+            reasons = '；'.join(str(item.get('status') or item.get('code')) for item in failed)
+            LOG.warning('WxPusher 部分或全部接收人投递失败：%s', reasons)
+            return len(failed) < len(response['data'])
+    return True
+
+
 def notify(data, config, dry_run=False):
     message = build_message(data, config.site_url)
     channels = [
@@ -48,8 +61,7 @@ def notify(data, config, dry_run=False):
         if enabled and not dry_run:
             try:
                 response = post(url, payload)
-                results[name] = response.get(key) == success
-                if not results[name]: LOG.warning('%s 推送失败，返回码 %s', name, response.get(key))
+                results[name] = check_response(name, response, key, success)
             except Exception as exc:
                 LOG.warning('%s 推送失败：%s', name, type(exc).__name__)
                 results[name] = False
