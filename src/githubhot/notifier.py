@@ -2,6 +2,7 @@
 import json
 import logging
 import re
+from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
 LOG = logging.getLogger(__name__)
@@ -28,6 +29,36 @@ def build_message(data, site_url=''):
     return message.encode('utf-8')[:4000].decode('utf-8', errors='ignore')
 
 
+def parse_bark(raw):
+    value = (raw or '').strip()
+    if not value:
+        return None, None
+    if re.fullmatch(r'[A-Za-z0-9_-]{8,128}', value):
+        return 'https://api.day.app/push', value
+    parsed = urlparse(value)
+    if parsed.scheme not in ('http', 'https') or not parsed.netloc:
+        return None, None
+    segments = [seg for seg in parsed.path.split('/') if seg]
+    if not segments:
+        return None, None
+    return f'{parsed.scheme}://{parsed.netloc}/push', segments[0]
+
+
+def build_bark_body(data):
+    lines = []
+    for i, item in enumerate(data['overall_top5'], 1):
+        tags = ''.join('[' + c + ']' for c in ('AI 应用', '效率工具') if c in item['categories'])
+        suffix = (' ' + tags) if tags else ''
+        lines.append(f"{i}. {safe_text(item['full_name'], 50)} (+{item['stars_today']:,}){suffix}")
+        lines.append(f"   {safe_text(item['zh_tagline'], 35)}")
+    if data['source'] == 'github_search_fallback':
+        lines.append('注：本日为兜底榜，今日增星未知。')
+    lines.append('点击查看完整中文速读与 AI 精选')
+    body = '\n'.join(lines)
+    # Keep well below APNs 4 KB payload limit.
+    return body.encode('utf-8')[:1500].decode('utf-8', errors='ignore')
+
+
 def post(url, payload):
     with urlopen(Request(url, data=json.dumps(payload).encode('utf-8'),
                          headers={'Content-Type': 'application/json'}), timeout=15) as response:
@@ -49,12 +80,24 @@ def check_response(name, response, key, success):
 
 def notify(data, config, dry_run=False):
     message = build_message(data, config.site_url)
+    bark_endpoint, bark_key = parse_bark(config.bark_url)
+    bark_payload = {
+        'device_key': bark_key or '',
+        'title': f"GitHub 每日热榜 · {data['date']}",
+        'body': build_bark_body(data),
+        'group': 'GitHubHotDaily',
+    }
+    if safe_url(config.site_url):
+        bark_payload['url'] = safe_url(config.site_url)[:500]
+    if config.bark_url and not bark_endpoint:
+        LOG.warning('Bark 地址格式无效，已跳过；请填写 Bark App 复制的链接或设备 Key')
     channels = [
         ('企业微信', bool(config.wecom_webhook_url), config.wecom_webhook_url,
          {'msgtype': 'markdown', 'markdown': {'content': message}}, 'errcode', 0),
         ('WxPusher', bool(config.wxpusher_app_token and config.wxpusher_uids), 'https://wxpusher.zjiecode.com/api/send/message',
          {'appToken': config.wxpusher_app_token, 'uids': list(config.wxpusher_uids),
-          'summary': f"GitHub 每日热榜 Top 5 ({data['date']})", 'contentType': 3, 'content': message}, 'code', 1000)]
+          'summary': f"GitHub 每日热榜 Top 5 ({data['date']})", 'contentType': 3, 'content': message}, 'code', 1000),
+        ('Bark', bool(bark_endpoint and bark_key), bark_endpoint or '', bark_payload, 'code', 200)]
     results = {}
     for name, enabled, url, payload, key, success in channels:
         LOG.info('%s：%s', name, '已配置' if enabled else '未配置，跳过')

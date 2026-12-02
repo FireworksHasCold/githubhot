@@ -40,7 +40,9 @@ python -m unittest discover -s tests -v
 
 **企业微信群机器人：** 在支持机器人的企业微信群中，打开群设置 → 群机器人 → 添加机器人，复制 Webhook，保存为 `WECOM_WEBHOOK_URL`。个人微信普通群无法直接使用该通道。Webhook 包含凭证，应按密钥保管。
 
-**个人微信 WxPusher：** 在 WxPusher 官方平台创建应用，取得 `appToken`，设置为 `WXPUSHER_APP_TOKEN`；微信扫码关注该应用，取得自己的 UID，填入 `WXPUSHER_UIDS`。多位接收人用英文逗号分隔。需同时填写 Token 和 UID 才会发送。
+**个人微信 WxPusher：** 在 WxPusher 官方平台创建应用，取得 `appToken`，设置为 `WXPUSHER_APP_TOKEN`；关注该应用取得 UID，填入 `WXPUSHER_UIDS`（注：WxPusher 目前需配合官方 App 查看正文）。多位接收人用英文逗号分隔。
+
+**iPhone 锁屏推送（Bark）：** 在 iPhone App Store 安装免费的 **Bark**，打开复制首页专属链接（或设备 Key），保存为 `BARK_URL`。每天早上会在 iPhone 锁屏弹出原生通知，点击通知直接打开你的网页热榜。
 
 **网页链接：** `SITE_URL` 可选。Actions 默认推导项目 Pages 地址；自定义域名或用户主页仓库应显式填写实际地址。
 

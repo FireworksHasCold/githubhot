@@ -10,7 +10,7 @@ from githubhot.config import Config
 from githubhot.fetcher import Fetcher, TrendingParser, project, number
 from githubhot.classifier import classify, boards
 from githubhot.summarizer import summarize, translate, make_tagline
-from githubhot.notifier import notify, build_message
+from githubhot.notifier import notify, build_message, parse_bark, build_bark_body
 from githubhot.storage import save, now
 from githubhot.main import main
 
@@ -175,6 +175,22 @@ class NotifyTests(unittest.TestCase):
             self.assertIn('UTF-8', output.getvalue())
             notify(daily(), Config(wecom_webhook_url='x'), True)
         post.assert_not_called()
+
+    def test_bark_parsing_payload_and_delivery(self):
+        self.assertEqual(parse_bark('https://api.day.app/AbCd12345678/这里改成你自己的推送内容'), ('https://api.day.app/push', 'AbCd12345678'))
+        self.assertEqual(parse_bark('AbCd12345678'), ('https://api.day.app/push', 'AbCd12345678'))
+        self.assertEqual(parse_bark('https://bark.example.com:8080/MyKey9999/'), ('https://bark.example.com:8080/push', 'MyKey9999'))
+        self.assertEqual(parse_bark('not a url'), (None, None))
+        body = build_bark_body(daily())
+        self.assertNotIn('**', body)
+        self.assertLessEqual(len(body.encode('utf-8')), 1500)
+        cfg = Config(site_url='https://example.com/', bark_url='https://api.day.app/AbCd12345678/test')
+        with patch('githubhot.notifier.post', return_value={'code': 200}) as call:
+            results = notify(daily(), cfg)
+        self.assertEqual(results, {'Bark': True})
+        self.assertEqual(call.call_args.args[0], 'https://api.day.app/push')
+        self.assertEqual(call.call_args.args[1]['device_key'], 'AbCd12345678')
+        self.assertEqual(call.call_args.args[1]['url'], 'https://example.com/')
 
 
 class StorageTests(unittest.TestCase):
