@@ -36,6 +36,7 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
           DISABLE_AUTO_TRANSLATE: ${{ vars.DISABLE_AUTO_TRANSLATE }}
+          COOLDOWN_DAYS: ${{ vars.COOLDOWN_DAYS }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
           python -m unittest discover -s tests -v

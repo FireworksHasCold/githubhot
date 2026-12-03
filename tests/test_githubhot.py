@@ -11,7 +11,7 @@ from githubhot.fetcher import Fetcher, TrendingParser, project, number
 from githubhot.classifier import classify, boards
 from githubhot.summarizer import summarize, translate, make_tagline
 from githubhot.notifier import notify, build_message, parse_bark, build_bark_body
-from githubhot.storage import save, now
+from githubhot.storage import save, now, load_recent_history, write_json
 from githubhot.main import main
 
 HTML = '''<article class="Box-row"><h2><a href="/alice/agent">alice / agent</a></h2>
@@ -65,8 +65,9 @@ class FetcherTests(unittest.TestCase):
 
     def test_search_mapping_and_unknown_today(self):
         f = Fetcher(Config())
-        with patch.object(f, 'request', return_value={'items': [{'full_name': 'a/b', 'stargazers_count': 99, 'description': None}]}):
-            p = f.search()[0]
+        with patch.object(f, 'request', return_value={'items': [{'full_name': 'a/b', 'stargazers_count': 99, 'description': None}]}) as req:
+            p = f.search(focus=True)[0]
+        self.assertNotIn('(topic:', req.call_args.args[0])
         self.assertEqual((p['stars_today'], p['stars_total'], p['source']), (0, 99, 'github_search_fallback'))
         with patch.object(f, 'request', side_effect=OSError()): self.assertEqual(f.search(), [])
 
@@ -106,7 +107,7 @@ class ClassifierTests(unittest.TestCase):
         pool = [sample('a/core', 20, 'runtime'), sample('a/ai', 10), sample('a/tool', 10, 'productivity')]
         overall, focus = boards(pool)
         self.assertEqual([p['full_name'] for p in overall], ['a/core', 'a/ai', 'a/tool'])
-        self.assertEqual([p['full_name'] for p in focus], ['a/ai', 'a/tool'])
+        self.assertEqual(focus, [])
 
 
 class SummaryTests(unittest.TestCase):
@@ -147,6 +148,30 @@ class SummaryTests(unittest.TestCase):
 
 
 class NotifyTests(unittest.TestCase):
+    def test_repeating_messages_and_legacy(self):
+        data = daily()
+        self.assertIn('全站热度 Top 5', build_message(data))
+        self.assertNotIn('仍在霸榜', build_bark_body(data))
+        data['stats'].update(cooldown_days=7, filtered_recent_count=5)
+        data['repeating_hot'] = [dict(full_name=f'a/hot{i}', streak_days=3, stars_today=1593)
+                                 for i in range(5)]
+        message = build_message(data)
+        body = build_bark_body(data)
+        self.assertIn('今日新面孔 Top 5（近 7 天不重复）', message)
+        self.assertIn('hot0（连霸第3天 +1,593）', message)
+        self.assertIn('hot2', message)
+        self.assertNotIn('hot3', message)
+        self.assertIn('hot1(第3天)', body)
+        self.assertNotIn('hot2', body)
+        for text, maximum in ((message, 4000), (body, 1500)):
+            self.assertIn('等5个', text)
+            self.assertLessEqual(len(text.encode('utf-8')), maximum)
+        self.assertNotRegex(body, r'[\[\]*`#]')
+        for item in data['overall_top5']:
+            item.update(full_name='测' * 5000, zh_tagline='试' * 5000, url='https://example.com/' + 'a' * 5000)
+        self.assertLessEqual(len(build_message(data).encode('utf-8')), 4000)
+        self.assertLessEqual(len(build_bark_body(data).encode('utf-8')), 1500)
+
     def test_size_and_only_overall(self):
         data = daily()
         data['overall_top5'] *= 5
@@ -195,6 +220,29 @@ class NotifyTests(unittest.TestCase):
 
 
 class StorageTests(unittest.TestCase):
+    def test_recent_boundaries_streaks_legacy_and_corruption(self):
+        with tempfile.TemporaryDirectory() as directory:
+            folder = Path(directory) / 'daily'
+            def archive(day, overall=(), focus=(), repeating=()):
+                write_json(folder / f'{day}.json', dict(
+                    overall_top5=[{'full_name': n} for n in overall],
+                    focus_top5=[{'full_name': n} for n in focus],
+                    **({'repeating_hot': [{'full_name': n} for n in repeating]} if repeating else {})))
+            archive('2026-11-25', ['expired'])
+            archive('2026-11-26', ['boundary'])
+            archive('2026-11-30', ['a', 'broken-streak'])
+            archive('2026-12-01', ['a'], ['focus'])
+            archive('2026-12-02', [], ['focus'], ['a'])
+            archive('2026-12-03', ['same-day'])
+            archive('2026-12-04', ['future'])
+            (folder / '2026-11-29.json').write_text('broken', encoding='utf-8')
+            with self.assertLogs('githubhot.storage', level='WARNING'):
+                recent, streaks = load_recent_history(directory, '2026-12-03')
+            self.assertEqual(recent, {'boundary', 'a', 'broken-streak', 'focus'})
+            self.assertEqual(streaks, {'a': 3, 'focus': 2})
+            self.assertEqual(load_recent_history(directory, '2026-12-03', 0), (set(), {}))
+            self.assertEqual(load_recent_history(folder / 'missing', '2026-12-03'), (set(), {}))
+
     def test_merge_dedupe_and_historical_backfill(self):
         with tempfile.TemporaryDirectory() as directory:
             save(daily(), directory); save(daily('2026-11-30'), directory); save(daily(), directory)
@@ -213,6 +261,74 @@ class StorageTests(unittest.TestCase):
 
 
 class MainTests(unittest.TestCase):
+    def test_offline_search_fallback_and_enriched_focus_demotion(self):
+        with tempfile.TemporaryDirectory() as directory, patch('githubhot.main.Fetcher') as factory, patch('githubhot.main.Config.from_env', return_value=Config()):
+            write_json(Path(directory) / 'daily/2026-12-02.json',
+                       dict(overall_top5=[{'full_name': 'a/hot'}], focus_top5=[]))
+            f = factory.return_value
+            f.fetch.return_value = ([sample('a/hot', 100), sample('a/new', 50)], 'github_trending')
+            f.search.return_value = []
+            args = ['--date', '2026-12-03', '--no-translate', '--no-push', '--output-dir', directory]
+            self.assertEqual(main(args), 0)
+            result = json.loads((Path(directory) / 'latest.json').read_text(encoding='utf-8'))
+            self.assertEqual([p['full_name'] for p in result['overall_top5']], ['a/new', 'a/hot'])
+            self.assertEqual(result['focus_top5'], [])
+            # With enough candidates, demoting a focus item never promotes an overall item into focus.
+            f.fetch.return_value = ([sample(f'a/new{i}', 100-i) for i in range(6)], 'github_trending')
+            f.enrich.side_effect = lambda items: items[-1].update(description_raw='runtime', topics=[])
+            self.assertEqual(main(args), 0)
+            result = json.loads((Path(directory) / 'latest.json').read_text(encoding='utf-8'))
+            self.assertEqual(len(result['overall_top5']), 5)
+            self.assertEqual(result['focus_top5'], [])
+
+    def test_token_enriches_pool_before_classification(self):
+        with tempfile.TemporaryDirectory() as directory, patch('githubhot.main.Fetcher') as factory, patch('githubhot.main.Config.from_env', return_value=Config(github_token='offline-test')):
+            f = factory.return_value
+            f.fetch.return_value = ([sample(f'a/item{i}', 100-i, 'runtime') for i in range(6)], 'github_trending')
+            f.enrich.side_effect = lambda items: items[-1].update(description_raw='AI assistant')
+            self.assertEqual(main(['--no-translate', '--no-push', '--output-dir', directory]), 0)
+            result = json.loads((Path(directory) / 'latest.json').read_text(encoding='utf-8'))
+            self.assertEqual(result['focus_top5'][0]['full_name'], 'a/item5')
+            f.enrich.assert_called_once()
+            self.assertEqual(len(f.enrich.call_args.args[0]), 6)
+
+    def test_cooldown_pipeline_search_and_disjoint_boards(self):
+        with tempfile.TemporaryDirectory() as directory, patch('githubhot.main.Fetcher') as factory, patch('githubhot.main.Config.from_env', return_value=Config()):
+            for day in ('2026-12-01', '2026-12-02'):
+                write_json(Path(directory) / 'daily' / f'{day}.json',
+                           dict(overall_top5=[{'full_name': 'a/hot'}], focus_top5=[]))
+            f = factory.return_value
+            f.fetch.return_value = ([sample('a/hot', 100), sample('a/new', 90)], 'github_trending')
+            # Duplicates, cooled projects and non-focus matches must all be excluded.
+            f.search.side_effect = lambda focus: ([sample('a/hot'), sample('a/new')] +
+                [sample(f'a/fresh{i}', 0) for i in range(9)] + [sample('a/plain', 0, 'runtime')])
+            self.assertEqual(main(['--date', '2026-12-03', '--no-translate', '--no-push', '--output-dir', directory]), 0)
+            data = json.loads((Path(directory) / 'latest.json').read_text(encoding='utf-8'))
+            overall = {p['full_name'] for p in data['overall_top5']}
+            focus = {p['full_name'] for p in data['focus_top5']}
+            self.assertEqual((len(overall), len(focus)), (5, 5))
+            self.assertFalse(overall & focus)
+            self.assertNotIn('a/hot', overall | focus)
+            self.assertEqual(data['repeating_hot'][0]['streak_days'], 3)
+            self.assertEqual(data['stats']['filtered_recent_count'], 1)
+            self.assertEqual(data['stats']['repeating_hot_count'], 1)
+            self.assertEqual(data['stats']['cooldown_days'], 7)
+            self.assertEqual([c.kwargs for c in f.search.call_args_list], [{'focus': False}, {'focus': True}])
+            self.assertEqual(len(f.enrich.call_args.args[0]), 10)
+
+    def test_cooldown_config_and_cli_validation(self):
+        for value, expected in (('', 7), ('bad', 7), ('-1', 7), ('0', 0), ('3', 3)):
+            with patch.dict('os.environ', {'COOLDOWN_DAYS': value}):
+                self.assertEqual(Config.from_env().cooldown_days, expected)
+        with self.assertRaises(SystemExit), patch('sys.stderr', new_callable=io.StringIO):
+            main(['--cooldown-days', '-1'])
+        with tempfile.TemporaryDirectory() as directory, patch('githubhot.main.Fetcher') as factory:
+            f = factory.return_value
+            f.fetch.return_value = ([sample()], 'github_trending')
+            f.search.return_value = []
+            self.assertEqual(main(['--cooldown-days', '0', '--no-push', '--no-translate', '--output-dir', directory]), 0)
+            self.assertEqual(json.loads((Path(directory) / 'latest.json').read_text(encoding='utf-8'))['stats']['cooldown_days'], 0)
+
     def test_metadata_reclassifies_focus_by_heat(self):
         with tempfile.TemporaryDirectory() as directory, patch('githubhot.main.Fetcher') as factory:
             f = factory.return_value
@@ -223,7 +339,9 @@ class MainTests(unittest.TestCase):
             f.enrich.side_effect = enrich
             self.assertEqual(main(['--no-translate', '--no-push', '--output-dir', directory]), 0)
             data = json.loads((Path(directory) / 'latest.json').read_text(encoding='utf-8'))
-            self.assertEqual(data['focus_top5'][0]['full_name'], 'a/unknown')
+            self.assertFalse({p['full_name'] for p in data['overall_top5']} &
+                             {p['full_name'] for p in data['focus_top5']})
+            self.assertEqual(data['stats']['focus_in_overall'], 5)
 
     def test_pipeline_and_strict_push(self):
         with tempfile.TemporaryDirectory() as directory, patch('githubhot.main.Fetcher') as factory, patch('githubhot.main.notify', return_value={'企业微信': False}):
@@ -235,7 +353,8 @@ class MainTests(unittest.TestCase):
             self.assertEqual(main(args + ['--no-push']), 0)
             data = json.loads((Path(directory) / 'latest.json').read_text(encoding='utf-8'))
             self.assertEqual(data['overall_top5'][0]['rank'], 1)
-            self.assertIn('suitable_for', data['focus_top5'][0])
+            self.assertIn('suitable_for', data['overall_top5'][0])
+            self.assertEqual(data['focus_top5'], [])
 
     def test_collection_failure(self):
         with patch('githubhot.main.Fetcher') as factory:

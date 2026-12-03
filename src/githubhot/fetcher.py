@@ -100,7 +100,7 @@ class Fetcher:
         if self.api_limited: return []
         since = (date.today() - timedelta(days=14)).isoformat()
         query = f'created:>{since} stars:>5 archived:false'
-        if focus: query += ' (topic:ai OR topic:productivity OR topic:automation OR topic:llm)'
+        if focus: query = f'ai OR llm OR agent OR productivity OR automation {query}'
         try:
             data = self.request('https://api.github.com/search/repositories?' + urlencode({'q': query, 'sort': 'stars', 'order': 'desc', 'per_page': 30}), True)
             items = []

@@ -124,7 +124,39 @@
     return card;
   }
 
+  function renderRepeating() {
+    const bar = $('repeating');
+    const items = data && Array.isArray(data.repeating_hot) ? data.repeating_hot : [];
+    bar.hidden = tab === 'favorites' || !items.length;
+    bar.replaceChildren();
+    if (bar.hidden) {
+      bar.open = false;
+      return;
+    }
+    const days = Number((data.stats || {}).cooldown_days || 0);
+    bar.append(element('summary', `仍在霸榜（${items.length} 个熟面孔近 ${days} 天已推荐，今日已自动让位）· 展开查看`));
+    const list = element('ul', undefined, 'repeating-list');
+    for (const p of items) {
+      const row = element('li');
+      const url = externalUrl(p.url);
+      const name = element(url ? 'a' : 'span', p.full_name, 'repeating-name');
+      if (url) {
+        name.href = url;
+        name.target = '_blank';
+        name.rel = 'noopener noreferrer';
+      }
+      row.append(name, element('span', `连霸第 ${Number(p.streak_days || 2)} 天`, 'badge'),
+        element('span', `+${Number(p.stars_today || 0).toLocaleString()} 今日 Star`, 'repeating-growth'));
+      for (const category of p.categories || []) {
+        row.append(element('span', category, 'badge' + (category === 'AI 应用' ? ' ai' : category === '效率工具' ? ' eff' : '')));
+      }
+      list.append(row);
+    }
+    bar.append(list);
+  }
+
   function render() {
+    renderRepeating();
     const query = $('search').value.trim().toLowerCase();
     const pool = tab === 'favorites'
       ? Object.values(favorites)
@@ -158,6 +190,8 @@
     const version = ++requestVersion;
     $('status').textContent = '正在加载热榜…';
     $('cards').replaceChildren();
+    $('repeating').hidden = true;
+    $('repeating').open = false;
     try {
       const row = archive.find(r => r.date === $('date').value);
       if (!row || !/^daily\/\d{4}-\d{2}-\d{2}\.json$/.test(row.file)) {
@@ -169,6 +203,9 @@
       $('meta').textContent = `${data.date} · ${data.stats.trending_pool_size} 个候选 · ${
         data.source === 'github_search_fallback' ? 'GitHub Search 兜底榜（今日增星未知）' : 'GitHub Trending 日榜'
       } · 中文速读供选型参考`;
+      if ((data.stats || {}).filtered_recent_count > 0) {
+        $('meta').textContent += ` · 已过滤 ${data.stats.filtered_recent_count} 个近期熟面孔`;
+      }
       render();
     } catch {
       if (version === requestVersion) showError();
@@ -177,6 +214,7 @@
 
   function showError() {
     data = null;
+    $('repeating').hidden = true;
     $('cards').replaceChildren();
     $('status').textContent = location.protocol === 'file:'
       ? '直接双击 HTML 文件无法读取榜单数据。请在项目目录运行 python scripts/serve.py，再访问 http://127.0.0.1:8787/。'

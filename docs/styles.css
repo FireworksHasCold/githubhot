@@ -160,6 +160,47 @@ select:focus-visible {
   font-size: 13px;
 }
 
+.repeating-bar {
+  border: 1px solid var(--line);
+  background: var(--soft);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin: 14px 0;
+  overflow-wrap: anywhere;
+}
+
+.repeating-bar summary {
+  line-height: 1.7;
+}
+
+.repeating-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.repeating-list li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+  min-width: 0;
+}
+
+.repeating-name {
+  color: var(--accent);
+  font-weight: 600;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.repeating-growth {
+  color: var(--muted);
+  font-size: 12px;
+}
+
 #status {
   padding: 25px 0;
   color: var(--muted);

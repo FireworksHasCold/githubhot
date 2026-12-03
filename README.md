@@ -59,7 +59,7 @@ python -m unittest discover -s tests -v
 ```text
 python scripts/run_daily.py [--date YYYY-MM-DD] [--output-dir docs/data]
                             [--dry-run] [--no-push] [--no-translate]
-                            [--site-url URL] [--strict-push]
+                            [--site-url URL] [--strict-push] [--cooldown-days 7]
 ```
 
 `--dry-run` 仍联网采集并保存数据，只模拟通知；`--no-push` 跳过通知。采集保存成功默认退出 0；采集或保存失败退出 1；显式启用 `--strict-push` 且所有已配置通知均失败退出 2。
@@ -69,3 +69,11 @@ python scripts/run_daily.py [--date YYYY-MM-DD] [--output-dir docs/data]
 Trending 主榜按今日增星排序，同分保持原榜顺序。Trending 故障时使用近 14 天新建高星仓库兜底，此类数据仅代表累计热度，`stars_today=0` 表示未知，网页和推送会提示；精选不足时也可从该来源补充。无 Token 时最多对最终双榜去重的 10 个仓库补全元信息，有 Token 时可补全候选池；403/429 后停止后续 GitHub API 请求。领域标签为关键词判断，中文自动翻译与模型总结均需以仓库原文核实，不能替代业务选型评估。
 
 主要目录：`src/githubhot/` 为采集流水线，`docs/` 为可直接部署的静态应用，`scripts/serve.py` 为本地预览，`tests/` 为完全离线的标准库测试，`.github/workflows/daily.yml` 为每日采集与 Pages 部署。
+
+## 冷却去重与双榜错开
+
+默认读取目标日期之前近 7 天的归档，已在任一推荐榜出现的仓库进入冷却期；当天及未来归档不参与，支持同日重跑。通过 `COOLDOWN_DAYS`（Actions Repository Variables）或 `--cooldown-days` 调整，`0` 关闭去重；环境变量为空、负数或非法值时使用 7 天。
+
+主榜优先展示今日新面孔，按今日增星排序；不足 5 项时通过 GitHub Search 补鲜（此来源今日增星未知）。Search 不可用且新项目不足时，允许 Trending 熟面孔兜底，实际榜单可能少于 5 项。AI 与效率精选严格排除主榜和冷却期项目，双榜互不重复，宁缺毋滥。
+
+持续霸榜项目以最多 5 条摘要单独展示，网页可折叠，通知仅列短名。连霸天数按冷却窗口内实际存在的有效归档日期回溯，在任一天缺席即中断；旧归档没有新增字段时仍可读取。企业微信正文不超过 4000 UTF-8 字节，Bark 纯文本不超过 1500 字节。

@@ -25,6 +25,9 @@ def classify(item):
     return item
 
 
-def boards(items):
+def boards(items, recent_pushed=()):
     ordered = sorted(items, key=lambda p: -p['stars_today'])
-    return ordered[:5], [p for p in ordered if p['focus_match']][:5]
+    fresh = [p for p in ordered if p['full_name'] not in recent_pushed]
+    overall = fresh[:5]
+    names = {p['full_name'] for p in overall}
+    return overall, [p for p in fresh if p['focus_match'] and p['full_name'] not in names][:5]

@@ -17,11 +17,17 @@ def safe_url(value):
 
 
 def build_message(data, site_url=''):
-    lines = [f"## GitHub 每日热榜 · {data['date']}", '全站热度 Top 5']
+    stats = data.get('stats', {})
+    title = (f"今日新面孔 Top 5（近 {stats['cooldown_days']} 天不重复）"
+             if stats.get('cooldown_days', 0) > 0 and stats.get('filtered_recent_count', 0) > 0
+             else '全站热度 Top 5')
+    lines = [f"## GitHub 每日热榜 · {data['date']}", title]
     for i, item in enumerate(data['overall_top5'], 1):
         tags = ''.join('[' + c + ']' for c in ('AI 应用', '效率工具') if c in item['categories'])
         lines.extend([f"{i}. **{safe_text(item['full_name'])}** +{item['stars_today']:,} Star {tags}",
                       safe_text(item['zh_tagline'], 35), safe_url(item['url'])])
+    if data.get('repeating_hot'):
+        lines.append(repeating_line(data['repeating_hot'], 3))
     if data['source'] == 'github_search_fallback': lines.append('注：本日为近 14 天新建高星仓库兜底榜，今日增星未知，显示为 0。')
     if safe_url(site_url): lines.extend(['查看完整中文速读、AI 与效率精选及历史归档：', safe_url(site_url)[:500]])
     message = '\n'.join(lines)
@@ -48,16 +54,29 @@ def parse_bark(raw):
 def build_bark_body(data):
     lines = []
     for i, item in enumerate(data['overall_top5'], 1):
-        tags = ''.join('[' + c + ']' for c in ('AI 应用', '效率工具') if c in item['categories'])
+        tags = '、'.join(c for c in ('AI 应用', '效率工具') if c in item['categories'])
         suffix = (' ' + tags) if tags else ''
         lines.append(f"{i}. {safe_text(item['full_name'], 50)} (+{item['stars_today']:,}){suffix}")
         lines.append(f"   {safe_text(item['zh_tagline'], 35)}")
+    if data.get('repeating_hot'):
+        lines.append(repeating_line(data['repeating_hot'], 2, bark=True))
     if data['source'] == 'github_search_fallback':
         lines.append('注：本日为兜底榜，今日增星未知。')
     lines.append('点击查看完整中文速读与 AI 精选')
     body = '\n'.join(lines)
     # Keep well below APNs 4 KB payload limit.
     return body.encode('utf-8')[:1500].decode('utf-8', errors='ignore')
+
+
+def repeating_line(items, limit, bark=False):
+    entries = []
+    for item in items[:limit]:
+        name = safe_text(item.get('name') or item['full_name'].split('/')[-1], 40)
+        day = int(item.get('streak_days', 2))
+        entries.append(f'{name}(第{day}天)' if bark else
+                       f"{name}（连霸第{day}天 +{item.get('stars_today', 0):,}）")
+    suffix = f' 等{len(items)}个' if len(items) > limit else ''
+    return '仍在霸榜：' + '、'.join(entries) + suffix
 
 
 def post(url, payload):
