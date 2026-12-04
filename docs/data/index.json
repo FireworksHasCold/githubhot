@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-03",
-  "updated_at": "2026-12-03T05:51:50.011877+08:00",
+  "latest_date": "2026-12-04",
+  "updated_at": "2026-12-04T09:16:45.207084+08:00",
   "dates": [
+    {
+      "date": "2026-12-04",
+      "overall_top1": "mvanhorn/last30days-skill",
+      "top1_stars_today": 689,
+      "focus_in_overall": 4,
+      "file": "daily/2026-12-04.json"
+    },
     {
       "date": "2026-12-03",
       "overall_top1": "elementalsouls/Claude-BugHunter",

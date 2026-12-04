@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T09:16:45.202833+08:00",
+  "source": "github_trending",
+  "summary_mode": "auto_zh",
+  "stats": {
+    "trending_pool_size": 16,
+    "overall_count": 5,
+    "focus_count": 5,
+    "focus_in_overall": 4,
+    "cooldown_days": 7,
+    "filtered_recent_count": 6,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "mvanhorn/last30days-skill",
+      "owner": "mvanhorn",
+      "name": "last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description_raw": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars_total": 80236,
+      "forks": 7392,
+      "stars_today": 689,
+      "topics": [
+        "agent-skills",
+        "artificial-intelligence",
+        "automation",
+        "bot",
+        "command-line",
+        "data-science",
+        "dsh",
+        "dsh-plugin",
+        "golang",
+        "instagram",
+        "llms",
+        "nlp",
+        "osint",
+        "polymarket",
+        "python3",
+        "reddit",
+        "terminal",
+        "tiktok",
+        "twitter",
+        "youtube"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "排名第一的智能体社交搜索引擎",
+      "zh_summary": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。项目归入 AI 应用、效率工具，主要使用 Python，今日新增 689 Star，累计获得 80,236 Star。",
+      "highlights": [
+        "今日新增 689 Star",
+        "累计 80,236 Star · 7,392 Fork",
+        "项目主题：agent-skills、artificial-intelligence、automation"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "HKUDS/CLI-Anything",
+      "owner": "HKUDS",
+      "name": "CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description_raw": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars_total": 70559,
+      "forks": 6615,
+      "stars_today": 585,
+      "topics": [],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "“CLI-Anything：让所有软件都具备代理原生性” -- CL…",
+      "zh_summary": "“CLI-Anything：让所有软件都具备代理原生性” -- CLI-Hub：https://clianything.cc/。项目归入 AI 应用，主要使用 Python，今日新增 585 Star，累计获得 70,559 Star。",
+      "highlights": [
+        "今日新增 585 Star",
+        "累计 70,559 Star · 6,615 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "owner": "jingyaogong",
+      "name": "minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description_raw": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars_total": 75292,
+      "forks": 9974,
+      "stars_today": 513,
+      "topics": [
+        "artificial-intelligence",
+        "large-language-model"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "🧠 两小时从 0 训出你的 64M 大模型",
+      "zh_summary": "🧠 两小时从 0 训出你的 64M 大模型。在 2 小时内从零开始训练您自己的 64M LLM。项目归入 AI 应用，主要使用 Python，今日新增 513 Star，累计获得 75,292 Star。",
+      "highlights": [
+        "今日新增 513 Star",
+        "累计 75,292 Star · 9,974 Fork",
+        "项目主题：artificial-intelligence、large-language-model"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "google-labs-code/stitch-skills",
+      "owner": "google-labs-code",
+      "name": "stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description_raw": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars_total": 16140,
+      "forks": 1846,
+      "stars_today": 490,
+      "topics": [],
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "一个专为与 Stitch MCP 服务器配合使用的 Agent Sk…",
+      "zh_summary": "一个专为与 Stitch MCP 服务器配合使用的 Agent Skill 库。每项技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理。项目归入 AI 应用、基础设施，主要使用 TypeScript，今日新增 490 Star，累计获得 16,140 Star。",
+      "highlights": [
+        "今日新增 490 Star",
+        "累计 16,140 Star · 1,846 Fork"
+      ],
+      "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "toeverything/AFFiNE",
+      "owner": "toeverything",
+      "name": "AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description_raw": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+      "language": "TypeScript",
+      "stars_total": 82157,
+      "forks": 6168,
+      "stars_today": 446,
+      "topics": [
+        "app",
+        "crdt",
+        "editor",
+        "electron",
+        "knowledge-base",
+        "markdown",
+        "miro",
+        "notes",
+        "notion",
+        "notion-alternative",
+        "rust",
+        "rust-lang",
+        "rust-language",
+        "table",
+        "tableview",
+        "whiteboard",
+        "wiki",
+        "workspace"
+      ],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "除了 Notion 和 Miro，还有更多选择",
+      "zh_summary": "除了 Notion 和 Miro，还有更多选择。AFFiNE（发音为 [ə‘fain]）是一款新一代知识库，将规划、整理和创作融为一体。隐私至上、开源、可定制且开箱即用。项目归入 开源项目，主要使用 TypeScript，今日新增 446 Star，累计获得 82,157 Star。",
+      "highlights": [
+        "今日新增 446 Star",
+        "累计 82,157 Star · 6,168 Fork",
+        "项目主题：app、crdt、editor"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "mjmirza/app-store-compliance",
+      "owner": "mjmirza",
+      "name": "app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description_raw": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars_total": 10968,
+      "forks": 890,
+      "stars_today": 402,
+      "topics": [
+        "accessibility",
+        "ai-agents",
+        "android",
+        "app-review-guidelines",
+        "app-store",
+        "app-store-connect",
+        "app-store-rejection",
+        "app-store-review",
+        "claude-code",
+        "coppa",
+        "data-safety",
+        "eu-ai-act",
+        "gdpr",
+        "google-play",
+        "google-play-policy",
+        "ios",
+        "mobile-compliance",
+        "play-console",
+        "pre-submission-checklist",
+        "privacy-manifest"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "避免常见的 App Store 和 Google Play 拒绝情况",
+      "zh_summary": "避免常见的 App Store 和 Google Play 拒绝情况。开放式手册和提交前防护，包含 128 种有案可查的被拒模式和解决方案、隐私清单和数据安全检查、117 个受跟踪的截止日期（欧盟《人工智能法案》、DSA、《儿童在线隐私保护法案》（COPPA）、年龄相关法律）以及一项适用于人工智能编码代理的技能。项目归入 AI 应用，主要使用 Shell，今日新增 402 Star，累计获得 10,968 Star。",
+      "highlights": [
+        "今日新增 402 Star",
+        "累计 10,968 Star · 890 Fork",
+        "项目主题：accessibility、ai-agents、android"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "Tracer-Cloud/opensre",
+      "owner": "Tracer-Cloud",
+      "name": "opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "description_raw": "The open-source agent for CI/CD reliability.",
+      "language": "Python",
+      "stars_total": 18034,
+      "forks": 2423,
+      "stars_today": 365,
+      "topics": [
+        "alerting",
+        "ci-cd",
+        "cli",
+        "datadog",
+        "devops",
+        "gitlab-ci",
+        "grafana",
+        "incident-management",
+        "llm",
+        "observability",
+        "ollama",
+        "remediation",
+        "root-cause-analysis",
+        "site-reliability-engineering",
+        "slack"
+      ],
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "用于 CI/CD 可靠性的开源代理。",
+      "zh_summary": "用于 CI/CD 可靠性的开源代理。项目归入 AI 应用、安全运维，主要使用 Python，今日新增 365 Star，累计获得 18,034 Star。",
+      "highlights": [
+        "今日新增 365 Star",
+        "累计 18,034 Star · 2,423 Fork",
+        "项目主题：alerting、ci-cd、cli"
+      ],
+      "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "openvinotoolkit/openvino",
+      "owner": "openvinotoolkit",
+      "name": "openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description_raw": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "stars_total": 13746,
+      "forks": 4051,
+      "stars_today": 126,
+      "topics": [
+        "ai",
+        "computer-vision",
+        "deep-learning",
+        "deploy-ai",
+        "diffusion-models",
+        "generative-ai",
+        "good-first-issue",
+        "inference",
+        "llm-inference",
+        "natural-language-processing",
+        "nlp",
+        "openvino",
+        "optimize-ai",
+        "performance-boost",
+        "recommendation-system",
+        "speech-recognition",
+        "stable-diffusion",
+        "transformers",
+        "yolo"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "OpenVINO™ 是一款用于优化和部署 AI 推理的开源工具包",
+      "zh_summary": "OpenVINO™ 是一款用于优化和部署 AI 推理的开源工具包。项目归入 AI 应用，主要使用 C++，今日新增 126 Star，累计获得 13,746 Star。",
+      "highlights": [
+        "今日新增 126 Star",
+        "累计 13,746 Star · 4,051 Fork",
+        "项目主题：ai、computer-vision、deep-learning"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "EL4CTEO/fast-anything",
+      "owner": "EL4CTEO",
+      "name": "fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description_raw": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "language": "Rust",
+      "stars_total": 5851,
+      "forks": 457,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "developer-tools",
+        "ffi",
+        "mcp",
+        "mcp-server",
+        "napi-rs",
+        "nodejs",
+        "optimization",
+        "performance",
+        "profiler",
+        "pyo3",
+        "python",
+        "rewrite-it-in-rust",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "不要用 Rust 重写",
+      "zh_summary": "不要用 Rust 重写。重写那 5% 的慢代码：分析您的应用程序，使用您的编码代理移植热点函数，并证明它们的行为相同。Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。项目归入 AI 应用、基础设施，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 5,851 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 5,851 Star · 457 Fork",
+        "项目主题：agent-skills、ai-agents、claude-code"
+      ],
+      "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "owner": "alesha-pro",
+      "name": "llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description_raw": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "language": "Assembly",
+      "stars_total": 5555,
+      "forks": 843,
+      "stars_today": 0,
+      "topics": [
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "llm",
+        "machine-learning",
+        "nasm",
+        "osdev",
+        "qwen",
+        "transformer",
+        "x86-64"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "Qwen3-0.6B 推理（12 KB）、裸机可引导操作系统（22…",
+      "zh_summary": "Qwen3-0.6B 推理（12 KB）、裸机可引导操作系统（22 KB）以及从头开始的 Mini-GPT 训练器，带实时盲文 TUI（32 KB），100% 纯 x86-64 NASM 汇编。零 C、零 libc、零依赖。项目归入 AI 应用，主要使用 Assembly，近 14 天新建仓库，今日增星数据暂不可用，累计获得 5,555 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 5,555 Star · 843 Fork",
+        "项目主题：assembly、avx2、bare-metal"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars_today": 1422,
+      "stars_total": 34481,
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "streak_days": 4
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars_today": 966,
+      "stars_total": 216271,
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "streak_days": 4
+    },
+    {
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars_today": 904,
+      "stars_total": 332271,
+      "categories": [
+        "AI 应用",
+        "开发框架"
+      ],
+      "streak_days": 4
+    },
+    {
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "stars_today": 833,
+      "stars_total": 24280,
+      "categories": [
+        "效率工具",
+        "前端界面"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "stars_today": 759,
+      "stars_total": 78590,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 4
+    }
+  ]
+}
