@@ -125,6 +125,8 @@ def notify(data, config, dry_run=False):
             try:
                 response = post(url, payload)
                 results[name] = check_response(name, response, key, success)
+                if results[name]:
+                    LOG.info('%s 推送接口已受理', name)
             except Exception as exc:
                 LOG.warning('%s 推送失败：%s', name, type(exc).__name__)
                 results[name] = False

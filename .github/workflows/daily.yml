@@ -2,10 +2,16 @@ name: GitHub Hot Daily
 on:
   schedule:
     - cron: '30 0 * * *'
+    - cron: '10 1 * * *'
+    - cron: '17 2 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
         description: '仅打印推送，不发送通知'
+        type: boolean
+        default: false
+      force_push:
+        description: '当天已发送时仍重新发送'
         type: boolean
         default: false
 permissions:
@@ -18,12 +24,33 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
+    outputs:
+      published: ${{ steps.archive.outputs.published }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - name: 检查当天推送记录
+        id: daily
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          FORCE_PUSH: ${{ inputs.force_push }}
+        run: |
+          day=$(TZ=Asia/Shanghai date +%F)
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          if [[ "$DRY_RUN" != 'true' && "$FORCE_PUSH" != 'true' && -f .github/last-daily-push ]] &&
+             [[ $(cat .github/last-daily-push) == "$day" ]]; then
+            echo "$day 已处理日榜推送，跳过本次运行"
+            echo 'run=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'run=true' >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.daily.outputs.run == 'true'
         with:
           python-version: '3.11'
       - name: 测试与采集
+        if: steps.daily.outputs.run == 'true'
         env:
           PYTHONPATH: src
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -38,27 +65,42 @@ jobs:
           DISABLE_AUTO_TRANSLATE: ${{ vars.DISABLE_AUTO_TRANSLATE }}
           COOLDOWN_DAYS: ${{ vars.COOLDOWN_DAYS }}
           DRY_RUN: ${{ inputs.dry_run }}
+          DAILY_DATE: ${{ steps.daily.outputs.day }}
         run: |
           python -m unittest discover -s tests -v
-          if [ "$DRY_RUN" = "true" ]; then
-            python -m githubhot --dry-run
+          if [[ "$DRY_RUN" == 'true' ]]; then
+            python -m githubhot --date "$DAILY_DATE" --dry-run
+          elif python -m githubhot --date "$DAILY_DATE" --strict-push; then
+            printf '%s\n' "$DAILY_DATE" > .github/last-daily-push
           else
-            python -m githubhot
+            result=$?
+            if [[ "$result" != '2' ]]; then
+              exit "$result"
+            fi
+            echo '::warning::所有已配置通道本次均发送失败，继续归档，后续补跑将再次尝试推送。'
           fi
       - name: 保存每日归档
+        id: archive
+        if: steps.daily.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data/
+          if [[ -f .github/last-daily-push ]]; then
+            git add .github/last-daily-push
+          fi
           if ! git diff --cached --quiet; then
             git commit -m "chore: update daily trending [skip ci]"
             git push
           fi
+          echo 'published=true' >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
+        if: steps.archive.outputs.published == 'true'
         with:
           path: docs
   deploy:
     needs: collect
+    if: needs.collect.outputs.published == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
