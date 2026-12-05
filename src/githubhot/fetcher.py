@@ -4,6 +4,7 @@ import json
 import logging
 import re
 from datetime import date, timedelta
+from html import unescape
 from html.parser import HTMLParser
 from urllib.error import HTTPError
 from urllib.parse import urlencode
@@ -22,6 +23,21 @@ def project(full_name, **values):
     return dict(full_name=full_name, owner=owner, name=name,
                 url='https://github.com/' + full_name, description_raw='', language='',
                 stars_total=0, forks=0, stars_today=0, topics=[], **values)
+
+
+def readme_intro(readme):
+    """Choose an introductory paragraph, skipping Markdown decoration and setup blocks."""
+    readme = re.sub(r'<!--.*?-->|```.*?(?:```|\Z)|~~~.*?(?:~~~|\Z)', '', readme, flags=re.S)
+    for paragraph in re.split(r'\n\s*\n', readme):
+        paragraph = paragraph.strip()
+        if not paragraph or paragraph[0] in '#!<>|`-+*' or re.match(r'\d+[.)]\s', paragraph):
+            continue
+        paragraph = re.sub(r'!?\[([^\]]*)\]\([^)]*\)', r'\1', paragraph)
+        paragraph = re.sub(r'https?://\S+|<[^>]*>|[*`]', '', paragraph)
+        paragraph = ' '.join(unescape(paragraph).split())
+        if len(paragraph) >= 24 and re.search(r'[.!?。！？]', paragraph):
+            return paragraph[:450]
+    return ''
 
 
 class TrendingParser(HTMLParser):
@@ -135,7 +151,24 @@ class Fetcher:
                 item.update(topics=repo.get('topics') or [], stars_total=repo.get('stargazers_count', item['stars_total']),
                             forks=repo.get('forks_count', item['forks']), description_raw=repo.get('description') or item['description_raw'])
                 if self.config.llm_api_key and not self.api_limited:
-                    readme = self.request('https://api.github.com/repos/' + item['full_name'] + '/readme', True)
-                    item['_readme'] = base64.b64decode(readme.get('content', '')).decode('utf-8', errors='replace')[:1500]
+                    item['_readme'] = self.readme(item)
             except Exception as exc:
                 LOG.warning('元信息补全降级 %s：%s', item['full_name'], type(exc).__name__)
+
+    def readme(self, item):
+        result = self.request('https://api.github.com/repos/' + item['full_name'] + '/readme', True)
+        return base64.b64decode(result.get('content', '')).decode('utf-8', errors='replace')[:1500]
+
+    def fill_missing_descriptions(self, items):
+        for item in items:
+            if item['description_raw'].strip():
+                continue
+            try:
+                readme = item.get('_readme')
+                if readme is None and not self.api_limited:
+                    readme = self.readme(item)
+                    if self.config.llm_api_key:
+                        item['_readme'] = readme
+                item['description_raw'] = readme_intro(readme or '')
+            except Exception as exc:
+                LOG.warning('README 简介提取失败 %s：%s', item['full_name'], type(exc).__name__)

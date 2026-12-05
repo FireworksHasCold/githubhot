@@ -5,15 +5,40 @@ import re
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
+from .summarizer import make_tagline
+
 LOG = logging.getLogger(__name__)
 
 
 def safe_text(value, limit=80):
-    return re.sub(r'[\r\n\[\]<>*`#]', '', str(value))[:limit]
+    return ' '.join(re.sub(r'[\[\]<>*`#]', '', str(value)).split())[:limit]
 
 
-def safe_url(value):
-    return value if isinstance(value, str) and re.match(r'^https?://[^\s<>]+$', value) else ''
+def safe_url(value, limit=500):
+    if isinstance(value, str) and len(value.encode('utf-8')) <= limit and re.fullmatch(r'https?://[^\s<>()]+', value):
+        return value
+    return ''
+
+
+def trim_utf8(text, limit):
+    encoded = text.encode('utf-8')
+    if len(encoded) <= limit:
+        return text
+    return encoded[:limit - len('…'.encode('utf-8'))].decode('utf-8', errors='ignore').rstrip() + '…'
+
+
+def project_intro(item, limit):
+    if item.get('summary_mode') == 'fallback':
+        text = item.get('description_raw')
+    else:
+        text = item.get('zh_tagline') or item.get('description_raw')
+    return make_tagline(safe_text(text or '仓库暂无项目简介', 450), limit)
+
+
+def project_heat(item):
+    if item.get('source') == 'github_search_fallback':
+        return f"累计 {item['stars_total']:,} ★"
+    return f"今日 +{item['stars_today']:,} ★"
 
 
 def build_message(data, site_url=''):
@@ -21,16 +46,21 @@ def build_message(data, site_url=''):
     title = (f"今日新面孔 Top 5（近 {stats['cooldown_days']} 天不重复）"
              if stats.get('cooldown_days', 0) > 0 and stats.get('filtered_recent_count', 0) > 0
              else '全站热度 Top 5')
-    lines = [f"## GitHub 每日热榜 · {data['date']}", title]
+    blocks = [f"## GitHub 每日热榜 · {data['date']}\n{title}"]
     for i, item in enumerate(data['overall_top5'], 1):
-        tags = ''.join('[' + c + ']' for c in ('AI 应用', '效率工具') if c in item['categories'])
-        lines.extend([f"{i}. **{safe_text(item['full_name'])}** +{item['stars_today']:,} Star {tags}",
-                      safe_text(item['zh_tagline'], 35), safe_url(item['url'])])
+        name = safe_text(item['full_name'])
+        url = safe_url(item['url'], 200)
+        heading = f'[{name}]({url})' if url else f'**{name}**'
+        tags = '、'.join(c for c in ('AI 应用', '效率工具') if c in item['categories'])
+        suffix = f' · {tags}' if tags else ''
+        blocks.append(f"{i}. {heading} · {project_heat(item)}{suffix}\n{project_intro(item, 75)}")
     if data.get('repeating_hot'):
-        lines.append(repeating_line(data['repeating_hot'], 3))
-    if data['source'] == 'github_search_fallback': lines.append('注：本日为近 14 天新建高星仓库兜底榜，今日增星未知，显示为 0。')
-    if safe_url(site_url): lines.extend(['查看完整中文速读、AI 与效率精选及历史归档：', safe_url(site_url)[:500]])
-    message = '\n'.join(lines)
+        blocks.append(repeating_line(data['repeating_hot'], 3))
+    if data['source'] == 'github_search_fallback':
+        blocks.append('今日增星暂无数据，以上为近 14 天新建高星仓库。')
+    if site := safe_url(site_url):
+        blocks.append(f'[查看 AI 与效率精选、历史榜单]({site})')
+    message = '\n\n'.join(blocks)
     # Defensive UTF-8 cap; normal five-item messages are substantially shorter.
     return message.encode('utf-8')[:4000].decode('utf-8', errors='ignore')
 
@@ -52,18 +82,17 @@ def parse_bark(raw):
 
 
 def build_bark_body(data):
-    lines = []
+    blocks = []
     for i, item in enumerate(data['overall_top5'], 1):
-        tags = '、'.join(c for c in ('AI 应用', '效率工具') if c in item['categories'])
-        suffix = (' ' + tags) if tags else ''
-        lines.append(f"{i}. {safe_text(item['full_name'], 50)} (+{item['stars_today']:,}){suffix}")
-        lines.append(f"   {safe_text(item['zh_tagline'], 35)}")
+        name = trim_utf8(safe_text(item['full_name'], 50), 64)
+        intro = trim_utf8(project_intro(item, 55), 150)
+        blocks.append(f"{i}. {name} · {project_heat(item)}\n{intro}")
     if data.get('repeating_hot'):
-        lines.append(repeating_line(data['repeating_hot'], 2, bark=True))
+        blocks.append(trim_utf8(repeating_line(data['repeating_hot'], 2, bark=True), 130))
     if data['source'] == 'github_search_fallback':
-        lines.append('注：本日为兜底榜，今日增星未知。')
-    lines.append('点击查看完整中文速读与 AI 精选')
-    body = '\n'.join(lines)
+        blocks.append('今日增星暂无数据。')
+    blocks.append('点击查看 AI 与效率精选')
+    body = '\n\n'.join(blocks)
     # Keep well below APNs 4 KB payload limit.
     return body.encode('utf-8')[:1500].decode('utf-8', errors='ignore')
 
@@ -107,8 +136,8 @@ def notify(data, config, dry_run=False):
         'body': build_bark_body(data),
         'group': 'GitHubHotDaily',
     }
-    if safe_url(config.site_url):
-        bark_payload['url'] = safe_url(config.site_url)[:500]
+    if site := safe_url(config.site_url):
+        bark_payload['url'] = site
     if config.bark_url and not bark_endpoint:
         LOG.warning('Bark 地址格式无效，已跳过；请填写 Bark App 复制的链接或设备 Key')
     channels = [

@@ -88,6 +88,18 @@ class FetcherTests(unittest.TestCase):
         self.assertEqual(p['_readme'], 'hello')
         self.assertEqual(p['stars_total'], 77)
 
+    def test_missing_description_uses_readme_intro(self):
+        f = Fetcher(Config())
+        missing = sample(description='')
+        existing = sample('b/project', description='Keep the repository description.')
+        intro = 'An **AI assistant** that searches documents and prepares a report.'
+        readme = f'# Project\n\n[![build](badge.svg)](https://example.com)\n\n```sh\nrun setup\n```\n\n{intro}'
+        with patch.object(f, 'readme', return_value=readme) as fetch:
+            f.fill_missing_descriptions([missing, existing])
+        fetch.assert_called_once_with(missing)
+        self.assertEqual(missing['description_raw'], intro.replace('**', ''))
+        self.assertEqual(existing['description_raw'], 'Keep the repository description.')
+
 
 class ClassifierTests(unittest.TestCase):
     def test_focus_and_resource_exclusion(self):
@@ -117,6 +129,7 @@ class SummaryTests(unittest.TestCase):
         call.assert_not_called()
         self.assertEqual(p['summary_mode'], 'fallback')
         self.assertIn('An AI assistant', p['zh_summary'])
+        self.assertEqual(p['zh_tagline'], 'An AI assistant')
         self.assertEqual(len(p['highlights']), 2)
 
     def test_translation_and_chinese(self):
@@ -178,9 +191,24 @@ class NotifyTests(unittest.TestCase):
         data['focus_top5'] = [sample('secret/focus')]
         message = build_message(data, 'https://example.com/')
         self.assertLessEqual(len(message.encode('utf-8')), 4000)
-        self.assertIn('[AI 应用]', message)
+        self.assertIn('· AI 应用', message)
         self.assertIn('https://example.com/', message)
         self.assertNotIn('secret/focus', message)
+
+    def test_legacy_fallback_keeps_source_text_and_labels_cumulative_stars(self):
+        data = daily()
+        data['overall_top5'] = [
+            dict(data['overall_top5'][0], zh_tagline='一个值得关注的开源项目',
+                 description_raw='Search documents and prepare a report.', source='github_search_fallback'),
+            dict(data['overall_top5'][0], zh_tagline='一个值得关注的开源项目', description_raw=''),
+        ]
+        for render in build_message, build_bark_body:
+            text = render(data)
+            self.assertIn('Search documents and prepare a report.', text)
+            self.assertIn('仓库暂无项目简介', text)
+            self.assertIn('累计 1,234 ★', text)
+            self.assertNotIn('值得关注', text)
+            self.assertIn('\n\n2. ', text)
 
     def test_channel_isolation(self):
         config = Config(wecom_webhook_url='https://example.com', wxpusher_app_token='test', wxpusher_uids=('uid',))

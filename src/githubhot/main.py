@@ -73,9 +73,13 @@ def main(argv=None):
         # Enrichment may disprove an initial focus match. Do not reintroduce overall or cooled projects.
         focus = [p for p in focus if p['focus_match']]
         selected = {p['full_name']: p for p in overall + focus}
+        fetcher.fill_missing_descriptions(selected.values())
         for item in selected.values():
             summarize(item, config)
             item.pop('_readme', None)
+        untranslated = sum(p['summary_mode'] == 'fallback' for p in selected.values())
+        if untranslated:
+            LOG.info('%s 个项目未生成中文摘要，使用仓库原文或 README 简介', untranslated)
         def ranked(items): return [dict(item, rank=i) for i, item in enumerate(items, 1)]
         modes = {p['summary_mode'] for p in selected.values()}
         data = dict(date=target_date, generated_at=now().isoformat(), source=source,
