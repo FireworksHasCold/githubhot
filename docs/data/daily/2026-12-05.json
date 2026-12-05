@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T15:11:02.335652+08:00",
+  "source": "github_trending",
+  "summary_mode": "fallback",
+  "stats": {
+    "trending_pool_size": 11,
+    "overall_count": 5,
+    "focus_count": 5,
+    "focus_in_overall": 3,
+    "cooldown_days": 7,
+    "filtered_recent_count": 0,
+    "repeating_hot_count": 0
+  },
+  "overall_top5": [
+    {
+      "full_name": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description_raw": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_total": 339796,
+      "forks": 28756,
+      "stars_today": 694,
+      "topics": [],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "一个值得关注的 AI 应用 开源项目",
+      "zh_summary": "一个值得关注的 AI 应用 开源项目。项目归入 AI 应用，主要使用 Shell，今日新增 694 Star，累计获得 339,796 Star。 原文简介：Skills for Real Engineers. Straight from my .agents directory.",
+      "highlights": [
+        "今日新增 694 Star",
+        "累计 339,796 Star · 28,756 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 1
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "owner": "andrewyng",
+      "name": "openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description_raw": "",
+      "language": "Python",
+      "stars_total": 20537,
+      "forks": 2989,
+      "stars_today": 297,
+      "topics": [],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "一个值得关注的 开源项目 开源项目",
+      "zh_summary": "一个值得关注的 开源项目 开源项目。项目归入 开源项目，主要使用 Python，今日新增 297 Star，累计获得 20,537 Star。",
+      "highlights": [
+        "今日新增 297 Star",
+        "累计 20,537 Star · 2,989 Fork"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 2
+    },
+    {
+      "full_name": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description_raw": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars_total": 21729,
+      "forks": 2666,
+      "stars_today": 279,
+      "topics": [],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "一个值得关注的 开源项目 开源项目",
+      "zh_summary": "一个值得关注的 开源项目 开源项目。项目归入 开源项目，主要使用 TypeScript，今日新增 279 Star，累计获得 21,729 Star。 原文简介：Cursor plugin specification and official plugins",
+      "highlights": [
+        "今日新增 279 Star",
+        "累计 21,729 Star · 2,666 Fork"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 3
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description_raw": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_total": 17445,
+      "forks": 1224,
+      "stars_today": 231,
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "categories": [
+        "AI 应用",
+        "前端界面"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "一个值得关注的 AI 应用、前端界面 开源项目",
+      "zh_summary": "一个值得关注的 AI 应用、前端界面 开源项目。项目归入 AI 应用、前端界面，主要使用 TypeScript，今日新增 231 Star，累计获得 17,445 Star。 原文简介：The Open Standard for Generative UI",
+      "highlights": [
+        "今日新增 231 Star",
+        "累计 17,445 Star · 1,224 Fork",
+        "项目主题：ag-ui、agent、agents"
+      ],
+      "suitable_for": "关注 AI 应用、前端界面 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 4
+    },
+    {
+      "full_name": "TauricResearch/TradingAgents",
+      "owner": "TauricResearch",
+      "name": "TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description_raw": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars_total": 125301,
+      "forks": 23960,
+      "stars_today": 215,
+      "topics": [
+        "agent",
+        "finance",
+        "llm",
+        "multiagent",
+        "trading"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "一个值得关注的 AI 应用 开源项目",
+      "zh_summary": "一个值得关注的 AI 应用 开源项目。项目归入 AI 应用，主要使用 TypeScript，今日新增 215 Star，累计获得 125,301 Star。 原文简介：TradingAgents: Towards Agentic Finance Research",
+      "highlights": [
+        "今日新增 215 Star",
+        "累计 125,301 Star · 23,960 Fork",
+        "项目主题：agent、finance、llm"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description_raw": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars_total": 60703,
+      "forks": 4946,
+      "stars_today": 158,
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "一个值得关注的 AI 应用、基础设施 开源项目",
+      "zh_summary": "一个值得关注的 AI 应用、基础设施 开源项目。项目归入 AI 应用、基础设施，主要使用 TypeScript，今日新增 158 Star，累计获得 60,703 Star。 原文简介：Chrome DevTools for coding agents",
+      "highlights": [
+        "今日新增 158 Star",
+        "累计 60,703 Star · 4,946 Fork",
+        "项目主题：browser、chrome、chrome-devtools"
+      ],
+      "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 1
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description_raw": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars_total": 31494,
+      "forks": 2608,
+      "stars_today": 66,
+      "topics": [
+        "acme",
+        "agents",
+        "ai-agents",
+        "certificate-management",
+        "devsecops",
+        "environment-variables",
+        "kubernetes",
+        "open-source",
+        "pam",
+        "pki",
+        "postgres",
+        "private-ca",
+        "privileged-access-management",
+        "secret-management",
+        "secret-manager",
+        "secrets",
+        "secrets-management",
+        "security",
+        "security-tools",
+        "vault"
+      ],
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "一个值得关注的 AI 应用、安全运维 开源项目",
+      "zh_summary": "一个值得关注的 AI 应用、安全运维 开源项目。项目归入 AI 应用、安全运维，主要使用 TypeScript，今日新增 66 Star，累计获得 31,494 Star。 原文简介：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "highlights": [
+        "今日新增 66 Star",
+        "累计 31,494 Star · 2,608 Fork",
+        "项目主题：acme、agents、ai-agents"
+      ],
+      "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 2
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description_raw": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_total": 7321,
+      "forks": 1478,
+      "stars_today": 28,
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "一个值得关注的 AI 应用、安全运维 开源项目",
+      "zh_summary": "一个值得关注的 AI 应用、安全运维 开源项目。项目归入 AI 应用、安全运维，主要使用 Python，今日新增 28 Star，累计获得 7,321 Star。 原文简介：Autonomous Hacking Agent for Red Team",
+      "highlights": [
+        "今日新增 28 Star",
+        "累计 7,321 Star · 1,478 Fork",
+        "项目主题：agent、ai、ai-penetration-testing"
+      ],
+      "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 3
+    },
+    {
+      "full_name": "wrong-nebula/forma",
+      "owner": "wrong-nebula",
+      "name": "forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description_raw": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "stars_total": 8161,
+      "forks": 664,
+      "stars_today": 0,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "一个值得关注的 AI 应用、基础设施 开源项目",
+      "zh_summary": "一个值得关注的 AI 应用、基础设施 开源项目。项目归入 AI 应用、基础设施，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 8,161 Star。 原文简介：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 8,161 Star · 664 Fork",
+        "项目主题：3d、3mf、ai-agents"
+      ],
+      "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 4
+    },
+    {
+      "full_name": "nexu-io/opengame",
+      "owner": "nexu-io",
+      "name": "opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description_raw": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "language": "TypeScript",
+      "stars_total": 5541,
+      "forks": 852,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "game-development",
+        "game-engine",
+        "indie-game",
+        "local-first",
+        "mcp",
+        "mini-games",
+        "playable-ads",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vibe-coding",
+        "wechat-minigame"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "一个值得关注的 AI 应用 开源项目",
+      "zh_summary": "一个值得关注的 AI 应用 开源项目。项目归入 AI 应用，主要使用 TypeScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 5,541 Star。 原文简介：The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 5,541 Star · 852 Fork",
+        "项目主题：agent-skills、ai-agents、ai-game-generator"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 5
+    }
+  ],
+  "repeating_hot": []
+}
