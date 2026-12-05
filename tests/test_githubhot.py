@@ -146,6 +146,15 @@ class SummaryTests(unittest.TestCase):
             self.assertIsNone(translate('test'))
             self.assertEqual(summarize(sample(), Config())['summary_mode'], 'fallback')
 
+    def test_translation_keeps_project_names(self):
+        item = sample('cursor/plugins', description='Cursor plugin specification and official plugins')
+        with patch('githubhot.summarizer.request_json', side_effect=[
+            [[['光标官方插件']]],
+            {'responseStatus': 200, 'responseData': {'translatedText': 'ZXQNAME0QXZ 的插件规范和官方插件'}},
+        ]) as call:
+            self.assertEqual(summarize(item, Config())['zh_tagline'], 'Cursor 的插件规范和官方插件')
+        self.assertIn('ZXQNAME0QXZ', call.call_args_list[0].args[0])
+
     def test_llm_and_invalid_json(self):
         result = dict(zh_tagline='中文定位', zh_summary='这是一个人工智能开源项目，面向关注开源生态与技术选型的开发者，具体能力以项目说明和实际运行结果为准。当前可以结合项目简介及真实热度信息进一步了解。', highlights=['真实简介', '开源项目'], suitable_for='开发者')
         with patch('githubhot.summarizer.request_json', return_value={'choices': [{'message': {'content': json.dumps(result)}}]}) as call:

@@ -26,21 +26,48 @@ def make_tagline(text, limit=35):
     return clipped.rstrip(' ，,;；:-—') + '…'
 
 
-def translate(text):
+def translate(text, protected=None):
+    def restore(output):
+        if not output or not re.search(r'[\u4e00-\u9fff]', output):
+            return None
+        for marker, name in (protected or {}).items():
+            output, count = re.subn(marker, lambda _: name, output, flags=re.I)
+            if count != text.count(marker):
+                return None
+        return output
+
     try:
         result = request_json('https://translate.googleapis.com/translate_a/single?' + urlencode(
             {'client': 'gtx', 'sl': 'auto', 'tl': 'zh-CN', 'dt': 't', 'q': text[:2000]}))
-        translated = ''.join(part[0] for part in result[0] if part[0])
-        if re.search(r'[\u4e00-\u9fff]', translated): return translated
+        translated = restore(''.join(part[0] for part in result[0] if part[0]))
+        if translated:
+            return translated
     except Exception:
         pass
     try:
         result = request_json('https://api.mymemory.translated.net/get?' + urlencode({'q': text[:450], 'langpair': 'en|zh-CN'}))
-        translated = result['responseData']['translatedText']
-        if result.get('responseStatus') == 200 and re.search(r'[\u4e00-\u9fff]', translated): return translated
+        if result.get('responseStatus') == 200:
+            return restore(result['responseData']['translatedText'])
     except Exception:
         pass
     return None
+
+
+def translate_description(item, text):
+    names = set(item['full_name'].lower().split('/'))
+    protected = {}
+
+    def protect(match):
+        word = match[0]
+        if word.lower() not in names:
+            return word
+        marker = f'ZXQNAME{len(protected)}QXZ'
+        protected[marker] = word
+        return marker
+
+    # Repository and owner names written as proper names should survive machine translation.
+    source = re.sub(r'\b[A-Z][A-Za-z0-9_-]+\b', protect, text[:450])
+    return translate(source, protected) if protected else translate(source)
 
 
 def summarize(item, config):
@@ -64,7 +91,8 @@ def summarize(item, config):
     original = item.get('description_raw', '')
     chinese_chars = len(re.findall(r'[\u4e00-\u9fff]', original))
     chinese = original if chinese_chars and chinese_chars / max(len(original), 1) > 0.35 else None
-    if not chinese and original and not config.disable_auto_translate: chinese = translate(original)
+    if not chinese and original and not config.disable_auto_translate:
+        chinese = translate_description(item, original)
     category = '、'.join(item['categories'])
     heat = (f"今日新增 {item['stars_today']:,} Star" if item.get('source') != 'github_search_fallback'
             else '近 14 天新建仓库，今日增星数据暂不可用')
