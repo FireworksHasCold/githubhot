@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-05",
-  "updated_at": "2026-12-05T15:11:02.336677+08:00",
+  "latest_date": "2026-12-06",
+  "updated_at": "2026-12-06T15:57:37.370350+08:00",
   "dates": [
+    {
+      "date": "2026-12-06",
+      "overall_top1": "VoltAgent/awesome-design-md",
+      "top1_stars_today": 1600,
+      "focus_in_overall": 2,
+      "file": "daily/2026-12-06.json"
+    },
     {
       "date": "2026-12-05",
       "overall_top1": "mattpocock/skills",

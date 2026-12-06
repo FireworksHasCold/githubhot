@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T15:57:37.369061+08:00",
+  "source": "github_trending",
+  "summary_mode": "auto_zh",
+  "stats": {
+    "trending_pool_size": 14,
+    "overall_count": 5,
+    "focus_count": 5,
+    "focus_in_overall": 2,
+    "cooldown_days": 7,
+    "filtered_recent_count": 5,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "owner": "VoltAgent",
+      "name": "awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description_raw": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "stars_total": 135182,
+      "forks": 14850,
+      "stars_today": 1600,
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "categories": [
+        "学习资源",
+        "前端界面"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。",
+      "zh_summary": "流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入您的项目中，让编码代理生成匹配的 UI。项目归入 学习资源、前端界面，主要使用 未标注语言，今日新增 1,600 Star，累计获得 135,182 Star。",
+      "highlights": [
+        "今日新增 1,600 Star",
+        "累计 135,182 Star · 14,850 Fork",
+        "项目主题：awesome-list、design-md、design-system"
+      ],
+      "suitable_for": "关注 学习资源、前端界面 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "owner": "Niko1221",
+      "name": "Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description_raw": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars_total": 52351,
+      "forks": 6062,
+      "stars_today": 804,
+      "topics": [],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装",
+      "zh_summary": "任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。项目归入 AI 应用，主要使用 C++，今日新增 804 Star，累计获得 52,351 Star。",
+      "highlights": [
+        "今日新增 804 Star",
+        "累计 52,351 Star · 6,062 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "Alishahryar1/free-claude-code",
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description_raw": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars_total": 77530,
+      "forks": 12114,
+      "stars_today": 397,
+      "topics": [],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（…",
+      "zh_summary": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 个工具）（1.3B+ 免费代币），现在可以从具有本机浏览器会话（多工具 + 多模型）的浏览器（如 OpenClaw）（支持语音 + ToS 友好）使用。项目归入 开源项目，主要使用 Python，今日新增 397 Star，累计获得 77,530 Star。",
+      "highlights": [
+        "今日新增 397 Star",
+        "累计 77,530 Star · 12,114 Fork"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description_raw": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars_total": 91375,
+      "forks": 39668,
+      "stars_today": 307,
+      "topics": [
+        "bitcoin",
+        "c-plus-plus",
+        "cryptocurrency",
+        "cryptography",
+        "p2p"
+      ],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "Bitcoin 核心集成/登台树",
+      "zh_summary": "Bitcoin 核心集成/登台树。项目归入 开源项目，主要使用 C++，今日新增 307 Star，累计获得 91,375 Star。",
+      "highlights": [
+        "今日新增 307 Star",
+        "累计 91,375 Star · 39,668 Fork",
+        "项目主题：bitcoin、c-plus-plus、cryptocurrency"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description_raw": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars_total": 81350,
+      "forks": 7683,
+      "stars_today": 181,
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "categories": [
+        "AI 应用",
+        "前端界面"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "用于运行和训练法学硕士和扩散模型的本地 UI",
+      "zh_summary": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。项目归入 AI 应用、前端界面，主要使用 Python，今日新增 181 Star，累计获得 81,350 Star。",
+      "highlights": [
+        "今日新增 181 Star",
+        "累计 81,350 Star · 7,683 Fork",
+        "项目主题：agent、ai、chatgpt"
+      ],
+      "suitable_for": "关注 AI 应用、前端界面 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "ggml-org/llama.cpp",
+      "owner": "ggml-org",
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description_raw": "LLM inference in C/C++",
+      "language": "C++",
+      "stars_total": 137758,
+      "forks": 26695,
+      "stars_today": 173,
+      "topics": [
+        "ggml"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "C/C++ 中的 LLM 推理",
+      "zh_summary": "C/C++ 中的 LLM 推理。项目归入 AI 应用，主要使用 C++，今日新增 173 Star，累计获得 137,758 Star。",
+      "highlights": [
+        "今日新增 173 Star",
+        "累计 137,758 Star · 26,695 Fork",
+        "项目主题：ggml"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "jundot/omlx",
+      "owner": "jundot",
+      "name": "omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description_raw": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars_total": 24563,
+      "forks": 2363,
+      "stars_today": 81,
+      "topics": [
+        "apple-silicon",
+        "inference-server",
+        "llm",
+        "macos",
+        "mlx",
+        "openai-api"
+      ],
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 — 从 macOS 菜单栏进行管理",
+      "zh_summary": "LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 — 从 macOS 菜单栏进行管理。项目归入 AI 应用、基础设施，主要使用 Python，今日新增 81 Star，累计获得 24,563 Star。",
+      "highlights": [
+        "今日新增 81 Star",
+        "累计 24,563 Star · 2,363 Fork",
+        "项目主题：apple-silicon、inference-server、llm"
+      ],
+      "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "sol1560/Captae",
+      "owner": "sol1560",
+      "name": "Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "description_raw": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "language": "Rust",
+      "stars_total": 2054,
+      "forks": 256,
+      "stars_today": 0,
+      "topics": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust",
+        "tauri",
+        "video-downloader",
+        "yt-dlp"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "适用于 macOS、Windows 和 Linux 的本地媒体下载器和库，带有浏览器扩展和用于 AI 助手的 MCP 服务器",
+      "zh_summary": "适用于 macOS、Windows 和 Linux 的本地媒体下载器和库，带有浏览器扩展和用于 AI 助手的 MCP 服务器。项目归入 AI 应用、效率工具，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 2,054 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 2,054 Star · 256 Fork",
+        "项目主题：browser-extension、downloader、mcp"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "owner": "paipiange",
+      "name": "uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "description_raw": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "language": "HTML",
+      "stars_total": 1271,
+      "forks": 261,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "学习资源"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "zh_summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）。项目归入 AI 应用、学习资源，主要使用 HTML，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,271 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,271 Star · 261 Fork"
+      ],
+      "suitable_for": "关注 AI 应用、学习资源 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+      "owner": "rinbayconra1977",
+      "name": "mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "description_raw": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "language": "",
+      "stars_total": 1228,
+      "forks": 26,
+      "stars_today": 0,
+      "topics": [
+        "ai-api",
+        "ai-models",
+        "api-gateway",
+        "artificial-intelligence",
+        "chatbot",
+        "claude",
+        "developer-tools",
+        "free-ai",
+        "free-api",
+        "free-llm",
+        "glm",
+        "gpt",
+        "institute",
+        "institute-of-technology",
+        "llm",
+        "llm-api",
+        "massachusetts-institute-of-technology",
+        "mit",
+        "openai-compatible",
+        "opencode"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "麻省理工学院 - 人工智能研究所。免费 AI API：所有顶级模型（Claude、GPT、GLM）均通过一个 OpenAI 兼容端点。永远免费。",
+      "zh_summary": "麻省理工学院 - 人工智能研究所。免费 AI API：所有顶级模型（Claude、GPT、GLM）均通过一个 OpenAI 兼容端点。永远免费。项目归入 AI 应用，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,228 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,228 Star · 26 Fork",
+        "项目主题：ai-api、ai-models、api-gateway"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_today": 1125,
+      "stars_total": 340737,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "stars_today": 964,
+      "stars_total": 18527,
+      "categories": [
+        "AI 应用",
+        "前端界面"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "stars_today": 499,
+      "stars_total": 32168,
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "stars_today": 345,
+      "stars_total": 61103,
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "stars_today": 274,
+      "stars_total": 21978,
+      "categories": [
+        "开源项目"
+      ],
+      "streak_days": 2
+    }
+  ]
+}
