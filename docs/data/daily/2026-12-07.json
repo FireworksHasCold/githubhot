@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T16:44:44.544257+08:00",
+  "source": "github_trending",
+  "summary_mode": "auto_zh",
+  "stats": {
+    "trending_pool_size": 12,
+    "overall_count": 5,
+    "focus_count": 5,
+    "focus_in_overall": 1,
+    "cooldown_days": 7,
+    "filtered_recent_count": 9,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "RinDig/icm-architect",
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description_raw": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars_total": 7728,
+      "forks": 699,
+      "stars_today": 2723,
+      "topics": [],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "代理技能：将任何流程、想法或问题设计成 ICM 工作空间（文件夹结构作为代理架构），或将现有文件夹重构为一个工作空间",
+      "zh_summary": "代理技能：将任何流程、想法或问题设计成 ICM 工作空间（文件夹结构作为代理架构），或将现有文件夹重构为一个工作空间。项目归入 AI 应用，主要使用 Python，今日新增 2,723 Star，累计获得 7,728 Star。",
+      "highlights": [
+        "今日新增 2,723 Star",
+        "累计 7,728 Star · 699 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "ArnasDon/wacrm",
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description_raw": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars_total": 3731,
+      "forks": 7546,
+      "stars_today": 357,
+      "topics": [
+        "crm",
+        "crm-template",
+        "mcp-server",
+        "nextjs",
+        "no-code",
+        "open-source-crm",
+        "sales-pipeline",
+        "self-hosted",
+        "shared-inbox",
+        "supabase",
+        "team-inbox",
+        "typescript",
+        "whatsapp",
+        "whatsapp-business-api",
+        "whatsapp-cloud-api",
+        "whatsapp-crm"
+      ],
+      "categories": [
+        "基础设施"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "适用于 WhatsApp 的自托管 CRM 模板——共享收件箱、联系人、销售渠道、群发消息和无代码自动化。分叉、贴牌、托管。",
+      "zh_summary": "适用于 WhatsApp 的自托管 CRM 模板——共享收件箱、联系人、销售渠道、群发消息和无代码自动化。分叉、贴牌、托管。项目归入 基础设施，主要使用 TypeScript，今日新增 357 Star，累计获得 3,731 Star。",
+      "highlights": [
+        "今日新增 357 Star",
+        "累计 3,731 Star · 7,546 Fork",
+        "项目主题：crm、crm-template、mcp-server"
+      ],
+      "suitable_for": "关注 基础设施 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "jesdga95/basalt",
+      "owner": "jesdga95",
+      "name": "basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description_raw": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars_total": 3657,
+      "forks": 689,
+      "stars_today": 304,
+      "topics": [],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+      "zh_summary": "针对 NVIDIA Blackwell 优化的本地推理引擎。项目归入 开源项目，主要使用 C++，今日新增 304 Star，累计获得 3,657 Star。",
+      "highlights": [
+        "今日新增 304 Star",
+        "累计 3,657 Star · 689 Fork"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "nvdriver/nvdriver",
+      "owner": "nvdriver",
+      "name": "nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "description_raw": "I am taking applications for co-maintainer, if you have been contributing and wish to help maintain this project, please reach out. eric@quixi.ai",
+      "language": "Rust",
+      "stars_total": 7416,
+      "forks": 945,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "我正在征集共同维护者。如果您一直在为项目做出贡献，并希望帮助维护该项目，请联系我。eric@quixi.ai",
+      "zh_summary": "我正在征集共同维护者。如果您一直在为项目做出贡献，并希望帮助维护该项目，请联系我。eric@quixi.ai。项目归入 开源项目，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 7,416 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 7,416 Star · 945 Fork"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "larpcity/larp",
+      "owner": "larpcity",
+      "name": "larp",
+      "url": "https://github.com/larpcity/larp",
+      "description_raw": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "language": "HLSL",
+      "stars_total": 7049,
+      "forks": 1277,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "larp（CNF 版本）- GPL-3.0 或更高版本 Xbox Series 至 Windows D3D12 兼容层源代码（提交 1c2a608）",
+      "zh_summary": "larp（CNF 版本）- GPL-3.0 或更高版本 Xbox Series 至 Windows D3D12 兼容层源代码（提交 1c2a608）。不含游戏文件、代码或资源。项目归入 开源项目，主要使用 HLSL，近 14 天新建仓库，今日增星数据暂不可用，累计获得 7,049 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 7,049 Star · 1,277 Fork"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "ibelick/skills",
+      "owner": "ibelick",
+      "name": "skills",
+      "url": "https://github.com/ibelick/skills",
+      "description_raw": "Making things with agents.",
+      "language": "Markdown",
+      "stars_total": 2096,
+      "forks": 81,
+      "stars_today": 0,
+      "topics": [
+        "skills"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "与代理商合作开展业务。",
+      "zh_summary": "与代理商合作开展业务。项目归入 AI 应用，主要使用 Markdown，近 14 天新建仓库，今日增星数据暂不可用，累计获得 2,096 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 2,096 Star · 81 Fork",
+        "项目主题：skills"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "owner": "okimesem1983",
+      "name": "blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "description_raw": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "language": "",
+      "stars_total": 1580,
+      "forks": 5,
+      "stars_today": 0,
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation",
+        "blender-mcp",
+        "blender-plugin",
+        "blender-scripting",
+        "bpy",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "llm",
+        "mcp",
+        "mcp-for-blender",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "opencode"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "适用于 Blender 的 AI 助手和 MCP 服务器：可视化聊天、场景工具、多代理工作流",
+      "zh_summary": "适用于 Blender 的 AI 助手和 MCP 服务器：可视化聊天、场景工具、多代理工作流。可与 ChatGPT/GPT、Claude、Gemini、Ollama、OpenCode 配合使用。Blender AI 插件、3D 智能助手、bpy Python 脚本、MCP 集成。项目归入 AI 应用、效率工具，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,580 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,580 Star · 5 Fork",
+        "项目主题：ai-agents、ai-assistant、blender"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "owner": "HKUDS",
+      "name": "Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description_raw": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "stars_total": 1314,
+      "forks": 137,
+      "stars_today": 0,
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "Game-Anything：玩游戏。学知识",
+      "zh_summary": "Game-Anything：玩游戏。学知识。项目归入 AI 应用，主要使用 JavaScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,314 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,314 Star · 137 Fork",
+        "项目主题：agentic-ai、ai-agents、browser-games"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "seeARMS/keystone",
+      "owner": "seeARMS",
+      "name": "keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "description_raw": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "language": "Python",
+      "stars_total": 1232,
+      "forks": 137,
+      "stars_today": 0,
+      "topics": [
+        "ai-key",
+        "computer-vision",
+        "home-assistant",
+        "homelab",
+        "local-ai",
+        "nvr",
+        "ollama",
+        "onvif",
+        "pgvector",
+        "proxmox",
+        "security-camera",
+        "self-hosted",
+        "ubiquiti",
+        "unifi",
+        "unifi-protect",
+        "unraid"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "适用于 UniFi Protect 的免费开源虚拟 AI Key 和 AI Port：使用本地模型进行纯英文搜索、事件描述和第三方摄像头检测。",
+      "zh_summary": "适用于 UniFi Protect 的免费开源虚拟 AI Key 和 AI Port：使用本地模型进行纯英文搜索、事件描述和第三方摄像头检测。项目归入 AI 应用、效率工具，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,232 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,232 Star · 137 Fork",
+        "项目主题：ai-key、computer-vision、home-assistant"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "xikhar/pixelcore",
+      "owner": "xikhar",
+      "name": "pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "description_raw": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "stars_total": 1145,
+      "forks": 106,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "用于制作像素艺术游戏和动画的 Agent 技能",
+      "zh_summary": "用于制作像素艺术游戏和动画的 Agent 技能。项目归入 AI 应用，主要使用 JavaScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,145 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,145 Star · 106 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "stars_today": 1170,
+      "stars_total": 55036,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "stars_today": 1056,
+      "stars_total": 19796,
+      "categories": [
+        "AI 应用",
+        "前端界面"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "stars_today": 702,
+      "stars_total": 32768,
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_today": 476,
+      "stars_total": 81831,
+      "categories": [
+        "AI 应用",
+        "前端界面"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "stars_today": 427,
+      "stars_total": 21674,
+      "categories": [
+        "开源项目"
+      ],
+      "streak_days": 2
+    }
+  ]
+}
