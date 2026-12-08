@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-07",
-  "updated_at": "2026-12-07T16:44:44.545266+08:00",
+  "latest_date": "2026-12-08",
+  "updated_at": "2026-12-08T19:06:54.501502+08:00",
   "dates": [
+    {
+      "date": "2026-12-08",
+      "overall_top1": "magnitudedev/magnitude",
+      "top1_stars_today": 1026,
+      "focus_in_overall": 2,
+      "file": "daily/2026-12-08.json"
+    },
     {
       "date": "2026-12-07",
       "overall_top1": "RinDig/icm-architect",
