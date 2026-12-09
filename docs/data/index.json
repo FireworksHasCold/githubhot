@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-08",
-  "updated_at": "2026-12-08T19:06:54.501502+08:00",
+  "latest_date": "2026-12-09",
+  "updated_at": "2026-12-09T19:50:30.600519+08:00",
   "dates": [
+    {
+      "date": "2026-12-09",
+      "overall_top1": "hindsightai/hindsight",
+      "top1_stars_today": 1563,
+      "focus_in_overall": 4,
+      "file": "daily/2026-12-09.json"
+    },
     {
       "date": "2026-12-08",
       "overall_top1": "magnitudedev/magnitude",
