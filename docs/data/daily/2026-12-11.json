@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:49:35.029519+08:00",
+  "source": "github_trending",
+  "summary_mode": "auto_zh",
+  "stats": {
+    "trending_pool_size": 12,
+    "overall_count": 5,
+    "focus_count": 5,
+    "focus_in_overall": 1,
+    "cooldown_days": 7,
+    "filtered_recent_count": 12,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "mxhm11cr/WSM",
+      "owner": "mxhm11cr",
+      "name": "WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "description_raw": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+      "language": "C++",
+      "stars_total": 6868,
+      "forks": 448,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "基础设施"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "在 Windows 上以独立窗口运行 macOS 应用",
+      "zh_summary": "在 Windows 上以独立窗口运行 macOS 应用。WSM 管理运行时，提供 Xcode、iOS 模拟器、USB 设备转发和桌面集成。macOS 27 支持处于实验阶段。项目归入 基础设施，主要使用 C++，近 14 天新建仓库，今日增星数据暂不可用，累计获得 6,868 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 6,868 Star · 448 Fork"
+      ],
+      "suitable_for": "关注 基础设施 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "tiann/iDroid",
+      "owner": "tiann",
+      "name": "iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description_raw": "Open an app. You're in iOS.",
+      "language": "C++",
+      "stars_total": 4168,
+      "forks": 527,
+      "stars_today": 0,
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "打开一个应用。您正在使用 iOS 系统。",
+      "zh_summary": "打开一个应用。您正在使用 iOS 系统。项目归入 开源项目，主要使用 C++，近 14 天新建仓库，今日增星数据暂不可用，累计获得 4,168 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 4,168 Star · 527 Fork",
+        "项目主题：android、ios、virtual-machine"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "owner": "RitOnchain",
+      "name": "awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description_raw": "Curated list of awesome Claude trading resources.",
+      "language": "Python",
+      "stars_total": 4155,
+      "forks": 616,
+      "stars_today": 0,
+      "topics": [
+        "algorithmic-trading",
+        "claude"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "学习资源"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "精选的优秀Claude交易资源列表。",
+      "zh_summary": "精选的优秀Claude交易资源列表。项目归入 学习资源，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 4,155 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 4,155 Star · 616 Fork",
+        "项目主题：algorithmic-trading、claude"
+      ],
+      "suitable_for": "关注 学习资源 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "openai/mcpfs",
+      "owner": "openai",
+      "name": "mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "description_raw": "MCP Filesystem Tools",
+      "language": "Rust",
+      "stars_total": 3656,
+      "forks": 204,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "MCP 文件系统工具",
+      "zh_summary": "MCP 文件系统工具。项目归入 开源项目，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 3,656 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 3,656 Star · 204 Fork"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "Nwflower/Reims-Go",
+      "owner": "Nwflower",
+      "name": "Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "description_raw": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "language": "Go",
+      "stars_total": 3609,
+      "forks": 295,
+      "stars_today": 0,
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine",
+        "vulkan",
+        "wails",
+        "whpx",
+        "windows"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "效率工具"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "适用于 Windows 的便携式 GPU 加速 macOS 虚拟机启动器。在 X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "zh_summary": "适用于 Windows 的便携式 GPU 加速 macOS 虚拟机启动器。在 X86 Windows 平台上运行带图形加速的 macOS 虚拟机。项目归入 效率工具，主要使用 Go，近 14 天新建仓库，今日增星数据暂不可用，累计获得 3,609 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 3,609 Star · 295 Fork",
+        "项目主题：golang、gpu-acceleration、macos"
+      ],
+      "suitable_for": "关注 效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "aporiafox/AI-Xue",
+      "owner": "aporiafox",
+      "name": "AI-Xue",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "description_raw": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+      "language": "Typst",
+      "stars_total": 808,
+      "forks": 99,
+      "stars_today": 0,
+      "topics": [
+        "ai",
+        "chinese",
+        "education",
+        "high-school",
+        "llm",
+        "textbook",
+        "typst"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "《AI学》（AI-Xue）",
+      "zh_summary": "《AI学》（AI-Xue）——免费阅读的高中人工智能与大语言模型数学教材（Typst + 互动实验室）。英文版第2卷（71页，20个练习）+中文版第1–2卷（178页）。文本 CC BY-NC-SA 4.0；Typst 主题和脚本 MIT。项目归入 AI 应用，主要使用 Typst，近 14 天新建仓库，今日增星数据暂不可用，累计获得 808 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 808 Star · 99 Fork",
+        "项目主题：ai、chinese、education"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "Root0ne/gguf-radar",
+      "owner": "Root0ne",
+      "name": "gguf-radar",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "description_raw": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "language": "Python",
+      "stars_total": 778,
+      "forks": 79,
+      "stars_today": 0,
+      "topics": [
+        "ai-security",
+        "gguf",
+        "llm-security",
+        "malware-analysis",
+        "safetensors",
+        "supply-chain-security",
+        "yara"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "检查 LLM 模型文件是否存在隐藏的恶意软件和被篡改的聊天模板，而无需运行这些文件，并生成 GGUF 文件的干净副本。",
+      "zh_summary": "检查 LLM 模型文件是否存在隐藏的恶意软件和被篡改的聊天模板，而无需运行这些文件，并生成 GGUF 文件的干净副本。项目归入 AI 应用、安全运维，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 778 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 778 Star · 79 Fork",
+        "项目主题：ai-security、gguf、llm-security"
+      ],
+      "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "JamesDimachkie/make-the-film",
+      "owner": "JamesDimachkie",
+      "name": "make-the-film",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "description_raw": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+      "language": "",
+      "stars_total": 764,
+      "forks": 76,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "creative-coding",
+        "cursor",
+        "ffmpeg",
+        "motion-graphics",
+        "opengl",
+        "shaders",
+        "video",
+        "video-generation"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "用于制作短片和动态作品的编码代理技能，根据公开的任务要求同步画面和声音",
+      "zh_summary": "用于制作短片和动态作品的编码代理技能，根据公开的任务要求同步画面和声音。项目归入 AI 应用，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 764 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 764 Star · 76 Fork",
+        "项目主题：agent-skills、claude-code、codex"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "mocasus/unprompted",
+      "owner": "mocasus",
+      "name": "unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "description_raw": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+      "language": "JavaScript",
+      "stars_total": 724,
+      "forks": 34,
+      "stars_today": 0,
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "cursor-rules",
+        "design-system",
+        "design-tokens",
+        "hermes-agent",
+        "mcp-server",
+        "openclaw",
+        "shadcn-ui",
+        "tailwindcss",
+        "ui-design",
+        "wcag",
+        "web-design"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "前端界面"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "艺术指导型网页设计引擎与针对 AI 编码代理的防失误过滤器：7 个经过 WCAG 检查的原型、Tailwind v4 和 shadcn 导出工具、6…",
+      "zh_summary": "艺术指导型网页设计引擎与针对 AI 编码代理的防失误过滤器：7 个经过 WCAG 检查的原型、Tailwind v4 和 shadcn 导出工具、67 项检查的证据门槛 + 自动修复功能，以及一个包含 6 款工具的 MCP 服务器。项目归入 AI 应用、前端界面，主要使用 JavaScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 724 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 724 Star · 34 Fork",
+        "项目主题：accessibility、agent-skills、ai-agents"
+      ],
+      "suitable_for": "关注 AI 应用、前端界面 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "onuncapca1973/patchmind-free-api-for-blender",
+      "owner": "onuncapca1973",
+      "name": "patchmind-free-api-for-blender",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "description_raw": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "language": "",
+      "stars_total": 714,
+      "forks": 8,
+      "stars_today": 0,
+      "topics": [
+        "3d-modeling",
+        "3d-sculpting",
+        "ai",
+        "ai-materials",
+        "ai-texturing",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "free-api",
+        "game-assets",
+        "generative-ai",
+        "inpainting",
+        "no-api-key",
+        "pbr-materials",
+        "stable-diffusion",
+        "texture-generation",
+        "texture-projection",
+        "windows"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "适用于 Blender 的免费 AI，仅编辑您所选的内容：绘制区域、选择面或点击对象，即可重新贴图、重新造型、雕刻或替换。无需 API 密钥。",
+      "zh_summary": "适用于 Blender 的免费 AI，仅编辑您所选的内容：绘制区域、选择面或点击对象，即可重新贴图、重新造型、雕刻或替换。无需 API 密钥。项目归入 AI 应用，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 714 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 714 Star · 8 Fork",
+        "项目主题：3d-modeling、3d-sculpting、ai"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars_today": 2236,
+      "stars_total": 69450,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "stars_today": 1750,
+      "stars_total": 16001,
+      "categories": [
+        "开源项目"
+      ],
+      "streak_days": 4
+    },
+    {
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "stars_today": 1193,
+      "stars_total": 10762,
+      "categories": [
+        "学习资源"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "stars_today": 1094,
+      "stars_total": 7036,
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "stars_today": 918,
+      "stars_total": 4287,
+      "categories": [
+        "前端界面",
+        "开发框架"
+      ],
+      "streak_days": 2
+    }
+  ]
+}

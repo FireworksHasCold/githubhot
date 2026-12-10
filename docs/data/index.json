@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-10",
-  "updated_at": "2026-12-10T22:43:06.495586+08:00",
+  "latest_date": "2026-12-11",
+  "updated_at": "2026-12-11T00:49:35.030613+08:00",
   "dates": [
+    {
+      "date": "2026-12-11",
+      "overall_top1": "mxhm11cr/WSM",
+      "top1_stars_today": 0,
+      "focus_in_overall": 1,
+      "file": "daily/2026-12-11.json"
+    },
     {
       "date": "2026-12-10",
       "overall_top1": "zed-industries/gpui",
