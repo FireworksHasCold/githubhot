@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T22:43:06.494245+08:00",
+  "source": "github_trending",
+  "summary_mode": "auto_zh",
+  "stats": {
+    "trending_pool_size": 12,
+    "overall_count": 5,
+    "focus_count": 5,
+    "focus_in_overall": 3,
+    "cooldown_days": 7,
+    "filtered_recent_count": 6,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "zed-industries/gpui",
+      "owner": "zed-industries",
+      "name": "gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description_raw": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars_total": 4176,
+      "forks": 101,
+      "stars_today": 918,
+      "topics": [
+        "cross-platform",
+        "desktop",
+        "framework",
+        "gpu",
+        "gpu-acceleration",
+        "gpui",
+        "gui",
+        "mobile",
+        "rust",
+        "web"
+      ],
+      "categories": [
+        "前端界面",
+        "开发框架"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "一个 GPU 加速的 Rust 开源 UI 框架，结合了立即模式和保留模式。 🚀",
+      "zh_summary": "一个 GPU 加速的 Rust 开源 UI 框架，结合了立即模式和保留模式。 🚀。项目归入 前端界面、开发框架，主要使用 Rust，今日新增 918 Star，累计获得 4,176 Star。",
+      "highlights": [
+        "今日新增 918 Star",
+        "累计 4,176 Star · 101 Fork",
+        "项目主题：cross-platform、desktop、framework"
+      ],
+      "suitable_for": "关注 前端界面、开发框架 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description_raw": "The agent that grows with you",
+      "language": "Python",
+      "stars_total": 269963,
+      "forks": 61641,
+      "stars_today": 376,
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "与您共同成长的代理商",
+      "zh_summary": "与您共同成长的代理商。项目归入 AI 应用，主要使用 Python，今日新增 376 Star，累计获得 269,963 Star。",
+      "highlights": [
+        "今日新增 376 Star",
+        "累计 269,963 Star · 61,641 Fork",
+        "项目主题：ai、ai-agent、ai-agents"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "elastic/elasticsearch",
+      "owner": "elastic",
+      "name": "elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "description_raw": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "stars_total": 79356,
+      "forks": 26192,
+      "stars_today": 233,
+      "topics": [
+        "elasticsearch",
+        "java",
+        "search-engine"
+      ],
+      "categories": [
+        "基础设施"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "免费开源、分布式、RESTful 搜索引擎",
+      "zh_summary": "免费开源、分布式、RESTful 搜索引擎。项目归入 基础设施，主要使用 Java，今日新增 233 Star，累计获得 79,356 Star。",
+      "highlights": [
+        "今日新增 233 Star",
+        "累计 79,356 Star · 26,192 Fork",
+        "项目主题：elasticsearch、java、search-engine"
+      ],
+      "suitable_for": "关注 基础设施 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "MiniMax-AI/minimax-code",
+      "owner": "MiniMax-AI",
+      "name": "minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description_raw": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "stars_total": 2844,
+      "forks": 355,
+      "stars_today": 200,
+      "topics": [
+        "coding-agents",
+        "harness",
+        "minimax"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "MiniMax 代码：在成本和注意力约束下提供情报",
+      "zh_summary": "MiniMax 代码：在成本和注意力约束下提供情报。项目归入 AI 应用，主要使用 TypeScript，今日新增 200 Star，累计获得 2,844 Star。",
+      "highlights": [
+        "今日新增 200 Star",
+        "累计 2,844 Star · 355 Fork",
+        "项目主题：coding-agents、harness、minimax"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "owner": "koala73",
+      "name": "worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description_raw": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars_total": 92071,
+      "forks": 14418,
+      "stars_today": 104,
+      "topics": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "zh_summary": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。项目归入 AI 应用、安全运维，主要使用 TypeScript，今日新增 104 Star，累计获得 92,071 Star。",
+      "highlights": [
+        "今日新增 104 Star",
+        "累计 92,071 Star · 14,418 Fork",
+        "项目主题：agent、ai、dashboard"
+      ],
+      "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "forcedotcom/sf-skills",
+      "owner": "forcedotcom",
+      "name": "sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description_raw": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars_total": 1267,
+      "forks": 425,
+      "stars_today": 4,
+      "topics": [],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "Salesforce 精选的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。",
+      "zh_summary": "Salesforce 精选的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。项目归入 AI 应用，主要使用 Python，今日新增 4 Star，累计获得 1,267 Star。",
+      "highlights": [
+        "今日新增 4 Star",
+        "累计 1,267 Star · 425 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "liebridunin1973/meshmuse",
+      "owner": "liebridunin1973",
+      "name": "meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "description_raw": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "language": "",
+      "stars_total": 1424,
+      "forks": 19,
+      "stars_today": 0,
+      "topics": [
+        "3d-modeling",
+        "ai-3d",
+        "ai-assistant",
+        "automation",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "lighting",
+        "llm",
+        "local-llm",
+        "materials",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "procedural-modeling",
+        "scene-generation",
+        "text-to-3d",
+        "windows"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "Blender 的 AI 助手和 MCP 桥接器：与本地或云模型聊天，在场景中构建对象、材质和灯光，并让外部 AI 客户端进行连接。",
+      "zh_summary": "Blender 的 AI 助手和 MCP 桥接器：与本地或云模型聊天，在场景中构建对象、材质和灯光，并让外部 AI 客户端进行连接。项目归入 AI 应用、效率工具，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,424 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,424 Star · 19 Fork",
+        "项目主题：3d-modeling、ai-3d、ai-assistant"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "Misakago/langcore-live2d-studio",
+      "owner": "Misakago",
+      "name": "langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description_raw": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "language": "TypeScript",
+      "stars_total": 1266,
+      "forks": 121,
+      "stars_today": 0,
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "前端界面"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "适用于 LangCore 的零 SDK WebGL2 Live2D Studio（47 部分 Nano Banana 3 装备、Physics3、本…",
+      "zh_summary": "适用于 LangCore 的零 SDK WebGL2 Live2D Studio（47 部分 Nano Banana 3 装备、Physics3、本地 ARKit 52 隐私面部跟踪、5 种语言桌面和移动 UI + 代理技能）。项目归入 AI 应用、前端界面，主要使用 TypeScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,266 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,266 Star · 121 Fork",
+        "项目主题：2d-animation、agent-skills、ai-agent"
+      ],
+      "suitable_for": "关注 AI 应用、前端界面 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "sarvarbekabdupattoyev/dictator-win",
+      "owner": "sarvarbekabdupattoyev",
+      "name": "dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "description_raw": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "language": "Python",
+      "stars_total": 820,
+      "forks": 7,
+      "stars_today": 0,
+      "topics": [
+        "agent-memory",
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "dictation",
+        "docker",
+        "hermes-agent",
+        "mcp",
+        "telegram",
+        "telegram-bot",
+        "whisper",
+        "windows",
+        "windows-automation"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "适用于 Windows 的开源 Hermes AI 代理",
+      "zh_summary": "适用于 Windows 的开源 Hermes AI 代理。控制应用程序、文件和 Chrome，在隔离的 Docker 中运行，通过 Telegram 发送任务，并在交互式图表中探索深度内存。项目归入 AI 应用、效率工具，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 820 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 820 Star · 7 Fork",
+        "项目主题：agent-memory、ai-agent、computer-use"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "NVlabs/nanolize",
+      "owner": "NVlabs",
+      "name": "nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description_raw": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "language": "Python",
+      "stars_total": 808,
+      "forks": 44,
+      "stars_today": 0,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "Nanolize 将任何存储库转换为 Nano 存储库",
+      "zh_summary": "Nanolize 将任何存储库转换为 Nano 存储库。代码减半，并保留所有（选定的）行为。     不和谐：https://discord.com/invite/dfVuTAB4GD。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 808 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 808 Star · 44 Fork",
+        "项目主题：ai-agents、claude-code、codex"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars_today": 2236,
+      "stars_total": 69237,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "stars_today": 1750,
+      "stars_total": 15876,
+      "categories": [
+        "开源项目"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "stars_today": 1193,
+      "stars_total": 10649,
+      "categories": [
+        "学习资源"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "stars_today": 1094,
+      "stars_total": 6944,
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars_today": 845,
+      "stars_total": 21289,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
+    }
+  ]
+}
