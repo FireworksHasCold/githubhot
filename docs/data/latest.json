@@ -1,238 +1,103 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T00:49:35.029519+08:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:20:02.433606+08:00",
   "source": "github_trending",
   "summary_mode": "auto_zh",
   "stats": {
-    "trending_pool_size": 12,
+    "trending_pool_size": 15,
     "overall_count": 5,
     "focus_count": 5,
-    "focus_in_overall": 1,
+    "focus_in_overall": 4,
     "cooldown_days": 7,
-    "filtered_recent_count": 12,
+    "filtered_recent_count": 8,
     "repeating_hot_count": 5
   },
   "overall_top5": [
     {
-      "full_name": "mxhm11cr/WSM",
-      "owner": "mxhm11cr",
-      "name": "WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "description_raw": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
-      "language": "C++",
-      "stars_total": 6868,
-      "forks": 448,
-      "stars_today": 0,
-      "topics": [],
-      "source": "github_search_fallback",
-      "categories": [
-        "基础设施"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "在 Windows 上以独立窗口运行 macOS 应用",
-      "zh_summary": "在 Windows 上以独立窗口运行 macOS 应用。WSM 管理运行时，提供 Xcode、iOS 模拟器、USB 设备转发和桌面集成。macOS 27 支持处于实验阶段。项目归入 基础设施，主要使用 C++，近 14 天新建仓库，今日增星数据暂不可用，累计获得 6,868 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 6,868 Star · 448 Fork"
-      ],
-      "suitable_for": "关注 基础设施 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 1
-    },
-    {
-      "full_name": "tiann/iDroid",
-      "owner": "tiann",
-      "name": "iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "description_raw": "Open an app. You're in iOS.",
-      "language": "C++",
-      "stars_total": 4168,
-      "forks": 527,
-      "stars_today": 0,
+      "full_name": "DietrichGebert/ponytail",
+      "owner": "DietrichGebert",
+      "name": "ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description_raw": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars_total": 209059,
+      "forks": 12174,
+      "stars_today": 645,
       "topics": [
-        "android",
-        "ios",
-        "virtual-machine"
-      ],
-      "source": "github_search_fallback",
-      "categories": [
-        "开源项目"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "打开一个应用。您正在使用 iOS 系统。",
-      "zh_summary": "打开一个应用。您正在使用 iOS 系统。项目归入 开源项目，主要使用 C++，近 14 天新建仓库，今日增星数据暂不可用，累计获得 4,168 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 4,168 Star · 527 Fork",
-        "项目主题：android、ios、virtual-machine"
-      ],
-      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 2
-    },
-    {
-      "full_name": "RitOnchain/awesome-claude-trading",
-      "owner": "RitOnchain",
-      "name": "awesome-claude-trading",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "description_raw": "Curated list of awesome Claude trading resources.",
-      "language": "Python",
-      "stars_total": 4155,
-      "forks": 616,
-      "stars_today": 0,
-      "topics": [
-        "algorithmic-trading",
-        "claude"
-      ],
-      "source": "github_search_fallback",
-      "categories": [
-        "学习资源"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "精选的优秀Claude交易资源列表。",
-      "zh_summary": "精选的优秀Claude交易资源列表。项目归入 学习资源，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 4,155 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 4,155 Star · 616 Fork",
-        "项目主题：algorithmic-trading、claude"
-      ],
-      "suitable_for": "关注 学习资源 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 3
-    },
-    {
-      "full_name": "openai/mcpfs",
-      "owner": "openai",
-      "name": "mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "description_raw": "MCP Filesystem Tools",
-      "language": "Rust",
-      "stars_total": 3656,
-      "forks": 204,
-      "stars_today": 0,
-      "topics": [],
-      "source": "github_search_fallback",
-      "categories": [
-        "开源项目"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "MCP 文件系统工具",
-      "zh_summary": "MCP 文件系统工具。项目归入 开源项目，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 3,656 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 3,656 Star · 204 Fork"
-      ],
-      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 4
-    },
-    {
-      "full_name": "Nwflower/Reims-Go",
-      "owner": "Nwflower",
-      "name": "Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "description_raw": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "language": "Go",
-      "stars_total": 3609,
-      "forks": 295,
-      "stars_today": 0,
-      "topics": [
-        "golang",
-        "gpu-acceleration",
-        "macos",
-        "qemu",
-        "reims-vgpu",
-        "virtual-machine",
-        "vulkan",
-        "wails",
-        "whpx",
-        "windows"
-      ],
-      "source": "github_search_fallback",
-      "categories": [
-        "效率工具"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": true,
-      "focus_match": true,
-      "zh_tagline": "适用于 Windows 的便携式 GPU 加速 macOS 虚拟机启动器。在 X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "zh_summary": "适用于 Windows 的便携式 GPU 加速 macOS 虚拟机启动器。在 X86 Windows 平台上运行带图形加速的 macOS 虚拟机。项目归入 效率工具，主要使用 Go，近 14 天新建仓库，今日增星数据暂不可用，累计获得 3,609 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 3,609 Star · 295 Fork",
-        "项目主题：golang、gpu-acceleration、macos"
-      ],
-      "suitable_for": "关注 效率工具 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 5
-    }
-  ],
-  "focus_top5": [
-    {
-      "full_name": "aporiafox/AI-Xue",
-      "owner": "aporiafox",
-      "name": "AI-Xue",
-      "url": "https://github.com/aporiafox/AI-Xue",
-      "description_raw": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
-      "language": "Typst",
-      "stars_total": 808,
-      "forks": 99,
-      "stars_today": 0,
-      "topics": [
-        "ai",
-        "chinese",
-        "education",
-        "high-school",
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
         "llm",
-        "textbook",
-        "typst"
+        "prompt-engineering",
+        "yagni"
       ],
-      "source": "github_search_fallback",
       "categories": [
         "AI 应用"
       ],
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "《AI学》（AI-Xue）",
-      "zh_summary": "《AI学》（AI-Xue）——免费阅读的高中人工智能与大语言模型数学教材（Typst + 互动实验室）。英文版第2卷（71页，20个练习）+中文版第1–2卷（178页）。文本 CC BY-NC-SA 4.0；Typst 主题和脚本 MIT。项目归入 AI 应用，主要使用 Typst，近 14 天新建仓库，今日增星数据暂不可用，累计获得 808 Star。",
+      "zh_tagline": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。",
+      "zh_summary": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。项目归入 AI 应用，主要使用 JavaScript，今日新增 645 Star，累计获得 209,059 Star。",
       "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 808 Star · 99 Fork",
-        "项目主题：ai、chinese、education"
+        "今日新增 645 Star",
+        "累计 209,059 Star · 12,174 Fork",
+        "项目主题：agent-skills、ai-agents、claude"
       ],
       "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 1
     },
     {
-      "full_name": "Root0ne/gguf-radar",
-      "owner": "Root0ne",
-      "name": "gguf-radar",
-      "url": "https://github.com/Root0ne/gguf-radar",
-      "description_raw": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "language": "Python",
-      "stars_total": 778,
-      "forks": 79,
-      "stars_today": 0,
+      "full_name": "xtool-org/xtool",
+      "owner": "xtool-org",
+      "name": "xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description_raw": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "stars_total": 17292,
+      "forks": 1153,
+      "stars_today": 531,
       "topics": [
-        "ai-security",
-        "gguf",
-        "llm-security",
-        "malware-analysis",
-        "safetensors",
-        "supply-chain-security",
-        "yara"
+        "ios",
+        "linux",
+        "swift",
+        "swift-package-manager",
+        "windows",
+        "xcode"
       ],
-      "source": "github_search_fallback",
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "跨平台 Xcode 替换。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用程序。",
+      "zh_summary": "跨平台 Xcode 替换。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用程序。项目归入 开源项目，主要使用 Swift，今日新增 531 Star，累计获得 17,292 Star。",
+      "highlights": [
+        "今日新增 531 Star",
+        "累计 17,292 Star · 1,153 Fork",
+        "项目主题：ios、linux、swift"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "cloudflare/security-audit-skill",
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description_raw": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars_total": 84748,
+      "forks": 5831,
+      "stars_today": 453,
+      "topics": [],
       "categories": [
         "AI 应用",
         "安全运维"
@@ -240,208 +105,347 @@
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "检查 LLM 模型文件是否存在隐藏的恶意软件和被篡改的聊天模板，而无需运行这些文件，并生成 GGUF 文件的干净副本。",
-      "zh_summary": "检查 LLM 模型文件是否存在隐藏的恶意软件和被篡改的聊天模板，而无需运行这些文件，并生成 GGUF 文件的干净副本。项目归入 AI 应用、安全运维，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 778 Star。",
+      "zh_tagline": "用于多阶段安全审计的编码代理技能，具有独立验证、机器可读的结果",
+      "zh_summary": "用于多阶段安全审计的编码代理技能，具有独立验证、机器可读的结果。项目归入 AI 应用、安全运维，主要使用 JavaScript，今日新增 453 Star，累计获得 84,748 Star。",
       "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 778 Star · 79 Fork",
-        "项目主题：ai-security、gguf、llm-security"
+        "今日新增 453 Star",
+        "累计 84,748 Star · 5,831 Fork"
       ],
       "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 2
-    },
-    {
-      "full_name": "JamesDimachkie/make-the-film",
-      "owner": "JamesDimachkie",
-      "name": "make-the-film",
-      "url": "https://github.com/JamesDimachkie/make-the-film",
-      "description_raw": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
-      "language": "",
-      "stars_total": 764,
-      "forks": 76,
-      "stars_today": 0,
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "codex",
-        "creative-coding",
-        "cursor",
-        "ffmpeg",
-        "motion-graphics",
-        "opengl",
-        "shaders",
-        "video",
-        "video-generation"
-      ],
-      "source": "github_search_fallback",
-      "categories": [
-        "AI 应用"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": false,
-      "focus_match": true,
-      "zh_tagline": "用于制作短片和动态作品的编码代理技能，根据公开的任务要求同步画面和声音",
-      "zh_summary": "用于制作短片和动态作品的编码代理技能，根据公开的任务要求同步画面和声音。项目归入 AI 应用，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 764 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 764 Star · 76 Fork",
-        "项目主题：agent-skills、claude-code、codex"
-      ],
-      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 3
     },
     {
-      "full_name": "mocasus/unprompted",
-      "owner": "mocasus",
-      "name": "unprompted",
-      "url": "https://github.com/mocasus/unprompted",
-      "description_raw": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-      "language": "JavaScript",
-      "stars_total": 724,
-      "forks": 34,
-      "stars_today": 0,
+      "full_name": "KKKKhazix/khazix-skills",
+      "owner": "KKKKhazix",
+      "name": "khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description_raw": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "language": "Python",
+      "stars_total": 23384,
+      "forks": 2459,
+      "stars_today": 175,
       "topics": [
-        "accessibility",
         "agent-skills",
         "ai-agents",
-        "anti-slop",
-        "antigravity",
+        "claude",
         "claude-code",
         "codex",
-        "cursor",
-        "cursor-rules",
-        "design-system",
-        "design-tokens",
-        "hermes-agent",
-        "mcp-server",
-        "openclaw",
-        "shadcn-ui",
-        "tailwindcss",
-        "ui-design",
-        "wcag",
-        "web-design"
+        "developer-tools",
+        "llm",
+        "skills",
+        "vibe-coding"
       ],
-      "source": "github_search_fallback",
-      "categories": [
-        "AI 应用",
-        "前端界面"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": false,
-      "focus_match": true,
-      "zh_tagline": "艺术指导型网页设计引擎与针对 AI 编码代理的防失误过滤器：7 个经过 WCAG 检查的原型、Tailwind v4 和 shadcn 导出工具、6…",
-      "zh_summary": "艺术指导型网页设计引擎与针对 AI 编码代理的防失误过滤器：7 个经过 WCAG 检查的原型、Tailwind v4 和 shadcn 导出工具、67 项检查的证据门槛 + 自动修复功能，以及一个包含 6 款工具的 MCP 服务器。项目归入 AI 应用、前端界面，主要使用 JavaScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 724 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 724 Star · 34 Fork",
-        "项目主题：accessibility、agent-skills、ai-agents"
-      ],
-      "suitable_for": "关注 AI 应用、前端界面 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 4
-    },
-    {
-      "full_name": "onuncapca1973/patchmind-free-api-for-blender",
-      "owner": "onuncapca1973",
-      "name": "patchmind-free-api-for-blender",
-      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-      "description_raw": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "language": "",
-      "stars_total": 714,
-      "forks": 8,
-      "stars_today": 0,
-      "topics": [
-        "3d-modeling",
-        "3d-sculpting",
-        "ai",
-        "ai-materials",
-        "ai-texturing",
-        "blender",
-        "blender-addon",
-        "blender-extension",
-        "creative-tools",
-        "free-api",
-        "game-assets",
-        "generative-ai",
-        "inpainting",
-        "no-api-key",
-        "pbr-materials",
-        "stable-diffusion",
-        "texture-generation",
-        "texture-projection",
-        "windows"
-      ],
-      "source": "github_search_fallback",
       "categories": [
         "AI 应用"
       ],
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "适用于 Blender 的免费 AI，仅编辑您所选的内容：绘制区域、选择面或点击对象，即可重新贴图、重新造型、雕刻或替换。无需 API 密钥。",
-      "zh_summary": "适用于 Blender 的免费 AI，仅编辑您所选的内容：绘制区域、选择面或点击对象，即可重新贴图、重新造型、雕刻或替换。无需 API 密钥。项目归入 AI 应用，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 714 Star。",
+      "zh_tagline": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、…",
+      "zh_summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents。项目归入 AI 应用，主要使用 Python，今日新增 175 Star，累计获得 23,384 Star。",
       "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 714 Star · 8 Fork",
-        "项目主题：3d-modeling、3d-sculpting、ai"
+        "今日新增 175 Star",
+        "累计 23,384 Star · 2,459 Fork",
+        "项目主题：agent-skills、ai-agents、claude"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "weave-os/router",
+      "owner": "weave-os",
+      "name": "router",
+      "url": "https://github.com/weave-os/router",
+      "description_raw": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "stars_total": 5915,
+      "forks": 301,
+      "stars_today": 93,
+      "topics": [
+        "agentic-coding",
+        "ai-gateway",
+        "anthropic",
+        "claude-code",
+        "codex",
+        "model-router",
+        "openai-compatible"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "代理系统的模型路由器。在 <50 毫秒内将每个提示路由到正确的模型。只需更改端点即可将成本削减 40-70%。",
+      "zh_summary": "代理系统的模型路由器。在 <50 毫秒内将每个提示路由到正确的模型。只需更改端点即可将成本削减 40-70%。项目归入 AI 应用，主要使用 Go，今日新增 93 Star，累计获得 5,915 Star。",
+      "highlights": [
+        "今日新增 93 Star",
+        "累计 5,915 Star · 301 Fork",
+        "项目主题：agentic-coding、ai-gateway、anthropic"
       ],
       "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 5
     }
   ],
-  "repeating_hot": [
+  "focus_top5": [
     {
-      "full_name": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "stars_today": 2236,
-      "stars_total": 69450,
+      "full_name": "MervinPraison/PraisonAI",
+      "owner": "MervinPraison",
+      "name": "PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description_raw": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars_total": 9983,
+      "forks": 1725,
+      "stars_today": 24,
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agent-framework",
+        "ai-agent-sdk",
+        "ai-agents",
+        "ai-agents-sdk",
+        "aiagents",
+        "air-gapped",
+        "framework",
+        "llm",
+        "multi-agent",
+        "multi-agent-system",
+        "multi-agents",
+        "on-premise",
+        "openclaw",
+        "private-ai",
+        "python",
+        "regulated-industries",
+        "self-hosted"
+      ],
+      "categories": [
+        "AI 应用",
+        "开发框架"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "适用于受到严格监管的团队以及任何希望在自己的计算机上使用人工智能的人的私人人工智能代理。完全离线运行的开源 Python 代理框架。",
+      "zh_summary": "适用于受到严格监管的团队以及任何希望在自己的计算机上使用人工智能的人的私人人工智能代理。完全离线运行的开源 Python 代理框架。项目归入 AI 应用、开发框架，主要使用 Python，今日新增 24 Star，累计获得 9,983 Star。",
+      "highlights": [
+        "今日新增 24 Star",
+        "累计 9,983 Star · 1,725 Fork",
+        "项目主题：agents、ai、ai-agent-framework"
+      ],
+      "suitable_for": "关注 AI 应用、开发框架 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "owner": "51bodila",
+      "name": "all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description_raw": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "language": "Python",
+      "stars_total": 4095,
+      "forks": 404,
+      "stars_today": 0,
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "source": "github_search_fallback",
       "categories": [
         "AI 应用"
       ],
-      "streak_days": 3
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "您的计算机或手机上的未经审查的人工智能。一个命令会检查您的设备，选择排名最高的型号，然后在 Ollama 中安装和调整它。免费、离线、私密。",
+      "zh_summary": "您的计算机或手机上的未经审查的人工智能。一个命令会检查您的设备，选择排名最高的型号，然后在 Ollama 中安装和调整它。免费、离线、私密。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 4,095 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 4,095 Star · 404 Fork",
+        "项目主题：abliterated、cli、gguf"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
     },
     {
-      "full_name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "stars_today": 1750,
-      "stars_total": 16001,
-      "categories": [
-        "开源项目"
+      "full_name": "Covex-Code/covex-neuron",
+      "owner": "Covex-Code",
+      "name": "covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "description_raw": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "language": "Python",
+      "stars_total": 3270,
+      "forks": 1672,
+      "stars_today": 0,
+      "topics": [
+        "aws-trainium",
+        "llm-inference",
+        "mixture-of-experts",
+        "neuron-sdk",
+        "nki",
+        "pytorch",
+        "vllm"
       ],
-      "streak_days": 4
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "开发框架"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "基于 vLLM 构建的性能设计生产 LLM 推理引擎和适用于 AWS Trainium 的 NKI 内核堆栈。",
+      "zh_summary": "基于 vLLM 构建的性能设计生产 LLM 推理引擎和适用于 AWS Trainium 的 NKI 内核堆栈。项目归入 AI 应用、开发框架，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 3,270 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 3,270 Star · 1,672 Fork",
+        "项目主题：aws-trainium、llm-inference、mixture-of-experts"
+      ],
+      "suitable_for": "关注 AI 应用、开发框架 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "maobao-ai/banana3-25d-parallax",
+      "owner": "maobao-ai",
+      "name": "banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "description_raw": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "language": "Python",
+      "stars_total": 830,
+      "forks": 72,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "使用 Nano Banana 3 原生 RGBA 层分解将一张平面图像转换为 60fps 2.5D 视差卷轴 — 真实 3D 深度、自动修复遮挡、零…",
+      "zh_summary": "使用 Nano Banana 3 原生 RGBA 层分解将一张平面图像转换为 60fps 2.5D 视差卷轴 — 真实 3D 深度、自动修复遮挡、零 AI 变形。 （反重力特工技能）。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 830 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 830 Star · 72 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "erkamyaman/sleepytoken",
+      "owner": "erkamyaman",
+      "name": "sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description_raw": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "language": "Rust",
+      "stars_total": 803,
+      "forks": 73,
+      "stars_today": 0,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "在您睡觉时花费剩余的 AI 代币，将笔记中的想法转化为项目。",
+      "zh_summary": "在您睡觉时花费剩余的 AI 代币，将笔记中的想法转化为项目。项目归入 AI 应用、效率工具，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 803 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 803 Star · 73 Fork",
+        "项目主题：ai、ai-agents、automation"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars_today": 1555,
+      "stars_total": 22799,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
     },
     {
       "full_name": "XiaomingX/ai-money-maker-handbook",
       "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "stars_today": 1193,
-      "stars_total": 10762,
+      "stars_today": 1312,
+      "stars_total": 11958,
       "categories": [
         "学习资源"
       ],
-      "streak_days": 3
+      "streak_days": 4
     },
     {
-      "full_name": "PurpleDoubleD/locally-uncensored",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "stars_today": 1094,
-      "stars_total": 7036,
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars_today": 1288,
+      "stars_total": 70545,
       "categories": [
-        "AI 应用",
-        "基础设施"
+        "AI 应用"
       ],
-      "streak_days": 3
+      "streak_days": 4
     },
     {
       "full_name": "zed-industries/gpui",
       "url": "https://github.com/zed-industries/gpui",
-      "stars_today": 918,
-      "stars_total": 4287,
+      "stars_today": 1078,
+      "stars_total": 5215,
       "categories": [
         "前端界面",
         "开发框架"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "stars_today": 673,
+      "stars_total": 92768,
+      "categories": [
+        "AI 应用",
+        "安全运维"
       ],
       "streak_days": 2
     }

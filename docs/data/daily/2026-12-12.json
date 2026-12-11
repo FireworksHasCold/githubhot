@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:20:02.433606+08:00",
+  "source": "github_trending",
+  "summary_mode": "auto_zh",
+  "stats": {
+    "trending_pool_size": 15,
+    "overall_count": 5,
+    "focus_count": 5,
+    "focus_in_overall": 4,
+    "cooldown_days": 7,
+    "filtered_recent_count": 8,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "owner": "DietrichGebert",
+      "name": "ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description_raw": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars_total": 209059,
+      "forks": 12174,
+      "stars_today": 645,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。",
+      "zh_summary": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。项目归入 AI 应用，主要使用 JavaScript，今日新增 645 Star，累计获得 209,059 Star。",
+      "highlights": [
+        "今日新增 645 Star",
+        "累计 209,059 Star · 12,174 Fork",
+        "项目主题：agent-skills、ai-agents、claude"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "xtool-org/xtool",
+      "owner": "xtool-org",
+      "name": "xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description_raw": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "stars_total": 17292,
+      "forks": 1153,
+      "stars_today": 531,
+      "topics": [
+        "ios",
+        "linux",
+        "swift",
+        "swift-package-manager",
+        "windows",
+        "xcode"
+      ],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "跨平台 Xcode 替换。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用程序。",
+      "zh_summary": "跨平台 Xcode 替换。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用程序。项目归入 开源项目，主要使用 Swift，今日新增 531 Star，累计获得 17,292 Star。",
+      "highlights": [
+        "今日新增 531 Star",
+        "累计 17,292 Star · 1,153 Fork",
+        "项目主题：ios、linux、swift"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "cloudflare/security-audit-skill",
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description_raw": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars_total": 84748,
+      "forks": 5831,
+      "stars_today": 453,
+      "topics": [],
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "用于多阶段安全审计的编码代理技能，具有独立验证、机器可读的结果",
+      "zh_summary": "用于多阶段安全审计的编码代理技能，具有独立验证、机器可读的结果。项目归入 AI 应用、安全运维，主要使用 JavaScript，今日新增 453 Star，累计获得 84,748 Star。",
+      "highlights": [
+        "今日新增 453 Star",
+        "累计 84,748 Star · 5,831 Fork"
+      ],
+      "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "KKKKhazix/khazix-skills",
+      "owner": "KKKKhazix",
+      "name": "khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description_raw": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "language": "Python",
+      "stars_total": 23384,
+      "forks": 2459,
+      "stars_today": 175,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "llm",
+        "skills",
+        "vibe-coding"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、…",
+      "zh_summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents。项目归入 AI 应用，主要使用 Python，今日新增 175 Star，累计获得 23,384 Star。",
+      "highlights": [
+        "今日新增 175 Star",
+        "累计 23,384 Star · 2,459 Fork",
+        "项目主题：agent-skills、ai-agents、claude"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "weave-os/router",
+      "owner": "weave-os",
+      "name": "router",
+      "url": "https://github.com/weave-os/router",
+      "description_raw": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "stars_total": 5915,
+      "forks": 301,
+      "stars_today": 93,
+      "topics": [
+        "agentic-coding",
+        "ai-gateway",
+        "anthropic",
+        "claude-code",
+        "codex",
+        "model-router",
+        "openai-compatible"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "代理系统的模型路由器。在 <50 毫秒内将每个提示路由到正确的模型。只需更改端点即可将成本削减 40-70%。",
+      "zh_summary": "代理系统的模型路由器。在 <50 毫秒内将每个提示路由到正确的模型。只需更改端点即可将成本削减 40-70%。项目归入 AI 应用，主要使用 Go，今日新增 93 Star，累计获得 5,915 Star。",
+      "highlights": [
+        "今日新增 93 Star",
+        "累计 5,915 Star · 301 Fork",
+        "项目主题：agentic-coding、ai-gateway、anthropic"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "MervinPraison/PraisonAI",
+      "owner": "MervinPraison",
+      "name": "PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description_raw": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars_total": 9983,
+      "forks": 1725,
+      "stars_today": 24,
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agent-framework",
+        "ai-agent-sdk",
+        "ai-agents",
+        "ai-agents-sdk",
+        "aiagents",
+        "air-gapped",
+        "framework",
+        "llm",
+        "multi-agent",
+        "multi-agent-system",
+        "multi-agents",
+        "on-premise",
+        "openclaw",
+        "private-ai",
+        "python",
+        "regulated-industries",
+        "self-hosted"
+      ],
+      "categories": [
+        "AI 应用",
+        "开发框架"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "适用于受到严格监管的团队以及任何希望在自己的计算机上使用人工智能的人的私人人工智能代理。完全离线运行的开源 Python 代理框架。",
+      "zh_summary": "适用于受到严格监管的团队以及任何希望在自己的计算机上使用人工智能的人的私人人工智能代理。完全离线运行的开源 Python 代理框架。项目归入 AI 应用、开发框架，主要使用 Python，今日新增 24 Star，累计获得 9,983 Star。",
+      "highlights": [
+        "今日新增 24 Star",
+        "累计 9,983 Star · 1,725 Fork",
+        "项目主题：agents、ai、ai-agent-framework"
+      ],
+      "suitable_for": "关注 AI 应用、开发框架 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "owner": "51bodila",
+      "name": "all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description_raw": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "language": "Python",
+      "stars_total": 4095,
+      "forks": 404,
+      "stars_today": 0,
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "您的计算机或手机上的未经审查的人工智能。一个命令会检查您的设备，选择排名最高的型号，然后在 Ollama 中安装和调整它。免费、离线、私密。",
+      "zh_summary": "您的计算机或手机上的未经审查的人工智能。一个命令会检查您的设备，选择排名最高的型号，然后在 Ollama 中安装和调整它。免费、离线、私密。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 4,095 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 4,095 Star · 404 Fork",
+        "项目主题：abliterated、cli、gguf"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "Covex-Code/covex-neuron",
+      "owner": "Covex-Code",
+      "name": "covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "description_raw": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "language": "Python",
+      "stars_total": 3270,
+      "forks": 1672,
+      "stars_today": 0,
+      "topics": [
+        "aws-trainium",
+        "llm-inference",
+        "mixture-of-experts",
+        "neuron-sdk",
+        "nki",
+        "pytorch",
+        "vllm"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "开发框架"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "基于 vLLM 构建的性能设计生产 LLM 推理引擎和适用于 AWS Trainium 的 NKI 内核堆栈。",
+      "zh_summary": "基于 vLLM 构建的性能设计生产 LLM 推理引擎和适用于 AWS Trainium 的 NKI 内核堆栈。项目归入 AI 应用、开发框架，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 3,270 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 3,270 Star · 1,672 Fork",
+        "项目主题：aws-trainium、llm-inference、mixture-of-experts"
+      ],
+      "suitable_for": "关注 AI 应用、开发框架 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "maobao-ai/banana3-25d-parallax",
+      "owner": "maobao-ai",
+      "name": "banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "description_raw": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "language": "Python",
+      "stars_total": 830,
+      "forks": 72,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "使用 Nano Banana 3 原生 RGBA 层分解将一张平面图像转换为 60fps 2.5D 视差卷轴 — 真实 3D 深度、自动修复遮挡、零…",
+      "zh_summary": "使用 Nano Banana 3 原生 RGBA 层分解将一张平面图像转换为 60fps 2.5D 视差卷轴 — 真实 3D 深度、自动修复遮挡、零 AI 变形。 （反重力特工技能）。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 830 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 830 Star · 72 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "erkamyaman/sleepytoken",
+      "owner": "erkamyaman",
+      "name": "sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description_raw": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "language": "Rust",
+      "stars_total": 803,
+      "forks": 73,
+      "stars_today": 0,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "在您睡觉时花费剩余的 AI 代币，将笔记中的想法转化为项目。",
+      "zh_summary": "在您睡觉时花费剩余的 AI 代币，将笔记中的想法转化为项目。项目归入 AI 应用、效率工具，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 803 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 803 Star · 73 Fork",
+        "项目主题：ai、ai-agents、automation"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars_today": 1555,
+      "stars_total": 22799,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "stars_today": 1312,
+      "stars_total": 11958,
+      "categories": [
+        "学习资源"
+      ],
+      "streak_days": 4
+    },
+    {
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "stars_today": 1288,
+      "stars_total": 70545,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 4
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "stars_today": 1078,
+      "stars_total": 5215,
+      "categories": [
+        "前端界面",
+        "开发框架"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "stars_today": 673,
+      "stars_total": 92768,
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "streak_days": 2
+    }
+  ]
+}

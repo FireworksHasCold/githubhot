@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-11",
-  "updated_at": "2026-12-11T00:49:35.030613+08:00",
+  "latest_date": "2026-12-12",
+  "updated_at": "2026-12-12T00:20:02.434607+08:00",
   "dates": [
+    {
+      "date": "2026-12-12",
+      "overall_top1": "DietrichGebert/ponytail",
+      "top1_stars_today": 645,
+      "focus_in_overall": 4,
+      "file": "daily/2026-12-12.json"
+    },
     {
       "date": "2026-12-11",
       "overall_top1": "mxhm11cr/WSM",
