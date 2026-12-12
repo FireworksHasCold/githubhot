@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:51:46.340534+08:00",
+  "source": "github_trending",
+  "summary_mode": "mixed",
+  "stats": {
+    "trending_pool_size": 12,
+    "overall_count": 5,
+    "focus_count": 2,
+    "focus_in_overall": 3,
+    "cooldown_days": 7,
+    "filtered_recent_count": 8,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description_raw": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars_total": 9483,
+      "forks": 1018,
+      "stars_today": 1638,
+      "topics": [],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 |…",
+      "zh_summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls。项目归入 开源项目，主要使用 TypeScript，今日新增 1,638 Star，累计获得 9,483 Star。",
+      "highlights": [
+        "今日新增 1,638 Star",
+        "累计 9,483 Star · 1,018 Fork"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description_raw": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars_total": 38811,
+      "forks": 14066,
+      "stars_today": 1068,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。",
+      "zh_summary": "ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。项目归入 AI 应用、效率工具，主要使用 Go，今日新增 1,068 Star，累计获得 38,811 Star。",
+      "highlights": [
+        "今日新增 1,068 Star",
+        "累计 38,811 Star · 14,066 Fork",
+        "项目主题：ai、ai-agents、artex"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "CopilotKit/OpenBot",
+      "owner": "CopilotKit",
+      "name": "OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description_raw": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "stars_total": 15398,
+      "forks": 2029,
+      "stars_today": 223,
+      "topics": [
+        "ag-ui",
+        "agent-governance",
+        "ai-agents",
+        "browser-automation",
+        "copilotkit",
+        "generative-ui",
+        "mcp"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "封闭式人工智能机器人的开放、自托管替代方案。生产就绪、完全可定制，并可插入每个堆栈：任何代理、任何模型、任何工具。",
+      "zh_summary": "封闭式人工智能机器人的开放、自托管替代方案。生产就绪、完全可定制，并可插入每个堆栈：任何代理、任何模型、任何工具。项目归入 AI 应用、效率工具，主要使用 TypeScript，今日新增 223 Star，累计获得 15,398 Star。",
+      "highlights": [
+        "今日新增 223 Star",
+        "累计 15,398 Star · 2,029 Fork",
+        "项目主题：ag-ui、agent-governance、ai-agents"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "owner": "PathOfBuildingCommunity",
+      "name": "PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description_raw": "",
+      "language": "Lua",
+      "stars_total": 2165,
+      "forks": 705,
+      "stars_today": 108,
+      "topics": [],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "仓库暂无项目简介",
+      "zh_summary": "仓库暂无项目简介。项目归入 开源项目，主要使用 Lua，今日新增 108 Star，累计获得 2,165 Star。",
+      "highlights": [
+        "今日新增 108 Star",
+        "累计 2,165 Star · 705 Fork"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 4
+    },
+    {
+      "full_name": "skuza-oss/vodka",
+      "owner": "skuza-oss",
+      "name": "vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "description_raw": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "language": "HLSL",
+      "stars_total": 5036,
+      "forks": 507,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "效率工具"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "VODKA — skuza 的高性能 Windows D3D12 Xbox 系列兼容性层和桌面启动器",
+      "zh_summary": "VODKA — skuza 的高性能 Windows D3D12 Xbox 系列兼容性层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9。项目归入 效率工具，主要使用 HLSL，近 14 天新建仓库，今日增星数据暂不可用，累计获得 5,036 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 5,036 Star · 507 Fork"
+      ],
+      "suitable_for": "关注 效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "DominikScholz/walzer",
+      "owner": "DominikScholz",
+      "name": "walzer",
+      "url": "https://github.com/DominikScholz/walzer",
+      "description_raw": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "language": "TypeScript",
+      "stars_total": 745,
+      "forks": 63,
+      "stars_today": 0,
+      "topics": [
+        "ai",
+        "audio",
+        "game-audio",
+        "live-coding",
+        "music",
+        "rust",
+        "typescript",
+        "wasm",
+        "web-audio"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "音频的 Three.js：在实时编辑器中用几行 JavaScript 编写歌曲，然后在带有小型 Rust/WASM 引擎的任何应用程序中播放它们",
+      "zh_summary": "音频的 Three.js：在实时编辑器中用几行 JavaScript 编写歌曲，然后在带有小型 Rust/WASM 引擎的任何应用程序中播放它们。 AI 优先并获得 MIT 许可。项目归入 AI 应用，主要使用 TypeScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 745 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 745 Star · 63 Fork",
+        "项目主题：ai、audio、game-audio"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "YuuLuo/spire-advisor",
+      "owner": "YuuLuo",
+      "name": "spire-advisor",
+      "url": "https://github.com/YuuLuo/spire-advisor",
+      "description_raw": "Real-time AI advisor & auto-play mod for Slay the Spire 2 (powered by SpireNet, with bundled zero-Python local inference server)",
+      "language": "Python",
+      "stars_total": 639,
+      "forks": 38,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "Slay the Spire 2 的实时 AI 顾问和自动播放模组（由 SpireNet 提供支持，附带捆绑的零 Python 本地推理服务器）",
+      "zh_summary": "Slay the Spire 2 的实时 AI 顾问和自动播放模组（由 SpireNet 提供支持，附带捆绑的零 Python 本地推理服务器）。项目归入 AI 应用、基础设施，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 639 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 639 Star · 38 Fork"
+      ],
+      "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "stars_today": 1418,
+      "stars_total": 86034,
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "stars_today": 1273,
+      "stars_total": 37603,
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "stars_today": 1110,
+      "stars_total": 210224,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "stars_today": 926,
+      "stars_total": 23718,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "stars_today": 648,
+      "stars_total": 5814,
+      "categories": [
+        "前端界面",
+        "开发框架"
+      ],
+      "streak_days": 4
+    }
+  ]
+}
