@@ -1,275 +1,420 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T00:51:46.340534+08:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T22:41:18.997639+08:00",
   "source": "github_trending",
-  "summary_mode": "mixed",
+  "summary_mode": "auto_zh",
   "stats": {
-    "trending_pool_size": 12,
+    "trending_pool_size": 13,
     "overall_count": 5,
-    "focus_count": 2,
-    "focus_in_overall": 3,
+    "focus_count": 5,
+    "focus_in_overall": 4,
     "cooldown_days": 7,
-    "filtered_recent_count": 8,
-    "repeating_hot_count": 5
+    "filtered_recent_count": 3,
+    "repeating_hot_count": 3
   },
   "overall_top5": [
     {
-      "full_name": "twobirdsfly/Hentai-Park",
-      "owner": "twobirdsfly",
-      "name": "Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "description_raw": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "full_name": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description_raw": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars_total": 9483,
-      "forks": 1018,
-      "stars_today": 1638,
-      "topics": [],
-      "categories": [
-        "开源项目"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 |…",
-      "zh_summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls。项目归入 开源项目，主要使用 TypeScript，今日新增 1,638 Star，累计获得 9,483 Star。",
-      "highlights": [
-        "今日新增 1,638 Star",
-        "累计 9,483 Star · 1,018 Fork"
-      ],
-      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 1
-    },
-    {
-      "full_name": "BaaRai/ARTEX",
-      "owner": "BaaRai",
-      "name": "ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description_raw": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "stars_total": 38811,
-      "forks": 14066,
-      "stars_today": 1068,
+      "stars_total": 103036,
+      "forks": 9775,
+      "stars_today": 2731,
       "topics": [
+        "agent-skills",
         "ai",
         "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html",
+        "html-to-video",
         "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": true,
-      "focus_match": true,
-      "zh_tagline": "ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。",
-      "zh_summary": "ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。项目归入 AI 应用、效率工具，主要使用 Go，今日新增 1,068 Star，累计获得 38,811 Star。",
-      "highlights": [
-        "今日新增 1,068 Star",
-        "累计 38,811 Star · 14,066 Fork",
-        "项目主题：ai、ai-agents、artex"
-      ],
-      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 2
-    },
-    {
-      "full_name": "CopilotKit/OpenBot",
-      "owner": "CopilotKit",
-      "name": "OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "description_raw": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "language": "TypeScript",
-      "stars_total": 15398,
-      "forks": 2029,
-      "stars_today": 223,
-      "topics": [
-        "ag-ui",
-        "agent-governance",
-        "ai-agents",
-        "browser-automation",
-        "copilotkit",
-        "generative-ui",
-        "mcp"
-      ],
-      "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": true,
-      "focus_match": true,
-      "zh_tagline": "封闭式人工智能机器人的开放、自托管替代方案。生产就绪、完全可定制，并可插入每个堆栈：任何代理、任何模型、任何工具。",
-      "zh_summary": "封闭式人工智能机器人的开放、自托管替代方案。生产就绪、完全可定制，并可插入每个堆栈：任何代理、任何模型、任何工具。项目归入 AI 应用、效率工具，主要使用 TypeScript，今日新增 223 Star，累计获得 15,398 Star。",
-      "highlights": [
-        "今日新增 223 Star",
-        "累计 15,398 Star · 2,029 Fork",
-        "项目主题：ag-ui、agent-governance、ai-agents"
-      ],
-      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 3
-    },
-    {
-      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "owner": "PathOfBuildingCommunity",
-      "name": "PathOfBuilding-PoE2",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description_raw": "",
-      "language": "Lua",
-      "stars_total": 2165,
-      "forks": 705,
-      "stars_today": 108,
-      "topics": [],
-      "categories": [
-        "开源项目"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "仓库暂无项目简介",
-      "zh_summary": "仓库暂无项目简介。项目归入 开源项目，主要使用 Lua，今日新增 108 Star，累计获得 2,165 Star。",
-      "highlights": [
-        "今日新增 108 Star",
-        "累计 2,165 Star · 705 Fork"
-      ],
-      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
-      "summary_mode": "fallback",
-      "rank": 4
-    },
-    {
-      "full_name": "skuza-oss/vodka",
-      "owner": "skuza-oss",
-      "name": "vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "description_raw": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "language": "HLSL",
-      "stars_total": 5036,
-      "forks": 507,
-      "stars_today": 0,
-      "topics": [],
-      "source": "github_search_fallback",
-      "categories": [
-        "效率工具"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": true,
-      "focus_match": true,
-      "zh_tagline": "VODKA — skuza 的高性能 Windows D3D12 Xbox 系列兼容性层和桌面启动器",
-      "zh_summary": "VODKA — skuza 的高性能 Windows D3D12 Xbox 系列兼容性层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9。项目归入 效率工具，主要使用 HLSL，近 14 天新建仓库，今日增星数据暂不可用，累计获得 5,036 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 5,036 Star · 507 Fork"
-      ],
-      "suitable_for": "关注 效率工具 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 5
-    }
-  ],
-  "focus_top5": [
-    {
-      "full_name": "DominikScholz/walzer",
-      "owner": "DominikScholz",
-      "name": "walzer",
-      "url": "https://github.com/DominikScholz/walzer",
-      "description_raw": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-      "language": "TypeScript",
-      "stars_total": 745,
-      "forks": 63,
-      "stars_today": 0,
-      "topics": [
-        "ai",
-        "audio",
-        "game-audio",
-        "live-coding",
-        "music",
-        "rust",
+        "motion-graphics",
+        "puppeteer",
+        "remotion-alternative",
+        "rendering",
         "typescript",
-        "wasm",
-        "web-audio"
+        "video-editing",
+        "video-editor",
+        "video-generation"
       ],
-      "source": "github_search_fallback",
       "categories": [
         "AI 应用"
       ],
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "音频的 Three.js：在实时编辑器中用几行 JavaScript 编写歌曲，然后在带有小型 Rust/WASM 引擎的任何应用程序中播放它们",
-      "zh_summary": "音频的 Three.js：在实时编辑器中用几行 JavaScript 编写歌曲，然后在带有小型 Rust/WASM 引擎的任何应用程序中播放它们。 AI 优先并获得 MIT 许可。项目归入 AI 应用，主要使用 TypeScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 745 Star。",
+      "zh_tagline": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频",
+      "zh_summary": "开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。项目归入 AI 应用，主要使用 TypeScript，今日新增 2,731 Star，累计获得 103,036 Star。",
       "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 745 Star · 63 Fork",
-        "项目主题：ai、audio、game-audio"
+        "今日新增 2,731 Star",
+        "累计 103,036 Star · 9,775 Fork",
+        "项目主题：agent-skills、ai、ai-agents"
       ],
       "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 1
     },
     {
-      "full_name": "YuuLuo/spire-advisor",
-      "owner": "YuuLuo",
-      "name": "spire-advisor",
-      "url": "https://github.com/YuuLuo/spire-advisor",
-      "description_raw": "Real-time AI advisor & auto-play mod for Slay the Spire 2 (powered by SpireNet, with bundled zero-Python local inference server)",
+      "full_name": "abhinavxd/libredesk",
+      "owner": "abhinavxd",
+      "name": "libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description_raw": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars_total": 4701,
+      "forks": 624,
+      "stars_today": 773,
+      "topics": [
+        "ai-agent",
+        "chat-widget",
+        "customer-service",
+        "customer-success",
+        "customer-support",
+        "customer-support-automation",
+        "golang",
+        "helpcenter",
+        "helpdesk",
+        "intercom",
+        "knowledge-base",
+        "livechat",
+        "omnichannel",
+        "self-hosted",
+        "support",
+        "ticketing-system",
+        "vue",
+        "zendesk"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "单个二进制文件中的开源、自托管客户支持台。 Intercom、Zendesk、Chatwoot 的轻量级替代品。",
+      "zh_summary": "单个二进制文件中的开源、自托管客户支持台。 Intercom、Zendesk、Chatwoot 的轻量级替代品。项目归入 AI 应用、效率工具，主要使用 Go，今日新增 773 Star，累计获得 4,701 Star。",
+      "highlights": [
+        "今日新增 773 Star",
+        "累计 4,701 Star · 624 Fork",
+        "项目主题：ai-agent、chat-widget、customer-service"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description_raw": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars_total": 53836,
+      "forks": 6556,
+      "stars_today": 672,
+      "topics": [
+        "ai-penetration-testing",
+        "ai-security",
+        "api-security",
+        "appsec",
+        "ci-cd",
+        "cybersecurity",
+        "devsecops",
+        "ethical-hacking",
+        "offensive-security",
+        "owasp",
+        "penetration-testing",
+        "pentesting",
+        "pentesting-tools",
+        "red-teaming",
+        "sarif",
+        "security",
+        "security-audit",
+        "security-automation",
+        "security-testing",
+        "security-tools"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "Shannon 是一个用于 Web 应用程序和 API 的 AI 渗透测试人员",
+      "zh_summary": "Shannon 是一个用于 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。项目归入 AI 应用、效率工具，主要使用 TypeScript，今日新增 672 Star，累计获得 53,836 Star。",
+      "highlights": [
+        "今日新增 672 Star",
+        "累计 53,836 Star · 6,556 Fork",
+        "项目主题：ai-penetration-testing、ai-security、api-security"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "AlexsJones/llmfit",
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description_raw": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars_total": 40585,
+      "forks": 2857,
+      "stars_today": 553,
+      "topics": [
+        "gguf",
+        "llm",
+        "localai",
+        "mlx",
+        "skill",
+        "unsloth"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。",
+      "zh_summary": "数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。项目归入 AI 应用，主要使用 Rust，今日新增 553 Star，累计获得 40,585 Star。",
+      "highlights": [
+        "今日新增 553 Star",
+        "累计 40,585 Star · 2,857 Fork",
+        "项目主题：gguf、llm、localai"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "Alishahryar1/free-claude-code",
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description_raw": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
-      "stars_total": 639,
-      "forks": 38,
+      "stars_total": 79707,
+      "forks": 12383,
+      "stars_today": 500,
+      "topics": [],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（…",
+      "zh_summary": "从您的终端、应用程序、IDE 或手机免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（以及其他 6 个工具）（1.3B+ 免费代币），现在可以从具有本机浏览器会话（多工具 + 多模型）的浏览器（如 OpenClaw）（支持语音 + ToS 友好）使用。项目归入 开源项目，主要使用 Python，今日新增 500 Star，累计获得 79,707 Star。",
+      "highlights": [
+        "今日新增 500 Star",
+        "累计 79,707 Star · 12,383 Fork"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "openai/openai-cookbook",
+      "owner": "openai",
+      "name": "openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "description_raw": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "stars_total": 77973,
+      "forks": 13175,
+      "stars_today": 70,
+      "topics": [
+        "chatgpt",
+        "gpt-4",
+        "openai",
+        "openai-api"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "使用 OpenAI API 的示例和指南",
+      "zh_summary": "使用 OpenAI API 的示例和指南。项目归入 AI 应用，主要使用 Jupyter Notebook，今日新增 70 Star，累计获得 77,973 Star。",
+      "highlights": [
+        "今日新增 70 Star",
+        "累计 77,973 Star · 13,175 Fork",
+        "项目主题：chatgpt、gpt-4、openai"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "owner": "paipiange",
+      "name": "uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "description_raw": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "language": "HTML",
+      "stars_total": 1893,
+      "forks": 370,
       "stars_today": 0,
       "topics": [],
       "source": "github_search_fallback",
       "categories": [
         "AI 应用",
-        "基础设施"
+        "学习资源"
       ],
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "Slay the Spire 2 的实时 AI 顾问和自动播放模组（由 SpireNet 提供支持，附带捆绑的零 Python 本地推理服务器）",
-      "zh_summary": "Slay the Spire 2 的实时 AI 顾问和自动播放模组（由 SpireNet 提供支持，附带捆绑的零 Python 本地推理服务器）。项目归入 AI 应用、基础设施，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 639 Star。",
+      "zh_tagline": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "zh_summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）。项目归入 AI 应用、学习资源，主要使用 HTML，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,893 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 639 Star · 38 Fork"
+        "累计 1,893 Star · 370 Fork"
       ],
-      "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
+      "suitable_for": "关注 AI 应用、学习资源 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 2
+    },
+    {
+      "full_name": "mikutyan4/P-Accept",
+      "owner": "mikutyan4",
+      "name": "P-Accept",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "description_raw": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "language": "Python",
+      "stars_total": 1041,
+      "forks": 70,
+      "stars_today": 0,
+      "topics": [
+        "academic-writing",
+        "agent-skill",
+        "calibration",
+        "iclr",
+        "llm-evaluation",
+        "neurips",
+        "peer-review",
+        "research-tools"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "校准顶级人工智能会议（ICLR、NeurIPS、ICML）的论文接受概率和定位，零样本转移到架构场地",
+      "zh_summary": "校准顶级人工智能会议（ICLR、NeurIPS、ICML）的论文接受概率和定位，零样本转移到架构场地 - 盲目同行锚定排名、本地 Web GUI 和 Codex/Claude/Gemini 代理技能。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,041 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,041 Star · 70 Fork",
+        "项目主题：academic-writing、agent-skill、calibration"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "Rover1218/PixelPerch",
+      "owner": "Rover1218",
+      "name": "PixelPerch",
+      "url": "https://github.com/Rover1218/PixelPerch",
+      "description_raw": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+      "language": "Rust",
+      "stars_total": 927,
+      "forks": 75,
+      "stars_today": 0,
+      "topics": [
+        "customization",
+        "desktop-app",
+        "direct2d",
+        "dock",
+        "dynamic-island",
+        "notch",
+        "notch-app",
+        "open-source",
+        "productivity",
+        "ricing",
+        "rust",
+        "taskbar",
+        "taskbar-replacement",
+        "windows",
+        "windows-11",
+        "windows-customization"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "效率工具"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "适用于 Windows 11 的动态岛和玻璃底座（任务栏替代品）：音乐、日历、文件架、剪贴板等。一个小文件，用 Rust 编写。",
+      "zh_summary": "适用于 Windows 11 的动态岛和玻璃底座（任务栏替代品）：音乐、日历、文件架、剪贴板等。一个小文件，用 Rust 编写。项目归入 效率工具，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 927 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 927 Star · 75 Fork",
+        "项目主题：customization、desktop-app、direct2d"
+      ],
+      "suitable_for": "关注 效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "roboterax/Fast-RUA",
+      "owner": "roboterax",
+      "name": "Fast-RUA",
+      "url": "https://github.com/roboterax/Fast-RUA",
+      "description_raw": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+      "language": "Python",
+      "stars_total": 678,
+      "forks": 36,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "Fast-RUA：对实时机器人使用代理进行后训练",
+      "zh_summary": "Fast-RUA：对实时机器人使用代理进行后训练。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 678 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 678 Star · 36 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
     }
   ],
   "repeating_hot": [
     {
-      "full_name": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "stars_today": 1418,
-      "stars_total": 86034,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars_today": 3388,
+      "stars_total": 14391,
       "categories": [
-        "AI 应用",
-        "安全运维"
+        "开源项目"
       ],
       "streak_days": 2
     },
     {
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
-      "stars_today": 1273,
-      "stars_total": 37603,
+      "stars_today": 1524,
+      "stars_total": 39987,
       "categories": [
         "AI 应用",
         "基础设施"
@@ -277,36 +422,14 @@
       "streak_days": 2
     },
     {
-      "full_name": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "stars_today": 1110,
-      "stars_total": 210224,
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars_today": 676,
+      "stars_total": 272058,
       "categories": [
         "AI 应用"
       ],
       "streak_days": 2
-    },
-    {
-      "full_name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "stars_today": 926,
-      "stars_total": 23718,
-      "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "streak_days": 2
-    },
-    {
-      "full_name": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "stars_today": 648,
-      "stars_total": 5814,
-      "categories": [
-        "前端界面",
-        "开发框架"
-      ],
-      "streak_days": 4
     }
   ]
 }

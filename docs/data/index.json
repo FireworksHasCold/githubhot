@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-13",
-  "updated_at": "2026-12-13T00:51:46.341919+08:00",
+  "latest_date": "2026-12-14",
+  "updated_at": "2026-12-14T22:41:18.998702+08:00",
   "dates": [
+    {
+      "date": "2026-12-14",
+      "overall_top1": "heygen-com/hyperframes",
+      "top1_stars_today": 2731,
+      "focus_in_overall": 4,
+      "file": "daily/2026-12-14.json"
+    },
     {
       "date": "2026-12-13",
       "overall_top1": "twobirdsfly/Hentai-Park",
