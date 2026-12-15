@@ -1,105 +1,102 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T01:21:05.717828+08:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:44:33.452935+08:00",
   "source": "github_trending",
-  "summary_mode": "auto_zh",
+  "summary_mode": "mixed",
   "stats": {
-    "trending_pool_size": 13,
+    "trending_pool_size": 11,
     "overall_count": 5,
     "focus_count": 5,
-    "focus_in_overall": 0,
+    "focus_in_overall": 3,
     "cooldown_days": 7,
-    "filtered_recent_count": 9,
+    "filtered_recent_count": 5,
     "repeating_hot_count": 5
   },
   "overall_top5": [
     {
-      "full_name": "Genymobile/scrcpy",
-      "owner": "Genymobile",
-      "name": "scrcpy",
-      "url": "https://github.com/Genymobile/scrcpy",
-      "description_raw": "Display and control your Android device",
-      "language": "C",
-      "stars_total": 157641,
-      "forks": 14460,
-      "stars_today": 310,
+      "full_name": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description_raw": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_total": 15586,
+      "forks": 2798,
+      "stars_today": 1689,
       "topics": [
-        "android",
-        "c",
-        "camera",
-        "ffmpeg",
-        "libav",
-        "mirroring",
-        "recording",
-        "screen",
-        "sdl3",
-        "virtualdisplay"
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
       ],
       "categories": [
-        "开源项目"
+        "AI 应用",
+        "安全运维"
       ],
-      "is_ai_app": false,
+      "is_ai_app": true,
       "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "显示和控制您的 Android 设备",
-      "zh_summary": "显示和控制您的 Android 设备。项目归入 开源项目，主要使用 C，今日新增 310 Star，累计获得 157,641 Star。",
+      "focus_match": true,
+      "zh_tagline": "用于红队的自主黑客代理",
+      "zh_summary": "用于红队的自主黑客代理。项目归入 AI 应用、安全运维，主要使用 Python，今日新增 1,689 Star，累计获得 15,586 Star。",
       "highlights": [
-        "今日新增 310 Star",
-        "累计 157,641 Star · 14,460 Fork",
-        "项目主题：android、c、camera"
+        "今日新增 1,689 Star",
+        "累计 15,586 Star · 2,798 Fork",
+        "项目主题：agent、ai、ai-penetration-testing"
       ],
-      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 1
     },
     {
-      "full_name": "openai/skills",
-      "owner": "openai",
+      "full_name": "mattpocock/skills",
+      "owner": "mattpocock",
       "name": "skills",
-      "url": "https://github.com/openai/skills",
-      "description_raw": "Skills Catalog for Codex",
-      "language": "Python",
-      "stars_total": 29744,
-      "forks": 2168,
-      "stars_today": 185,
+      "url": "https://github.com/mattpocock/skills",
+      "description_raw": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_total": 348088,
+      "forks": 29568,
+      "stars_today": 904,
       "topics": [],
       "categories": [
-        "开源项目"
+        "AI 应用"
       ],
-      "is_ai_app": false,
+      "is_ai_app": true,
       "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "Skills 食品法典目录",
-      "zh_summary": "Skills 食品法典目录。项目归入 开源项目，主要使用 Python，今日新增 185 Star，累计获得 29,744 Star。",
+      "focus_match": true,
+      "zh_tagline": "Skills，专为真正的工程师打造。直接来自我的.agents目录。",
+      "zh_summary": "Skills，专为真正的工程师打造。直接来自我的.agents目录。项目归入 AI 应用，主要使用 Shell，今日新增 904 Star，累计获得 348,088 Star。",
       "highlights": [
-        "今日新增 185 Star",
-        "累计 29,744 Star · 2,168 Fork"
+        "今日新增 904 Star",
+        "累计 348,088 Star · 29,568 Fork"
       ],
-      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 2
     },
     {
-      "full_name": "horizon-rust/horizon",
-      "owner": "horizon-rust",
-      "name": "horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description_raw": "Minecraft 26.3 rewritten in Rust.",
+      "full_name": "danieldaeschle/rusty-teams",
+      "owner": "danieldaeschle",
+      "name": "rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description_raw": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "stars_total": 12598,
-      "forks": 2460,
-      "stars_today": 131,
+      "stars_total": 1710,
+      "forks": 205,
+      "stars_today": 616,
       "topics": [
-        "game-engine",
-        "gamedev",
-        "linux",
-        "minecraft",
-        "minecraft-java",
-        "reimplementation",
-        "rust",
-        "voxel",
-        "vulkan",
-        "wgpu"
+        "artcraft",
+        "gpui",
+        "ms-teams",
+        "rust"
       ],
       "categories": [
         "开源项目"
@@ -107,181 +104,146 @@
       "is_ai_app": false,
       "is_efficiency_tool": false,
       "focus_match": false,
-      "zh_tagline": "Minecraft 26.3 用 Rust 重写。",
-      "zh_summary": "Minecraft 26.3 用 Rust 重写。项目归入 开源项目，主要使用 Rust，今日新增 131 Star，累计获得 12,598 Star。",
+      "zh_tagline": "一款快速的本地 Microsoft Teams 聊天客户端。",
+      "zh_summary": "一款快速的本地 Microsoft Teams 聊天客户端。项目归入 开源项目，主要使用 Rust，今日新增 616 Star，累计获得 1,710 Star。",
       "highlights": [
-        "今日新增 131 Star",
-        "累计 12,598 Star · 2,460 Fork",
-        "项目主题：game-engine、gamedev、linux"
+        "今日新增 616 Star",
+        "累计 1,710 Star · 205 Fork",
+        "项目主题：artcraft、gpui、ms-teams"
       ],
       "suitable_for": "关注 开源项目 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 3
     },
     {
-      "full_name": "qbittorrent/qBittorrent",
-      "owner": "qbittorrent",
-      "name": "qBittorrent",
-      "url": "https://github.com/qbittorrent/qBittorrent",
-      "description_raw": "qBittorrent BitTorrent client",
-      "language": "C++",
-      "stars_total": 42539,
-      "forks": 5127,
-      "stars_today": 40,
+      "full_name": "obra/superpowers",
+      "owner": "obra",
+      "name": "superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description_raw": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars_total": 338407,
+      "forks": 30200,
+      "stars_today": 589,
       "topics": [
-        "bittorrent",
-        "bittorrent-client",
-        "c-plus-plus",
-        "crossplatform",
-        "torrent",
-        "torrent-client"
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
       ],
       "categories": [
-        "开源项目"
+        "AI 应用",
+        "开发框架"
       ],
-      "is_ai_app": false,
+      "is_ai_app": true,
       "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "qBittorrent BitTorrent 客户端",
-      "zh_summary": "qBittorrent BitTorrent 客户端。项目归入 开源项目，主要使用 C++，今日新增 40 Star，累计获得 42,539 Star。",
+      "focus_match": true,
+      "zh_tagline": "行之有效的代理技能框架和软件开发方法。",
+      "zh_summary": "行之有效的代理技能框架和软件开发方法。项目归入 AI 应用、开发框架，主要使用 Shell，今日新增 589 Star，累计获得 338,407 Star。",
       "highlights": [
-        "今日新增 40 Star",
-        "累计 42,539 Star · 5,127 Fork",
-        "项目主题：bittorrent、bittorrent-client、c-plus-plus"
+        "今日新增 589 Star",
+        "累计 338,407 Star · 30,200 Fork",
+        "项目主题：ai、brainstorming、coding"
       ],
-      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "suitable_for": "关注 AI 应用、开发框架 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 4
     },
     {
-      "full_name": "larpcity/larp",
-      "owner": "larpcity",
-      "name": "larp",
-      "url": "https://github.com/larpcity/larp",
-      "description_raw": "LarpCity main repository.",
-      "language": "HLSL",
-      "stars_total": 16919,
-      "forks": 2671,
-      "stars_today": 0,
+      "full_name": "openai/plugins",
+      "owner": "openai",
+      "name": "plugins",
+      "url": "https://github.com/openai/plugins",
+      "description_raw": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars_total": 9078,
+      "forks": 1181,
+      "stars_today": 232,
       "topics": [],
-      "source": "github_search_fallback",
       "categories": [
         "开源项目"
       ],
       "is_ai_app": false,
       "is_efficiency_tool": false,
       "focus_match": false,
-      "zh_tagline": "LarpCity 主存储库。",
-      "zh_summary": "LarpCity 主存储库。项目归入 开源项目，主要使用 HLSL，近 14 天新建仓库，今日增星数据暂不可用，累计获得 16,919 Star。",
+      "zh_tagline": "OpenAI Plugins",
+      "zh_summary": "OpenAI Plugins。项目归入 开源项目，主要使用 JavaScript，今日新增 232 Star，累计获得 9,078 Star。",
       "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 16,919 Star · 2,671 Fork"
+        "今日新增 232 Star",
+        "累计 9,078 Star · 1,181 Fork"
       ],
       "suitable_for": "关注 开源项目 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
+      "summary_mode": "fallback",
       "rank": 5
     }
   ],
   "focus_top5": [
     {
-      "full_name": "HKUDS/Game-Anything",
-      "owner": "HKUDS",
-      "name": "Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description_raw": "Game-Anything: Play Games. Learn Anything",
-      "language": "JavaScript",
-      "stars_total": 7315,
-      "forks": 691,
+      "full_name": "wrong-nebula/sculta",
+      "owner": "wrong-nebula",
+      "name": "sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description_raw": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
+      "stars_total": 28058,
+      "forks": 2170,
       "stars_today": 0,
       "topics": [
-        "agentic-ai",
+        "3d",
+        "3mf",
         "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development",
-        "game-generation",
-        "llm",
-        "reinforcement-learning",
-        "rl-environment"
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
       ],
       "source": "github_search_fallback",
       "categories": [
-        "AI 应用"
+        "AI 应用",
+        "基础设施"
       ],
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "Game-Anything：玩游戏。学习任何东西",
-      "zh_summary": "Game-Anything：玩游戏。学习任何东西。项目归入 AI 应用，主要使用 JavaScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 7,315 Star。",
+      "zh_tagline": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和…",
+      "zh_summary": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器。项目归入 AI 应用、基础设施，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 28,058 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 7,315 Star · 691 Fork",
-        "项目主题：agentic-ai、ai-agents、browser-games"
+        "累计 28,058 Star · 2,170 Fork",
+        "项目主题：3d、3mf、ai-agents"
       ],
-      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 1
     },
     {
-      "full_name": "xikhar/pixelcore",
-      "owner": "xikhar",
-      "name": "pixelcore",
-      "url": "https://github.com/xikhar/pixelcore",
-      "description_raw": "An Agent Skill for making pixel art games and animations",
-      "language": "JavaScript",
-      "stars_total": 2935,
-      "forks": 229,
-      "stars_today": 0,
-      "topics": [],
-      "source": "github_search_fallback",
-      "categories": [
-        "AI 应用"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": false,
-      "focus_match": true,
-      "zh_tagline": "制作像素艺术游戏和动画的特工技能",
-      "zh_summary": "制作像素艺术游戏和动画的特工技能。项目归入 AI 应用，主要使用 JavaScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 2,935 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 2,935 Star · 229 Fork"
-      ],
-      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 2
-    },
-    {
-      "full_name": "seeARMS/keystone",
-      "owner": "seeARMS",
-      "name": "keystone",
-      "url": "https://github.com/seeARMS/keystone",
-      "description_raw": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+      "full_name": "walidboulanouar/freefall",
+      "owner": "walidboulanouar",
+      "name": "freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description_raw": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stars_total": 1538,
-      "forks": 173,
+      "stars_total": 5173,
+      "forks": 913,
       "stars_today": 0,
       "topics": [
-        "ai-key",
-        "ai-port",
-        "computer-vision",
-        "face-recognition",
-        "home-assistant",
-        "homelab",
-        "license-plate-recognition",
-        "local-ai",
-        "nvr",
-        "ollama",
-        "onvif",
-        "pgvector",
-        "proxmox",
-        "security-camera",
-        "self-hosted",
-        "semantic-search",
-        "ubiquiti",
-        "unifi",
-        "unifi-protect",
-        "unraid"
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "swift",
+        "swiftui",
+        "voice-assistant"
       ],
       "source": "github_search_fallback",
       "categories": [
@@ -291,26 +253,26 @@
       "is_ai_app": true,
       "is_efficiency_tool": true,
       "focus_match": true,
-      "zh_tagline": "适用于 UniFi Protect 的免费开源虚拟 AI 密钥和 AI 端口：使用本地模型进行通俗易懂的搜索、事件描述和第三方摄像头检测",
-      "zh_summary": "适用于 UniFi Protect 的免费开源虚拟 AI 密钥和 AI 端口：使用本地模型进行通俗易懂的搜索、事件描述和第三方摄像头检测。由 Colin Armstrong 开发。项目归入 AI 应用、效率工具，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,538 Star。",
+      "zh_tagline": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。",
+      "zh_summary": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。项目归入 AI 应用、效率工具，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 5,173 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 1,538 Star · 173 Fork",
-        "项目主题：ai-key、ai-port、computer-vision"
+        "累计 5,173 Star · 913 Fork",
+        "项目主题：ai-agent、claude、computer-use"
       ],
       "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
-      "rank": 3
+      "rank": 2
     },
     {
-      "full_name": "zhenbai123/GPT-code-video-skills",
-      "owner": "zhenbai123",
-      "name": "GPT-code-video-skills",
-      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-      "description_raw": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "full_name": "datawhalechina/how-agentic",
+      "owner": "datawhalechina",
+      "name": "how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "description_raw": "📚 《从零开始设计智能体》",
       "language": "Python",
-      "stars_total": 661,
-      "forks": 83,
+      "stars_total": 1787,
+      "forks": 185,
       "stars_today": 0,
       "topics": [],
       "source": "github_search_fallback",
@@ -320,109 +282,158 @@
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合…",
-      "zh_summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 661 Star。",
+      "zh_tagline": "📚 《从零开始设计智能体》",
+      "zh_summary": "📚 《从零开始设计智能体》。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,787 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 661 Star · 83 Fork"
+        "累计 1,787 Star · 185 Fork"
       ],
       "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "doorlessai/explainer-video",
+      "owner": "doorlessai",
+      "name": "explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description_raw": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "language": "HTML",
+      "stars_total": 1662,
+      "forks": 219,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization",
+        "explainer-video",
+        "faceless-youtube",
+        "google-antigravity",
+        "manim",
+        "mcp-server",
+        "motion-graphics",
+        "product-launch",
+        "remotion",
+        "threejs",
+        "video-generation",
+        "webgl",
+        "youtube-automation"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "使用纯 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、F…",
+      "zh_summary": "使用纯 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、Fern、3Blue1Brown 等）—— AI 视频成本为 $0。适用于 Claude Code、Codex、Antigravity 和 Cursor 的技能。项目归入 AI 应用、效率工具，主要使用 HTML，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,662 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,662 Star · 219 Fork",
+        "项目主题：agent-skills、claude-code、claude-skills"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 4
     },
     {
-      "full_name": "O2eg/prompt-and-agent-engineering",
-      "owner": "O2eg",
-      "name": "prompt-and-agent-engineering",
-      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-      "description_raw": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-      "language": "Python",
-      "stars_total": 639,
-      "forks": 6,
+      "full_name": "future-agi/omega",
+      "owner": "future-agi",
+      "name": "omega",
+      "url": "https://github.com/future-agi/omega",
+      "description_raw": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "stars_total": 833,
+      "forks": 31,
       "stars_today": 0,
       "topics": [
-        "agent-skills",
-        "agentic-coding",
+        "agent-framework",
         "ai-agents",
-        "code-review",
-        "context-engineering",
-        "large-language-models",
-        "llm-evaluation",
-        "prompt-engineering",
-        "spec-driven-development",
-        "textbook"
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
       ],
       "source": "github_search_fallback",
       "categories": [
-        "AI 应用"
+        "AI 应用",
+        "开发框架"
       ],
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "提示工程和代理软件开发的实用指南，从编写和评估提示到通过规范、项目说明和代码审查来指导编码代理。",
-      "zh_summary": "提示工程和代理软件开发的实用指南，从编写和评估提示到通过规范、项目说明和代码审查来指导编码代理。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 639 Star。",
+      "zh_tagline": "下一代开源框架，适用于长期运行、自我改进的自主人工智能代理和代理团队（Apache-2.0）",
+      "zh_summary": "下一代开源框架，适用于长期运行、自我改进的自主人工智能代理和代理团队（Apache-2.0）。项目归入 AI 应用、开发框架，主要使用 TypeScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 833 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 639 Star · 6 Fork",
-        "项目主题：agent-skills、agentic-coding、ai-agents"
+        "累计 833 Star · 31 Fork",
+        "项目主题：agent-framework、ai-agents、autonomous-agents"
       ],
-      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "suitable_for": "关注 AI 应用、开发框架 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 5
     }
   ],
   "repeating_hot": [
     {
-      "full_name": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "stars_today": 3388,
-      "stars_total": 14697,
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars_today": 3188,
+      "stars_total": 106424,
       "categories": [
-        "开源项目"
+        "AI 应用"
       ],
       "streak_days": 3
     },
     {
-      "full_name": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "stars_today": 2731,
-      "stars_total": 103539,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars_today": 2655,
+      "stars_total": 17215,
       "categories": [
-        "AI 应用"
+        "开源项目"
+      ],
+      "streak_days": 4
+    },
+    {
+      "full_name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "stars_today": 1215,
+      "stars_total": 13820,
+      "categories": [
+        "开源项目"
       ],
       "streak_days": 2
     },
     {
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
-      "stars_today": 1524,
-      "stars_total": 40093,
+      "stars_today": 970,
+      "stars_total": 41058,
       "categories": [
         "AI 应用",
         "基础设施"
       ],
-      "streak_days": 3
-    },
-    {
-      "full_name": "abhinavxd/libredesk",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "stars_today": 773,
-      "stars_total": 4785,
-      "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "streak_days": 2
+      "streak_days": 4
     },
     {
       "full_name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars_today": 676,
-      "stars_total": 272128,
+      "stars_today": 671,
+      "stars_total": 272895,
       "categories": [
         "AI 应用"
       ],
-      "streak_days": 2
+      "streak_days": 3
     }
   ]
 }
