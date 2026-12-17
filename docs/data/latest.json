@@ -1,208 +1,88 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:44:33.452935+08:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:20:17.678555+08:00",
   "source": "github_trending",
-  "summary_mode": "mixed",
+  "summary_mode": "auto_zh",
   "stats": {
-    "trending_pool_size": 11,
+    "trending_pool_size": 12,
     "overall_count": 5,
     "focus_count": 5,
-    "focus_in_overall": 3,
+    "focus_in_overall": 2,
     "cooldown_days": 7,
-    "filtered_recent_count": 5,
+    "filtered_recent_count": 6,
     "repeating_hot_count": 5
   },
   "overall_top5": [
     {
-      "full_name": "BitterSecurity/Decepticon",
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description_raw": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars_total": 15586,
-      "forks": 2798,
-      "stars_today": 1689,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description_raw": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars_total": 71613,
+      "forks": 7046,
+      "stars_today": 753,
       "topics": [
-        "agent",
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
         "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
+        "ai-agents",
+        "anthropic",
+        "best-practices",
+        "boris",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-code-agents",
+        "claude-code-best-practices",
+        "claude-code-commands",
+        "claude-code-skills",
+        "context-engineering",
+        "pakistan",
+        "pakistani-developer",
+        "vibe-coding"
       ],
       "categories": [
         "AI 应用",
-        "安全运维"
+        "效率工具"
       ],
       "is_ai_app": true,
-      "is_efficiency_tool": false,
+      "is_efficiency_tool": true,
       "focus_match": true,
-      "zh_tagline": "用于红队的自主黑客代理",
-      "zh_summary": "用于红队的自主黑客代理。项目归入 AI 应用、安全运维，主要使用 Python，今日新增 1,689 Star，累计获得 15,586 Star。",
+      "zh_tagline": "从氛围编码到代理工程——实践出真知，让Claude臻于完美",
+      "zh_summary": "从氛围编码到代理工程——实践出真知，让Claude臻于完美。项目归入 AI 应用、效率工具，主要使用 HTML，今日新增 753 Star，累计获得 71,613 Star。",
       "highlights": [
-        "今日新增 1,689 Star",
-        "累计 15,586 Star · 2,798 Fork",
-        "项目主题：agent、ai、ai-penetration-testing"
+        "今日新增 753 Star",
+        "累计 71,613 Star · 7,046 Fork",
+        "项目主题：agentic-ai、agentic-coding、agentic-engineering"
       ],
-      "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 1
     },
     {
-      "full_name": "mattpocock/skills",
-      "owner": "mattpocock",
-      "name": "skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description_raw": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars_total": 348088,
-      "forks": 29568,
-      "stars_today": 904,
-      "topics": [],
-      "categories": [
-        "AI 应用"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": false,
-      "focus_match": true,
-      "zh_tagline": "Skills，专为真正的工程师打造。直接来自我的.agents目录。",
-      "zh_summary": "Skills，专为真正的工程师打造。直接来自我的.agents目录。项目归入 AI 应用，主要使用 Shell，今日新增 904 Star，累计获得 348,088 Star。",
-      "highlights": [
-        "今日新增 904 Star",
-        "累计 348,088 Star · 29,568 Fork"
-      ],
-      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 2
-    },
-    {
-      "full_name": "danieldaeschle/rusty-teams",
-      "owner": "danieldaeschle",
-      "name": "rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description_raw": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "stars_total": 1710,
-      "forks": 205,
-      "stars_today": 616,
+      "full_name": "Zaneris/passenger",
+      "owner": "Zaneris",
+      "name": "passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description_raw": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars_total": 1966,
+      "forks": 143,
+      "stars_today": 523,
       "topics": [
-        "artcraft",
-        "gpui",
-        "ms-teams",
-        "rust"
-      ],
-      "categories": [
-        "开源项目"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "一款快速的本地 Microsoft Teams 聊天客户端。",
-      "zh_summary": "一款快速的本地 Microsoft Teams 聊天客户端。项目归入 开源项目，主要使用 Rust，今日新增 616 Star，累计获得 1,710 Star。",
-      "highlights": [
-        "今日新增 616 Star",
-        "累计 1,710 Star · 205 Fork",
-        "项目主题：artcraft、gpui、ms-teams"
-      ],
-      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 3
-    },
-    {
-      "full_name": "obra/superpowers",
-      "owner": "obra",
-      "name": "superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description_raw": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars_total": 338407,
-      "forks": 30200,
-      "stars_today": 589,
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
-      ],
-      "categories": [
-        "AI 应用",
-        "开发框架"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": false,
-      "focus_match": true,
-      "zh_tagline": "行之有效的代理技能框架和软件开发方法。",
-      "zh_summary": "行之有效的代理技能框架和软件开发方法。项目归入 AI 应用、开发框架，主要使用 Shell，今日新增 589 Star，累计获得 338,407 Star。",
-      "highlights": [
-        "今日新增 589 Star",
-        "累计 338,407 Star · 30,200 Fork",
-        "项目主题：ai、brainstorming、coding"
-      ],
-      "suitable_for": "关注 AI 应用、开发框架 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 4
-    },
-    {
-      "full_name": "openai/plugins",
-      "owner": "openai",
-      "name": "plugins",
-      "url": "https://github.com/openai/plugins",
-      "description_raw": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars_total": 9078,
-      "forks": 1181,
-      "stars_today": 232,
-      "topics": [],
-      "categories": [
-        "开源项目"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "OpenAI Plugins",
-      "zh_summary": "OpenAI Plugins。项目归入 开源项目，主要使用 JavaScript，今日新增 232 Star，累计获得 9,078 Star。",
-      "highlights": [
-        "今日新增 232 Star",
-        "累计 9,078 Star · 1,181 Fork"
-      ],
-      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
-      "summary_mode": "fallback",
-      "rank": 5
-    }
-  ],
-  "focus_top5": [
-    {
-      "full_name": "wrong-nebula/sculta",
-      "owner": "wrong-nebula",
-      "name": "sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description_raw": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "language": "Rust",
-      "stars_total": 28058,
-      "forks": 2170,
-      "stars_today": 0,
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
         "mcp",
-        "rust",
-        "step"
+        "profiler",
+        "roslyn"
       ],
-      "source": "github_search_fallback",
       "categories": [
         "AI 应用",
         "基础设施"
@@ -210,69 +90,181 @@
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和…",
-      "zh_summary": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器。项目归入 AI 应用、基础设施，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 28,058 Star。",
+      "zh_tagline": "一款基于 Avalonia 构建的开源 C# 和 .NET IDE，适用于 Windows、macOS 和 Linux：一个由 Roslyn 提供支…",
+      "zh_summary": "一款基于 Avalonia 构建的开源 C# 和 .NET IDE，适用于 Windows、macOS 和 Linux：一个由 Roslyn 提供支持的编辑器、一个带有热重载功能的自有调试器、一个 CPU 和内存性能分析器、用于 Avalonia 和 WPF 的 XAML 工具，以及一个用于编码代理的 MCP 服务器。项目归入 AI 应用、基础设施，主要使用 C#，今日新增 523 Star，累计获得 1,966 Star。",
       "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 28,058 Star · 2,170 Fork",
-        "项目主题：3d、3mf、ai-agents"
+        "今日新增 523 Star",
+        "累计 1,966 Star · 143 Fork",
+        "项目主题：avalonia、csharp、debugger"
       ],
       "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 1
-    },
-    {
-      "full_name": "walidboulanouar/freefall",
-      "owner": "walidboulanouar",
-      "name": "freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description_raw": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "language": "Python",
-      "stars_total": 5173,
-      "forks": 913,
-      "stars_today": 0,
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "gemini",
-        "llm",
-        "macos",
-        "mcp",
-        "open-source",
-        "openai",
-        "swift",
-        "swiftui",
-        "voice-assistant"
-      ],
-      "source": "github_search_fallback",
-      "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": true,
-      "focus_match": true,
-      "zh_tagline": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。",
-      "zh_summary": "OpenAI Skydive 的首选开源替代品。说出来，就能实现。适用于 macOS 的语音 + 屏幕代理，可与任何模型配合使用。项目归入 AI 应用、效率工具，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 5,173 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 5,173 Star · 913 Fork",
-        "项目主题：ai-agent、claude、computer-use"
-      ],
-      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 2
     },
     {
-      "full_name": "datawhalechina/how-agentic",
-      "owner": "datawhalechina",
-      "name": "how-agentic",
-      "url": "https://github.com/datawhalechina/how-agentic",
-      "description_raw": "📚 《从零开始设计智能体》",
+      "full_name": "jamwithai/production-agentic-rag-course",
+      "owner": "jamwithai",
+      "name": "production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description_raw": "This is a learner-focused project where you'll build a complete research assistant system that automatically fetches academic papers, understands their content, and answers your research questions using advanced RAG techniques.",
       "language": "Python",
-      "stars_total": 1787,
-      "forks": 185,
+      "stars_total": 11025,
+      "forks": 2363,
+      "stars_today": 173,
+      "topics": [],
+      "categories": [
+        "学习资源"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "这是一个以学习者为中心的项目，您将构建一个完整的研究助理系统，该系统可自动抓取学术论文、理解其内容，并使用先进的RAG技术回答您的研究问题。",
+      "zh_summary": "这是一个以学习者为中心的项目，您将构建一个完整的研究助理系统，该系统可自动抓取学术论文、理解其内容，并使用先进的RAG技术回答您的研究问题。项目归入 学习资源，主要使用 Python，今日新增 173 Star，累计获得 11,025 Star。",
+      "highlights": [
+        "今日新增 173 Star",
+        "累计 11,025 Star · 2,363 Fork"
+      ],
+      "suitable_for": "关注 学习资源 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "aquasecurity/trivy",
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description_raw": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars_total": 40576,
+      "forks": 1072,
+      "stars_today": 48,
+      "topics": [
+        "containers",
+        "devsecops",
+        "docker",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "iac",
+        "infrastructure-as-code",
+        "kubernetes",
+        "misconfiguration",
+        "security",
+        "security-tools",
+        "vulnerability",
+        "vulnerability-detection",
+        "vulnerability-scanners"
+      ],
+      "categories": [
+        "安全运维",
+        "基础设施"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "在容器、Kubernetes、代码仓库、云等中查找漏洞、配置错误、密钥、SBOM",
+      "zh_summary": "在容器、Kubernetes、代码仓库、云等中查找漏洞、配置错误、密钥、SBOM。项目归入 安全运维、基础设施，主要使用 Go，今日新增 48 Star，累计获得 40,576 Star。",
+      "highlights": [
+        "今日新增 48 Star",
+        "累计 40,576 Star · 1,072 Fork",
+        "项目主题：containers、devsecops、docker"
+      ],
+      "suitable_for": "关注 安全运维、基础设施 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "gofiber/fiber",
+      "owner": "gofiber",
+      "name": "fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description_raw": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars_total": 40770,
+      "forks": 2240,
+      "stars_today": 33,
+      "topics": [
+        "express",
+        "expressjs",
+        "fast",
+        "fiber",
+        "flexible",
+        "framework",
+        "friendly",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "hacktoberfest2020",
+        "nodejs",
+        "performance",
+        "rest-api",
+        "web"
+      ],
+      "categories": [
+        "开发框架"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "⚡️ 以 Express 为灵感的 Web 框架，使用 Go 编写",
+      "zh_summary": "⚡️ 以 Express 为灵感的 Web 框架，使用 Go 编写。项目归入 开发框架，主要使用 Go，今日新增 33 Star，累计获得 40,770 Star。",
+      "highlights": [
+        "今日新增 33 Star",
+        "累计 40,770 Star · 2,240 Fork",
+        "项目主题：express、expressjs、fast"
+      ],
+      "suitable_for": "关注 开发框架 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "vllm-project/vllm-ascend",
+      "owner": "vllm-project",
+      "name": "vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description_raw": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars_total": 3410,
+      "forks": 3055,
+      "stars_today": 6,
+      "topics": [
+        "inference",
+        "llm",
+        "llm-serving",
+        "llmops",
+        "mlops",
+        "model-serving",
+        "transformer",
+        "vllm"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "适用于华为昇腾的vLLM社区维护硬件插件",
+      "zh_summary": "适用于华为昇腾的vLLM社区维护硬件插件。项目归入 AI 应用，主要使用 Python，今日新增 6 Star，累计获得 3,410 Star。",
+      "highlights": [
+        "今日新增 6 Star",
+        "累计 3,410 Star · 3,055 Fork",
+        "项目主题：inference、llm、llm-serving"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "owner": "sai2fast",
+      "name": "zword",
+      "url": "https://github.com/sai2fast/zword",
+      "description_raw": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "language": "Rust",
+      "stars_total": 3171,
+      "forks": 391,
       "stars_today": 0,
       "topics": [],
       "source": "github_search_fallback",
@@ -282,158 +274,179 @@
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "📚 《从零开始设计智能体》",
-      "zh_summary": "📚 《从零开始设计智能体》。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,787 Star。",
+      "zh_tagline": "专为AI代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都以原始字节为依据。",
+      "zh_summary": "专为AI代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都以原始字节为依据。项目归入 AI 应用，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 3,171 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 1,787 Star · 185 Fork"
+        "累计 3,171 Star · 391 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "owner": "gogoymh",
+      "name": "ontology-anything",
+      "url": "https://github.com/gogoymh/ontology-anything",
+      "description_raw": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "language": "Rust",
+      "stars_total": 1112,
+      "forks": 126,
+      "stars_today": 0,
+      "topics": [
+        "ai-agents",
+        "entity-extraction",
+        "grpc",
+        "information-extraction",
+        "json-ld",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "multimodal",
+        "ontology",
+        "rag",
+        "rust",
+        "yuniverse"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "将任何数据（文本、PDF、Office、HWP、图像、音频、视频）转换为具有出处的经过验证的、基于模式的本体",
+      "zh_summary": "将任何数据（文本、PDF、Office、HWP、图像、音频、视频）转换为具有出处的经过验证的、基于模式的本体——无状态 Rust CLI、HTTP 和 gRPC 引擎。项目归入 AI 应用，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,112 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,112 Star · 126 Fork",
+        "项目主题：ai-agents、entity-extraction、grpc"
       ],
       "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 3
     },
     {
-      "full_name": "doorlessai/explainer-video",
-      "owner": "doorlessai",
-      "name": "explainer-video",
-      "url": "https://github.com/doorlessai/explainer-video",
-      "description_raw": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "language": "HTML",
-      "stars_total": 1662,
-      "forks": 219,
+      "full_name": "cayden970207/nb3-pixel-character-craft",
+      "owner": "cayden970207",
+      "name": "nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "description_raw": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "language": "Python",
+      "stars_total": 979,
+      "forks": 117,
       "stars_today": 0,
       "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "code-animation",
-        "codex",
-        "codex-skill",
-        "cursor",
-        "data-visualization",
-        "explainer-video",
-        "faceless-youtube",
-        "google-antigravity",
-        "manim",
-        "mcp-server",
-        "motion-graphics",
-        "product-launch",
-        "remotion",
-        "threejs",
-        "video-generation",
-        "webgl",
-        "youtube-automation"
+        "agent-skill",
+        "cc0",
+        "gamedev",
+        "godot",
+        "indie-game",
+        "isometric",
+        "nano-banana-3",
+        "pixel-art",
+        "sprite-sheet",
+        "top-down"
       ],
       "source": "github_search_fallback",
       "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": true,
-      "focus_match": true,
-      "zh_tagline": "使用纯 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、F…",
-      "zh_summary": "使用纯 Three.js 和 Canvas 代码重现 100 多个热门 YouTube 3D 和动画频道的视觉风格（Vox、Kurzgesagt、Fern、3Blue1Brown 等）—— AI 视频成本为 $0。适用于 Claude Code、Codex、Antigravity 和 Cursor 的技能。项目归入 AI 应用、效率工具，主要使用 HTML，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,662 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 1,662 Star · 219 Fork",
-        "项目主题：agent-skills、claude-code、claude-skills"
-      ],
-      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 4
-    },
-    {
-      "full_name": "future-agi/omega",
-      "owner": "future-agi",
-      "name": "omega",
-      "url": "https://github.com/future-agi/omega",
-      "description_raw": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "language": "TypeScript",
-      "stars_total": 833,
-      "forks": 31,
-      "stars_today": 0,
-      "topics": [
-        "agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "mcp",
-        "multi-agent",
-        "open-source",
-        "python",
-        "typescript"
-      ],
-      "source": "github_search_fallback",
-      "categories": [
-        "AI 应用",
-        "开发框架"
+        "AI 应用"
       ],
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "下一代开源框架，适用于长期运行、自我改进的自主人工智能代理和代理团队（Apache-2.0）",
-      "zh_summary": "下一代开源框架，适用于长期运行、自我改进的自主人工智能代理和代理团队（Apache-2.0）。项目归入 AI 应用、开发框架，主要使用 TypeScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 833 Star。",
+      "zh_tagline": "开源 Nano Banana 3 Agent 技能，用于真像素 2D 游戏角色精灵：12 个工作室风格的入门模板 + 100% CC0 2 骨骼…",
+      "zh_summary": "开源 Nano Banana 3 Agent 技能，用于真像素 2D 游戏角色精灵：12 个工作室风格的入门模板 + 100% CC0 2 骨骼 IK 8 向等距和 4 向俯视人偶 + 无损网格提取器和自动镜像图集组装器。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 979 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 833 Star · 31 Fork",
-        "项目主题：agent-framework、ai-agents、autonomous-agents"
+        "累计 979 Star · 117 Fork",
+        "项目主题：agent-skill、cc0、gamedev"
       ],
-      "suitable_for": "关注 AI 应用、开发框架 的开发者与技术选型人员",
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "anomalyco/baku",
+      "owner": "anomalyco",
+      "name": "baku",
+      "url": "https://github.com/anomalyco/baku",
+      "description_raw": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "language": "Rust",
+      "stars_total": 945,
+      "forks": 52,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "以代理为先的无头Blender：暖心守护进程、CLI + MCP、JavaScript中的bpy API（Psychoscript，非Python）",
+      "zh_summary": "以代理为先的无头Blender：暖心守护进程、CLI + MCP、JavaScript中的bpy API（Psychoscript，非Python）。项目归入 AI 应用，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 945 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 945 Star · 52 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 5
     }
   ],
   "repeating_hot": [
     {
-      "full_name": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "stars_today": 3188,
-      "stars_total": 106424,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_today": 2614,
+      "stars_total": 18256,
       "categories": [
-        "AI 应用"
-      ],
-      "streak_days": 3
-    },
-    {
-      "full_name": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "stars_today": 2655,
-      "stars_total": 17215,
-      "categories": [
-        "开源项目"
-      ],
-      "streak_days": 4
-    },
-    {
-      "full_name": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "stars_today": 1215,
-      "stars_total": 13820,
-      "categories": [
-        "开源项目"
+        "AI 应用",
+        "安全运维"
       ],
       "streak_days": 2
     },
     {
-      "full_name": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "stars_today": 970,
-      "stars_total": 41058,
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "stars_today": 2118,
+      "stars_total": 108980,
       "categories": [
-        "AI 应用",
-        "基础设施"
+        "AI 应用"
       ],
       "streak_days": 4
     },
     {
-      "full_name": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "stars_today": 671,
-      "stars_total": 272895,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_today": 1313,
+      "stars_total": 349941,
       "categories": [
         "AI 应用"
       ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "stars_today": 1040,
+      "stars_total": 14948,
+      "categories": [
+        "开源项目"
+      ],
       "streak_days": 3
+    },
+    {
+      "full_name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "stars_today": 825,
+      "stars_total": 2731,
+      "categories": [
+        "开源项目"
+      ],
+      "streak_days": 2
     }
   ]
 }

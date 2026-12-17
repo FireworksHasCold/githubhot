@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-16",
-  "updated_at": "2026-12-16T03:44:33.454501+08:00",
+  "latest_date": "2026-12-17",
+  "updated_at": "2026-12-17T14:20:17.679856+08:00",
   "dates": [
+    {
+      "date": "2026-12-17",
+      "overall_top1": "shanraisshan/claude-code-best-practice",
+      "top1_stars_today": 753,
+      "focus_in_overall": 2,
+      "file": "daily/2026-12-17.json"
+    },
     {
       "date": "2026-12-16",
       "overall_top1": "BitterSecurity/Decepticon",
