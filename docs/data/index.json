@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-17",
-  "updated_at": "2026-12-17T14:20:17.679856+08:00",
+  "latest_date": "2026-12-18",
+  "updated_at": "2026-12-18T13:43:27.747472+08:00",
   "dates": [
+    {
+      "date": "2026-12-18",
+      "overall_top1": "google-gemini/gemini-skills",
+      "top1_stars_today": 265,
+      "focus_in_overall": 3,
+      "file": "daily/2026-12-18.json"
+    },
     {
       "date": "2026-12-17",
       "overall_top1": "shanraisshan/claude-code-best-practice",
