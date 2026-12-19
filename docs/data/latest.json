@@ -1,32 +1,112 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:43:27.746281+08:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:34:10.565396+08:00",
   "source": "github_trending",
   "summary_mode": "auto_zh",
   "stats": {
-    "trending_pool_size": 11,
+    "trending_pool_size": 13,
     "overall_count": 5,
     "focus_count": 5,
-    "focus_in_overall": 3,
+    "focus_in_overall": 4,
     "cooldown_days": 7,
-    "filtered_recent_count": 9,
+    "filtered_recent_count": 8,
     "repeating_hot_count": 5
   },
   "overall_top5": [
     {
-      "full_name": "google-gemini/gemini-skills",
-      "owner": "google-gemini",
-      "name": "gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description_raw": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "stars_total": 6146,
-      "forks": 652,
-      "stars_today": 265,
+      "full_name": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description_raw": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars_total": 4240,
+      "forks": 286,
+      "stars_today": 677,
       "topics": [
-        "gemini",
-        "gemini-api",
-        "skills"
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
+      "zh_summary": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。项目归入 AI 应用，主要使用 TypeScript，今日新增 677 Star，累计获得 4,240 Star。",
+      "highlights": [
+        "今日新增 677 Star",
+        "累计 4,240 Star · 286 Fork",
+        "项目主题：agent-skills、claude-code、claude-skills"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "unitycatalog/unitycatalog",
+      "owner": "unitycatalog",
+      "name": "unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "description_raw": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "stars_total": 4094,
+      "forks": 761,
+      "stars_today": 68,
+      "topics": [
+        "apache-iceberg",
+        "apache-spark",
+        "catalog-managed-tables",
+        "delta-lake",
+        "iceberg-rest-catalog",
+        "unity-catalog"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "数据和人工智能的开放式多模式目录",
+      "zh_summary": "数据和人工智能的开放式多模式目录。项目归入 AI 应用，主要使用 Java，今日新增 68 Star，累计获得 4,094 Star。",
+      "highlights": [
+        "今日新增 68 Star",
+        "累计 4,094 Star · 761 Fork",
+        "项目主题：apache-iceberg、apache-spark、catalog-managed-tables"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "NVIDIA/physicsnemo",
+      "owner": "NVIDIA",
+      "name": "physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description_raw": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars_total": 3869,
+      "forks": 894,
+      "stars_today": 38,
+      "topics": [
+        "cfd",
+        "deep-learning",
+        "machine-learning",
+        "nvidia-gpu",
+        "nvidia-warp",
+        "pde",
+        "physics",
+        "physics-ai",
+        "pytorch",
+        "scientific-machine-learning",
+        "sciml",
+        "structural-engineering",
+        "weather"
       ],
       "categories": [
         "AI 应用",
@@ -35,82 +115,69 @@
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "Gemini API、SDK 和模型/代理交互的技能",
-      "zh_summary": "Gemini API、SDK 和模型/代理交互的技能。项目归入 AI 应用、开发框架，主要使用 Python，今日新增 265 Star，累计获得 6,146 Star。",
+      "zh_tagline": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理-人工智能模型",
+      "zh_summary": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理-人工智能模型。项目归入 AI 应用、开发框架，主要使用 Python，今日新增 38 Star，累计获得 3,869 Star。",
       "highlights": [
-        "今日新增 265 Star",
-        "累计 6,146 Star · 652 Fork",
-        "项目主题：gemini、gemini-api、skills"
+        "今日新增 38 Star",
+        "累计 3,869 Star · 894 Fork",
+        "项目主题：cfd、deep-learning、machine-learning"
       ],
       "suitable_for": "关注 AI 应用、开发框架 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
-      "rank": 1
+      "rank": 3
     },
     {
-      "full_name": "commaai/openpilot",
-      "owner": "commaai",
-      "name": "openpilot",
-      "url": "https://github.com/commaai/openpilot",
-      "description_raw": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "stars_total": 65482,
-      "forks": 11588,
-      "stars_today": 218,
-      "topics": [
-        "advanced-driver-assistance-systems",
-        "driver-assistance-systems",
-        "robotics"
-      ],
+      "full_name": "php/php-src",
+      "owner": "php",
+      "name": "php-src",
+      "url": "https://github.com/php/php-src",
+      "description_raw": "The PHP Interpreter",
+      "language": "C",
+      "stars_total": 42004,
+      "forks": 8566,
+      "stars_today": 24,
+      "topics": [],
       "categories": [
         "开源项目"
       ],
       "is_ai_app": false,
       "is_efficiency_tool": false,
       "focus_match": false,
-      "zh_tagline": "openpilot 是一个机器人操作系统。目前，它升级了 300 多辆支持的汽车的驾驶员辅助系统。",
-      "zh_summary": "openpilot 是一个机器人操作系统。目前，它升级了 300 多辆支持的汽车的驾驶员辅助系统。项目归入 开源项目，主要使用 Python，今日新增 218 Star，累计获得 65,482 Star。",
+      "zh_tagline": "PHP 解释器",
+      "zh_summary": "PHP 解释器。项目归入 开源项目，主要使用 C，今日新增 24 Star，累计获得 42,004 Star。",
       "highlights": [
-        "今日新增 218 Star",
-        "累计 65,482 Star · 11,588 Fork",
-        "项目主题：advanced-driver-assistance-systems、driver-assistance-systems、robotics"
+        "今日新增 24 Star",
+        "累计 42,004 Star · 8,566 Fork"
       ],
       "suitable_for": "关注 开源项目 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
-      "rank": 2
+      "rank": 4
     },
     {
-      "full_name": "saadkamal/opensky",
-      "owner": "saadkamal",
-      "name": "opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "description_raw": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "language": "JavaScript",
-      "stars_total": 5024,
-      "forks": 706,
-      "stars_today": 0,
+      "full_name": "fastrepl/anarlog",
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description_raw": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_total": 10668,
+      "forks": 889,
+      "stars_today": 24,
       "topics": [
-        "ai-agent",
-        "chatgpt",
-        "codex",
-        "computer-use",
-        "desktop-agent",
-        "desktop-automation",
-        "electron",
-        "gemini-live",
-        "hyprland",
-        "linux",
-        "macos",
-        "ollama",
-        "omarchy",
-        "openai-skydive",
-        "openrouter",
-        "skydive",
-        "skydive-alternative",
-        "voice-assistant",
-        "voice-control",
-        "windows"
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
       ],
-      "source": "github_search_fallback",
       "categories": [
         "AI 应用",
         "效率工具"
@@ -118,105 +185,38 @@
       "is_ai_app": true,
       "is_efficiency_tool": true,
       "focus_match": true,
-      "zh_tagline": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案",
-      "zh_summary": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。项目归入 AI 应用、效率工具，主要使用 JavaScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 5,024 Star。",
+      "zh_tagline": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+      "zh_summary": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。项目归入 AI 应用、效率工具，主要使用 Rust，今日新增 24 Star，累计获得 10,668 Star。",
       "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 5,024 Star · 706 Fork",
-        "项目主题：ai-agent、chatgpt、codex"
+        "今日新增 24 Star",
+        "累计 10,668 Star · 889 Fork",
+        "项目主题：ai-notetaker、byok、gpui"
       ],
       "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 3
-    },
-    {
-      "full_name": "ACE-Music/ACE-Music-V1-Flash",
-      "owner": "ACE-Music",
-      "name": "ACE-Music-V1-Flash",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "description_raw": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "language": "Python",
-      "stars_total": 4140,
-      "forks": 272,
-      "stars_today": 0,
-      "topics": [
-        "llama-cpp",
-        "local-ai",
-        "looped-transformer",
-        "mlx",
-        "music-generation",
-        "song-generation",
-        "text-to-audio",
-        "text-to-music",
-        "vllm"
-      ],
-      "source": "github_search_fallback",
-      "categories": [
-        "AI 应用"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": false,
-      "focus_match": true,
-      "zh_tagline": "ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快",
-      "zh_summary": "ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快。循环 2B 语言模型、DiT 和用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 4,140 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 4,140 Star · 272 Fork",
-        "项目主题：llama-cpp、local-ai、looped-transformer"
-      ],
-      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 4
-    },
-    {
-      "full_name": "51bodila/quant-trading-math",
-      "owner": "51bodila",
-      "name": "quant-trading-math",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "description_raw": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "language": "Python",
-      "stars_total": 4072,
-      "forks": 889,
-      "stars_today": 0,
-      "topics": [
-        "algorithmic-trading",
-        "black-scholes",
-        "python",
-        "quant",
-        "quant-interview",
-        "quantitative-finance"
-      ],
-      "source": "github_search_fallback",
-      "categories": [
-        "学习资源"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "量化交易机器人背后的数学原理：适用于任何交易系统的 10 个级别、50 个公式、148 个经过测试的 Python 函数。包括面试问题。",
-      "zh_summary": "量化交易机器人背后的数学原理：适用于任何交易系统的 10 个级别、50 个公式、148 个经过测试的 Python 函数。包括面试问题。项目归入 学习资源，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 4,072 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 4,072 Star · 889 Fork",
-        "项目主题：algorithmic-trading、black-scholes、python"
-      ],
-      "suitable_for": "关注 学习资源 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 5
     }
   ],
   "focus_top5": [
     {
-      "full_name": "SirilLM/siri-llm",
-      "owner": "SirilLM",
-      "name": "siri-llm",
-      "url": "https://github.com/SirilLM/siri-llm",
-      "description_raw": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "language": "JavaScript",
-      "stars_total": 1727,
-      "forks": 217,
+      "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "owner": "stefaniaeth2",
+      "name": "uncensored-ai-photo-video-generator",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "description_raw": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "language": "",
+      "stars_total": 960,
+      "forks": 1,
       "stars_today": 0,
-      "topics": [],
+      "topics": [
+        "adult-api",
+        "ai-image-generator-free",
+        "chatbot",
+        "chatbot-development",
+        "chatbots",
+        "nudity",
+        "uncensored-ai-image-video-generator"
+      ],
       "source": "github_search_fallback",
       "categories": [
         "AI 应用"
@@ -224,47 +224,34 @@
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "zh_summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型。项目归入 AI 应用，主要使用 JavaScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,727 Star。",
+      "zh_tagline": "免费生成图像和视频的最佳人工智能。现实的结果，快速生成，数百万人每天都在使用它：https://aicompaniondesk.com",
+      "zh_summary": "免费生成图像和视频的最佳人工智能。现实的结果，快速生成，数百万人每天都在使用它：https://aicompaniondesk.com。项目归入 AI 应用，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 960 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 1,727 Star · 217 Fork"
+        "累计 960 Star · 1 Fork",
+        "项目主题：adult-api、ai-image-generator-free、chatbot"
       ],
       "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 1
     },
     {
-      "full_name": "nexu-io/opentv",
-      "owner": "nexu-io",
-      "name": "opentv",
-      "url": "https://github.com/nexu-io/opentv",
-      "description_raw": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "language": "TypeScript",
-      "stars_total": 1173,
-      "forks": 234,
+      "full_name": "TiElixir/blender-anything",
+      "owner": "TiElixir",
+      "name": "blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "description_raw": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "language": "Python",
+      "stars_total": 918,
+      "forks": 71,
       "stars_today": 0,
       "topics": [
+        "3d-reconstruction",
         "agent-skills",
-        "ai-agents",
-        "ai-video",
+        "blender",
+        "camera-tracking",
         "claude-code",
-        "codex",
-        "deepseek",
-        "deepseek-harness",
-        "dramabox",
-        "dsh",
-        "dsh-plugin",
-        "ffmpeg",
-        "higgsfield-alternative",
-        "libtv-alternative",
-        "local-first",
-        "mcp",
-        "minimax",
-        "motion-comic",
-        "reelshort",
-        "short-drama",
-        "video-generation"
+        "python"
       ],
       "source": "github_search_fallback",
       "categories": [
@@ -273,65 +260,26 @@
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "🎬 开源 Higgsfield 和 LibTV 替代方案 — 200 多个病毒式短剧和动态漫画模板，具有一键可重新混合的工作流程",
-      "zh_summary": "🎬 开源 Higgsfield 和 LibTV 替代方案 — 200 多个病毒式短剧和动态漫画模板，具有一键可重新混合的工作流程。 🤖 专为 20 多个编码代理（Claude Code、Codex、DeepSeek）而构建，具有 0 美元本地和 1/10 成本模型。 🌍 在 ReelShort、DramaBox、ShortMax、PineDrama、红果和 TikTok 上发布 100 万次观看和 10 万美元的电视剧。项目归入 AI 应用，主要使用 TypeScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,173 Star。",
+      "zh_tagline": "在手机上拍摄一个地方，然后将其以真实尺寸返回到 Blender 中。一种代理技能，首先测量并标记其猜测。",
+      "zh_summary": "在手机上拍摄一个地方，然后将其以真实尺寸返回到 Blender 中。一种代理技能，首先测量并标记其猜测。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 918 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 1,173 Star · 234 Fork",
-        "项目主题：agent-skills、ai-agents、ai-video"
+        "累计 918 Star · 71 Fork",
+        "项目主题：3d-reconstruction、agent-skills、blender"
       ],
       "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 2
     },
     {
-      "full_name": "JJordan0C/owlr-ai",
-      "owner": "JJordan0C",
-      "name": "owlr-ai",
-      "url": "https://github.com/JJordan0C/owlr-ai",
-      "description_raw": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
-      "language": "Rust",
-      "stars_total": 847,
-      "forks": 35,
-      "stars_today": 0,
-      "topics": [
-        "ai-agents",
-        "ai-coding",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "rust",
-        "vscode",
-        "vscode-extension"
-      ],
-      "source": "github_search_fallback",
-      "categories": [
-        "AI 应用"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": false,
-      "focus_match": true,
-      "zh_tagline": "观看 Claude Code 和 Codex 在 VS Code 中实时编辑代码：重播每个编辑，每个提示一组。",
-      "zh_summary": "观看 Claude Code 和 Codex 在 VS Code 中实时编辑代码：重播每个编辑，每个提示一组。项目归入 AI 应用，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 847 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 847 Star · 35 Fork",
-        "项目主题：ai-agents、ai-coding、claude-code"
-      ],
-      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 3
-    },
-    {
-      "full_name": "lmdk321321/AI-API-Gateway-Rankings",
-      "owner": "lmdk321321",
-      "name": "AI-API-Gateway-Rankings",
-      "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
-      "description_raw": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
-      "language": "HTML",
-      "stars_total": 840,
-      "forks": 35,
+      "full_name": "xzx34/PaperDraw",
+      "owner": "xzx34",
+      "name": "PaperDraw",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "description_raw": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+      "language": "Python",
+      "stars_total": 895,
+      "forks": 51,
       "stars_today": 0,
       "topics": [],
       "source": "github_search_fallback",
@@ -341,115 +289,160 @@
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "AI API网关排名 · OpenAI API经销商 · Claude API中继 · 最便宜的OpenAI API网关 · Claude API折…",
-      "zh_summary": "AI API网关排名 · OpenAI API经销商 · Claude API中继 · 最便宜的OpenAI API网关 · Claude API折扣 · AI API代理排名 · 全球GPT API网关 · Codex API网关 · Claude Code API中继 · AI API网关比较 · 最佳AI API网关 · AI API提供商排名 · 第三方AI API提供商 · LLM API提供商比较。项目归入 AI 应用，主要使用 HTML，近 14 天新建仓库，今日增星数据暂不可用，累计获得 840 Star。",
+      "zh_tagline": "PaperDraw 是一个用于绘制研究论文图表的工具，由 Claude Code 和 Codex 等代理运营",
+      "zh_summary": "PaperDraw 是一个用于绘制研究论文图表的工具，由 Claude Code 和 Codex 等代理运营。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 895 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 840 Star · 35 Fork"
+        "累计 895 Star · 51 Fork"
       ],
       "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
-      "rank": 4
+      "rank": 3
     },
     {
-      "full_name": "Exploit-Garbage/Plumb",
-      "owner": "Exploit-Garbage",
-      "name": "Plumb",
-      "url": "https://github.com/Exploit-Garbage/Plumb",
-      "description_raw": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-      "language": "Python",
-      "stars_total": 828,
-      "forks": 284,
+      "full_name": "mirabase/mirabase",
+      "owner": "mirabase",
+      "name": "mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "description_raw": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+      "language": "TypeScript",
+      "stars_total": 799,
+      "forks": 6,
       "stars_today": 0,
       "topics": [
-        "0day",
-        "ai-security",
-        "appsec",
-        "autonomous-agents",
-        "codex",
-        "cybersecurity",
-        "exploit-development",
-        "llm-agents",
+        "agent-memory",
+        "agentic-ai",
+        "ai-agents",
+        "ai-memory",
+        "claude-code",
+        "context-engineering",
+        "filesystem",
+        "knowledge-base",
+        "langchain",
+        "llm",
+        "long-term-memory",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
         "multi-agent",
-        "offensive-security",
-        "rce",
-        "reverse-engineering",
-        "security-research",
-        "vulnerability-research",
-        "zero-day"
+        "postgresql",
+        "rag",
+        "self-hosted",
+        "token-optimization",
+        "versioning"
       ],
       "source": "github_search_fallback",
       "categories": [
         "AI 应用",
-        "安全运维"
+        "基础设施"
       ],
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "用于闭源、自托管软件的自主多代理 0day 漏洞研究系统 - 真实部署、实时 RCE 验证和完整推理跟踪。",
-      "zh_summary": "用于闭源、自托管软件的自主多代理 0day 漏洞研究系统 - 真实部署、实时 RCE 验证和完整推理跟踪。项目归入 AI 应用、安全运维，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 828 Star。",
+      "zh_tagline": "适用于人工智能代理和团队的开源上下文系统",
+      "zh_summary": "适用于人工智能代理和团队的开源上下文系统。具有内存等功能的 Agentic Dropbox：人员和代理共享版本化文件和知识，每个代理都会获得其任务的引用上下文。项目归入 AI 应用、基础设施，主要使用 TypeScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 799 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 828 Star · 284 Fork",
-        "项目主题：0day、ai-security、appsec"
+        "累计 799 Star · 6 Fork",
+        "项目主题：agent-memory、agentic-ai、ai-agents"
       ],
-      "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
+      "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "huizhi-ai/AI-IAM",
+      "owner": "huizhi-ai",
+      "name": "AI-IAM",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "description_raw": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "language": "Java",
+      "stars_total": 780,
+      "forks": 35,
+      "stars_today": 0,
+      "topics": [
+        "ai-agent",
+        "apisix",
+        "iam",
+        "litellm",
+        "mcp",
+        "oauth2",
+        "oidc",
+        "rbac",
+        "spring-boot",
+        "vue3"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "人类和人工智能代理的企业身份、RBAC 和网关治理（OIDC/JWT、令牌交换、sk_live 密钥、APISIX 和 MCP 网关）",
+      "zh_summary": "人类和人工智能代理的企业身份、RBAC 和网关治理（OIDC/JWT、令牌交换、sk_live 密钥、APISIX 和 MCP 网关）。项目归入 AI 应用，主要使用 Java，近 14 天新建仓库，今日增星数据暂不可用，累计获得 780 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 780 Star · 35 Fork",
+        "项目主题：ai-agent、apisix、iam"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 5
     }
   ],
   "repeating_hot": [
     {
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars_today": 1419,
-      "stars_total": 19387,
-      "categories": [
-        "AI 应用",
-        "安全运维"
-      ],
-      "streak_days": 3
-    },
-    {
       "full_name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars_today": 1347,
-      "stars_total": 351127,
+      "stars_today": 1243,
+      "stars_total": 352237,
       "categories": [
         "AI 应用"
       ],
-      "streak_days": 3
+      "streak_days": 4
     },
     {
       "full_name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars_today": 1265,
-      "stars_total": 72768,
+      "stars_today": 1184,
+      "stars_total": 73727,
       "categories": [
         "AI 应用",
         "效率工具"
       ],
-      "streak_days": 2
+      "streak_days": 3
     },
     {
       "full_name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
-      "stars_today": 1248,
-      "stars_total": 11494,
+      "stars_today": 1136,
+      "stars_total": 12078,
       "categories": [
         "开源项目"
       ],
       "streak_days": 2
     },
     {
-      "full_name": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "stars_today": 670,
-      "stars_total": 3113,
+      "full_name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "stars_today": 719,
+      "stars_total": 65896,
       "categories": [
         "开源项目"
       ],
-      "streak_days": 3
+      "streak_days": 2
+    },
+    {
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "stars_today": 718,
+      "stars_total": 6662,
+      "categories": [
+        "AI 应用",
+        "开发框架"
+      ],
+      "streak_days": 2
     }
   ]
 }

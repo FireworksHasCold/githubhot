@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-18",
-  "updated_at": "2026-12-18T13:43:27.747472+08:00",
+  "latest_date": "2026-12-19",
+  "updated_at": "2026-12-19T13:34:10.566625+08:00",
   "dates": [
+    {
+      "date": "2026-12-19",
+      "overall_top1": "Leonxlnx/cinetic",
+      "top1_stars_today": 677,
+      "focus_in_overall": 4,
+      "file": "daily/2026-12-19.json"
+    },
     {
       "date": "2026-12-18",
       "overall_top1": "google-gemini/gemini-skills",
