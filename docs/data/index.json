@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-19",
-  "updated_at": "2026-12-19T13:34:10.566625+08:00",
+  "latest_date": "2026-12-20",
+  "updated_at": "2026-12-20T13:28:34.125547+08:00",
   "dates": [
+    {
+      "date": "2026-12-20",
+      "overall_top1": "google/GNM",
+      "top1_stars_today": 351,
+      "focus_in_overall": 1,
+      "file": "daily/2026-12-20.json"
+    },
     {
       "date": "2026-12-19",
       "overall_top1": "Leonxlnx/cinetic",
