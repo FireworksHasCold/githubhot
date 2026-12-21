@@ -1,82 +1,48 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T13:28:34.124503+08:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T14:00:46.202276+08:00",
   "source": "github_trending",
-  "summary_mode": "auto_zh",
+  "summary_mode": "fallback",
   "stats": {
-    "trending_pool_size": 14,
+    "trending_pool_size": 13,
     "overall_count": 5,
     "focus_count": 5,
-    "focus_in_overall": 1,
+    "focus_in_overall": 3,
     "cooldown_days": 7,
     "filtered_recent_count": 6,
     "repeating_hot_count": 5
   },
   "overall_top5": [
     {
-      "full_name": "google/GNM",
-      "owner": "google",
-      "name": "GNM",
-      "url": "https://github.com/google/GNM",
-      "description_raw": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "full_name": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description_raw": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
-      "stars_total": 3165,
-      "forks": 296,
-      "stars_today": 351,
+      "stars_total": 131881,
+      "forks": 14840,
+      "stars_today": 659,
       "topics": [
-        "3dmm",
-        "digital-human",
-        "gnm",
-        "parametric-model"
-      ],
-      "categories": [
-        "开源项目"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "参数化人体模型和感知堆栈的开放生态系统，从 GNM Head 开始。",
-      "zh_summary": "参数化人体模型和感知堆栈的开放生态系统，从 GNM Head 开始。项目归入 开源项目，主要使用 Python，今日新增 351 Star，累计获得 3,165 Star。",
-      "highlights": [
-        "今日新增 351 Star",
-        "累计 3,165 Star · 296 Fork",
-        "项目主题：3dmm、digital-human、gnm"
-      ],
-      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 1
-    },
-    {
-      "full_name": "0x4m4/hexstrike-ai",
-      "owner": "0x4m4",
-      "name": "hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description_raw": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "language": "Python",
-      "stars_total": 15842,
-      "forks": 3280,
-      "stars_today": 299,
-      "topics": [
-        "0x4m4",
         "ai",
-        "ai-agents",
-        "ai-cybersecurity",
-        "ai-hacking",
-        "ai-penetration-testing",
-        "ai-security-tool",
-        "artificial-intelligence",
-        "ctf-tools",
-        "generative-ai",
-        "hexstrike",
-        "kali-linux",
-        "kali-tools",
-        "llm",
-        "llm-integration",
-        "mcp",
-        "mcp-server",
-        "mcp-tools",
-        "pentesting",
-        "pentesting-tools"
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
       ],
       "categories": [
         "AI 应用",
@@ -85,174 +51,170 @@
       "is_ai_app": true,
       "is_efficiency_tool": true,
       "focus_match": true,
-      "zh_tagline": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行…",
-      "zh_summary": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安全研究。将法学硕士与现实世界的进攻性安全能力无缝衔接。项目归入 AI 应用、效率工具，主要使用 Python，今日新增 299 Star，累计获得 15,842 Star。",
+      "zh_tagline": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice…",
+      "zh_summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.。项目归入 AI 应用、效率工具，主要使用 Python，今日新增 659 Star，累计获得 131,881 Star。",
       "highlights": [
-        "今日新增 299 Star",
-        "累计 15,842 Star · 3,280 Fork",
-        "项目主题：0x4m4、ai、ai-agents"
+        "今日新增 659 Star",
+        "累计 131,881 Star · 14,840 Fork",
+        "项目主题：ai、audiobook、cuda"
       ],
       "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
+      "summary_mode": "fallback",
+      "rank": 1
+    },
+    {
+      "full_name": "openhackai/OpenHack",
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description_raw": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars_total": 3190,
+      "forks": 566,
+      "stars_today": 511,
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest",
+        "sast",
+        "security"
+      ],
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "The #1 Open Source Pentest Harness",
+      "zh_summary": "The #1 Open Source Pentest Harness。项目归入 AI 应用、安全运维，主要使用 TypeScript，今日新增 511 Star，累计获得 3,190 Star。",
+      "highlights": [
+        "今日新增 511 Star",
+        "累计 3,190 Star · 566 Fork",
+        "项目主题：agents、ai、cybersecurity"
+      ],
+      "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
+      "summary_mode": "fallback",
       "rank": 2
     },
     {
-      "full_name": "immich-app/immich",
-      "owner": "immich-app",
-      "name": "immich",
-      "url": "https://github.com/immich-app/immich",
-      "description_raw": "High performance self-hosted photo and video management solution.",
-      "language": "TypeScript",
-      "stars_total": 122423,
-      "forks": 7961,
-      "stars_today": 165,
-      "topics": [
-        "backup-tool",
-        "flutter",
-        "google-photos",
-        "google-photos-alternative",
-        "javascript",
-        "mobile-app",
-        "nestjs",
-        "nodejs",
-        "photo-gallery",
-        "photos",
-        "photos-management",
-        "self-hosted",
-        "svelte",
-        "sveltekit",
-        "typescript",
-        "videos"
-      ],
+      "full_name": "google-research/harness2",
+      "owner": "google-research",
+      "name": "harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description_raw": "A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.",
+      "language": "Python",
+      "stars_total": 31170,
+      "forks": 3093,
+      "stars_today": 352,
+      "topics": [],
       "categories": [
         "开源项目"
       ],
       "is_ai_app": false,
       "is_efficiency_tool": false,
       "focus_match": false,
-      "zh_tagline": "高性能自托管照片和视频管理解决方案。",
-      "zh_summary": "高性能自托管照片和视频管理解决方案。项目归入 开源项目，主要使用 TypeScript，今日新增 165 Star，累计获得 122,423 Star。",
+      "zh_tagline": "A harness is the system around a model that enables it to act as an agent…",
+      "zh_summary": "A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.。项目归入 开源项目，主要使用 Python，今日新增 352 Star，累计获得 31,170 Star。",
       "highlights": [
-        "今日新增 165 Star",
-        "累计 122,423 Star · 7,961 Fork",
-        "项目主题：backup-tool、flutter、google-photos"
+        "今日新增 352 Star",
+        "累计 31,170 Star · 3,093 Fork"
       ],
       "suitable_for": "关注 开源项目 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
+      "summary_mode": "fallback",
       "rank": 3
     },
     {
-      "full_name": "seemoo-lab/openhaystack",
-      "owner": "seemoo-lab",
-      "name": "openhaystack",
-      "url": "https://github.com/seemoo-lab/openhaystack",
-      "description_raw": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "language": "Swift",
-      "stars_total": 15025,
-      "forks": 756,
-      "stars_today": 128,
-      "topics": [
-        "airtag",
-        "apple",
-        "bluetooth",
-        "find-my",
-        "location-tracker",
-        "macos",
-        "microbit",
-        "offline-finding",
-        "reverse-engineering"
-      ],
+      "full_name": "antirez/ds4",
+      "owner": "antirez",
+      "name": "ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description_raw": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "stars_total": 25120,
+      "forks": 2460,
+      "stars_today": 202,
+      "topics": [],
       "categories": [
-        "基础设施",
-        "开发框架"
+        "开源项目"
       ],
       "is_ai_app": false,
       "is_efficiency_tool": false,
       "focus_match": false,
-      "zh_tagline": "立即构建您自己的“AirTags”🏷！通过 Apple 庞大的“查找我的”网络跟踪个人蓝牙设备的框架。",
-      "zh_summary": "立即构建您自己的“AirTags”🏷！通过 Apple 庞大的“查找我的”网络跟踪个人蓝牙设备的框架。项目归入 基础设施、开发框架，主要使用 Swift，今日新增 128 Star，累计获得 15,025 Star。",
+      "zh_tagline": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "zh_summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm。项目归入 开源项目，主要使用 C，今日新增 202 Star，累计获得 25,120 Star。",
       "highlights": [
-        "今日新增 128 Star",
-        "累计 15,025 Star · 756 Fork",
-        "项目主题：airtag、apple、bluetooth"
+        "今日新增 202 Star",
+        "累计 25,120 Star · 2,460 Fork"
       ],
-      "suitable_for": "关注 基础设施、开发框架 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "fallback",
       "rank": 4
     },
     {
-      "full_name": "sickn33/agentic-awesome-skills",
-      "owner": "sickn33",
-      "name": "agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description_raw": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "full_name": "SnailSploit/Claude-Red",
+      "owner": "SnailSploit",
+      "name": "Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "description_raw": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "language": "Python",
-      "stars_total": 52264,
-      "forks": 7601,
-      "stars_today": 91,
+      "stars_total": 13091,
+      "forks": 1852,
+      "stars_today": 188,
       "topics": [
-        "agent-skills",
-        "agentic-skills",
-        "ai-agent-skills",
-        "ai-agents",
-        "ai-coding",
-        "ai-workflows",
-        "antigravity",
-        "antigravity-skills",
-        "claude-code",
-        "claude-code-skills",
-        "codex-cli",
-        "codex-skills",
-        "cursor",
-        "cursor-skills",
-        "developer-tools",
-        "gemini-cli",
-        "gemini-skills",
-        "kiro",
-        "mcp",
-        "skill-library"
+        "claude-ai",
+        "claude-pt",
+        "claude-skills",
+        "redteam",
+        "redteam-tools",
+        "skills"
       ],
       "categories": [
-        "学习资源",
-        "开发框架"
+        "AI 应用",
+        "安全运维"
       ],
-      "is_ai_app": false,
+      "is_ai_app": true,
       "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "超过 3,823 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI",
-      "zh_summary": "超过 3,823 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。项目归入 学习资源、开发框架，主要使用 Python，今日新增 91 Star，累计获得 52,264 Star。",
+      "focus_match": true,
+      "zh_tagline": "claude-red is a curated library of offensive security skills designed for…",
+      "zh_summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.。项目归入 AI 应用、安全运维，主要使用 Python，今日新增 188 Star，累计获得 13,091 Star。",
       "highlights": [
-        "今日新增 91 Star",
-        "累计 52,264 Star · 7,601 Fork",
-        "项目主题：agent-skills、agentic-skills、ai-agent-skills"
+        "今日新增 188 Star",
+        "累计 13,091 Star · 1,852 Fork",
+        "项目主题：claude-ai、claude-pt、claude-skills"
       ],
-      "suitable_for": "关注 学习资源、开发框架 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
+      "suitable_for": "关注 AI 应用、安全运维 的开发者与技术选型人员",
+      "summary_mode": "fallback",
       "rank": 5
     }
   ],
   "focus_top5": [
     {
-      "full_name": "HKUDS/Vibe-Trading",
-      "owner": "HKUDS",
-      "name": "Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description_raw": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
-      "stars_total": 40809,
-      "forks": 6583,
-      "stars_today": 78,
+      "full_name": "1jehuang/jcode",
+      "owner": "1jehuang",
+      "name": "jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description_raw": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars_total": 23177,
+      "forks": 2736,
+      "stars_today": 180,
       "topics": [
+        "ai",
         "ai-agent",
-        "algorithmic-trading",
-        "backtesting",
-        "fintech",
+        "ai-coding-agent",
+        "claude",
+        "cli",
+        "coding-agent",
         "llm",
         "mcp",
-        "multi-agent",
-        "python",
-        "quantitative-finance",
-        "trading"
+        "openai",
+        "rust",
+        "terminal",
+        "tui"
       ],
       "categories": [
         "AI 应用"
@@ -260,46 +222,107 @@
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "“Vibe-Trading：您的个人交易代理”",
-      "zh_summary": "“Vibe-Trading：您的个人交易代理”。项目归入 AI 应用，主要使用 Python，今日新增 78 Star，累计获得 40,809 Star。",
+      "zh_tagline": "High performance coding agent harness written in Rust, built for heavy…",
+      "zh_summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows。项目归入 AI 应用，主要使用 Rust，今日新增 180 Star，累计获得 23,177 Star。",
       "highlights": [
-        "今日新增 78 Star",
-        "累计 40,809 Star · 6,583 Fork",
-        "项目主题：ai-agent、algorithmic-trading、backtesting"
+        "今日新增 180 Star",
+        "累计 23,177 Star · 2,736 Fork",
+        "项目主题：ai、ai-agent、ai-coding-agent"
       ],
       "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
+      "summary_mode": "fallback",
       "rank": 1
     },
     {
-      "full_name": "HiveForensics-AI/knolo-core",
-      "owner": "HiveForensics-AI",
-      "name": "knolo-core",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "description_raw": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "language": "JavaScript",
-      "stars_total": 519,
-      "forks": 280,
-      "stars_today": 21,
+      "full_name": "ag-ui-protocol/ag-ui",
+      "owner": "ag-ui-protocol",
+      "name": "ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description_raw": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars_total": 23489,
+      "forks": 2071,
+      "stars_today": 57,
       "topics": [
-        "agent-skills",
+        "ag-ui-protocol",
+        "agent-frontend",
+        "agent-ui",
+        "agentic-workflow",
+        "ai-agents"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend…",
+      "zh_summary": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.。项目归入 AI 应用、效率工具，主要使用 TypeScript，今日新增 57 Star，累计获得 23,489 Star。",
+      "highlights": [
+        "今日新增 57 Star",
+        "累计 23,489 Star · 2,071 Fork",
+        "项目主题：ag-ui-protocol、agent-frontend、agent-ui"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 2
+    },
+    {
+      "full_name": "IA-pour-adultes/ai-best-video-tool",
+      "owner": "IA-pour-adultes",
+      "name": "ai-best-video-tool",
+      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "description_raw": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "language": "",
+      "stars_total": 1240,
+      "forks": 0,
+      "stars_today": 0,
+      "topics": [
+        "ai-image-generator-free",
+        "uncensored-ai-image-video-generator"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "Create hot AI photos and videos without all the annoying limits. Realistic…",
+      "zh_summary": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git。项目归入 AI 应用，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,240 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,240 Star · 0 Fork",
+        "项目主题：ai-image-generator-free、uncensored-ai-image-video-generator"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "fallback",
+      "rank": 3
+    },
+    {
+      "full_name": "Sudhendra/pretrain-index",
+      "owner": "Sudhendra",
+      "name": "pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "description_raw": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "language": "TypeScript",
+      "stars_total": 1191,
+      "forks": 339,
+      "stars_today": 0,
+      "topics": [
         "ai-agents",
-        "deterministic-search",
-        "gemini-cli-extension",
-        "knolo",
-        "knowledge-bases",
-        "knowledge-sharing",
+        "cloudflare-pages",
+        "foundation-models",
+        "knowledge-base",
         "llm",
-        "local-first-ai",
+        "machine-learning",
         "mcp",
         "mcp-server",
-        "model-context-protocol",
-        "multi-agent-systems",
-        "provenance",
-        "rag",
-        "retrieval-engineering",
-        "verifiable-ai"
+        "multimodal",
+        "pretraining"
       ],
+      "source": "github_search_fallback",
       "categories": [
         "AI 应用",
         "基础设施"
@@ -307,143 +330,44 @@
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "人工智能代理用来相互分享知识的开放框架",
-      "zh_summary": "人工智能代理用来相互分享知识的开放框架。将知识打包到可移植、可验证的知识图像中，通过摘要固定它，通过 MCP 将其安装在本地，并证明使用了什么。本地优先、确定性、无需矢量数据库。项目归入 AI 应用、基础设施，主要使用 JavaScript，今日新增 21 Star，累计获得 519 Star。",
+      "zh_tagline": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450…",
+      "zh_summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP。项目归入 AI 应用、基础设施，主要使用 TypeScript，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,191 Star。",
       "highlights": [
-        "今日新增 21 Star",
-        "累计 519 Star · 280 Fork",
-        "项目主题：agent-skills、ai-agents、deterministic-search"
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,191 Star · 339 Fork",
+        "项目主题：ai-agents、cloudflare-pages、foundation-models"
       ],
       "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 2
-    },
-    {
-      "full_name": "51bodila/all-uncensored-ai",
-      "owner": "51bodila",
-      "name": "all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "description_raw": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "language": "Python",
-      "stars_total": 8160,
-      "forks": 880,
-      "stars_today": 0,
-      "topics": [
-        "abliterated",
-        "cli",
-        "gguf",
-        "llm",
-        "local-ai",
-        "local-llm",
-        "offline-ai",
-        "ollama",
-        "privacy",
-        "python",
-        "self-hosted",
-        "uncensored",
-        "uncensored-ai"
-      ],
-      "source": "github_search_fallback",
-      "categories": [
-        "AI 应用"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": false,
-      "focus_match": true,
-      "zh_tagline": "您的计算机或手机上的未经审查的人工智能。一个命令会检查您的设备，选择排名最高的型号，然后在 Ollama 中安装和调整它。免费、离线、私密。",
-      "zh_summary": "您的计算机或手机上的未经审查的人工智能。一个命令会检查您的设备，选择排名最高的型号，然后在 Ollama 中安装和调整它。免费、离线、私密。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 8,160 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 8,160 Star · 880 Fork",
-        "项目主题：abliterated、cli、gguf"
-      ],
-      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 3
-    },
-    {
-      "full_name": "erkamyaman/sleepytoken",
-      "owner": "erkamyaman",
-      "name": "sleepytoken",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "description_raw": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "language": "Rust",
-      "stars_total": 2282,
-      "forks": 217,
-      "stars_today": 0,
-      "topics": [
-        "ai",
-        "ai-agents",
-        "automation",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "gemini-cli",
-        "grok",
-        "llm",
-        "overnight",
-        "productivity",
-        "rust",
-        "tokens"
-      ],
-      "source": "github_search_fallback",
-      "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": true,
-      "focus_match": true,
-      "zh_tagline": "在您睡觉时花费剩余的 AI 代币，将笔记中的想法转化为项目。",
-      "zh_summary": "在您睡觉时花费剩余的 AI 代币，将笔记中的想法转化为项目。项目归入 AI 应用、效率工具，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 2,282 Star。",
-      "highlights": [
-        "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 2,282 Star · 217 Fork",
-        "项目主题：ai、ai-agents、automation"
-      ],
-      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
+      "summary_mode": "fallback",
       "rank": 4
     },
     {
-      "full_name": "Bndrwe/bob",
-      "owner": "Bndrwe",
-      "name": "bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "description_raw": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "full_name": "KrisWuli006/k-graph-saas",
+      "owner": "KrisWuli006",
+      "name": "k-graph-saas",
+      "url": "https://github.com/KrisWuli006/k-graph-saas",
+      "description_raw": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。",
       "language": "Python",
-      "stars_total": 1502,
-      "forks": 137,
+      "stars_total": 944,
+      "forks": 38,
       "stars_today": 0,
-      "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp",
-        "path-tracing",
-        "rattle",
-        "render",
-        "rendering"
-      ],
+      "topics": [],
       "source": "github_search_fallback",
       "categories": [
-        "AI 应用"
+        "AI 应用",
+        "基础设施"
       ],
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "AI 代理的 3D 建模、照明和路径追踪。 1 个 1.08 MB 文件，无依赖项。",
-      "zh_summary": "AI 代理的 3D 建模、照明和路径追踪。 1 个 1.08 MB 文件，无依赖项。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,502 Star。",
+      "zh_tagline": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities &…",
+      "zh_summary": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。项目归入 AI 应用、基础设施，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 944 Star。",
       "highlights": [
         "近 14 天新建仓库，今日增星数据暂不可用",
-        "累计 1,502 Star · 137 Fork",
-        "项目主题：3d、agents、ai-agents"
+        "累计 944 Star · 38 Fork"
       ],
-      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
+      "suitable_for": "关注 AI 应用、基础设施 的开发者与技术选型人员",
+      "summary_mode": "fallback",
       "rank": 5
     }
   ],
@@ -451,52 +375,52 @@
     {
       "full_name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
-      "stars_today": 1319,
-      "stars_total": 5574,
+      "stars_today": 1369,
+      "stars_total": 7370,
       "categories": [
         "AI 应用"
-      ],
-      "streak_days": 2
-    },
-    {
-      "full_name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "stars_today": 1170,
-      "stars_total": 353204,
-      "categories": [
-        "AI 应用"
-      ],
-      "streak_days": 5
-    },
-    {
-      "full_name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "stars_today": 595,
-      "stars_total": 11185,
-      "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "streak_days": 2
-    },
-    {
-      "full_name": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "stars_today": 464,
-      "stars_total": 7186,
-      "categories": [
-        "AI 应用",
-        "开发框架"
       ],
       "streak_days": 3
     },
     {
-      "full_name": "commaai/openpilot",
-      "url": "https://github.com/commaai/openpilot",
-      "stars_today": 382,
-      "stars_total": 66260,
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "stars_today": 1240,
+      "stars_total": 4724,
       "categories": [
         "开源项目"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "stars_today": 682,
+      "stars_total": 123140,
+      "categories": [
+        "开源项目"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars_today": 613,
+      "stars_total": 52972,
+      "categories": [
+        "学习资源",
+        "开发框架"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "stars_today": 533,
+      "stars_total": 11962,
+      "categories": [
+        "AI 应用",
+        "效率工具"
       ],
       "streak_days": 3
     }
