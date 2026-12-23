@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-22",
-  "updated_at": "2026-12-22T14:55:04.876033+08:00",
+  "latest_date": "2026-12-23",
+  "updated_at": "2026-12-23T14:23:18.550584+08:00",
   "dates": [
+    {
+      "date": "2026-12-23",
+      "overall_top1": "NVIDIA/NOCA",
+      "top1_stars_today": 2518,
+      "focus_in_overall": 5,
+      "file": "daily/2026-12-23.json"
+    },
     {
       "date": "2026-12-22",
       "overall_top1": "NVIDIA/garak",

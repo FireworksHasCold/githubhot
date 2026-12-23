@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T14:23:18.549178+08:00",
+  "source": "github_trending",
+  "summary_mode": "auto_zh",
+  "stats": {
+    "trending_pool_size": 20,
+    "overall_count": 5,
+    "focus_count": 5,
+    "focus_in_overall": 5,
+    "cooldown_days": 7,
+    "filtered_recent_count": 11,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "NVIDIA/NOCA",
+      "owner": "NVIDIA",
+      "name": "NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description_raw": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars_total": 9448,
+      "forks": 811,
+      "stars_today": 2518,
+      "topics": [],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "NVIDIA Open Computer Agent (NOCA)：用于隔离目标机器上桌面、浏览器和终端工作流的计算机使用代理和 CLI。",
+      "zh_summary": "NVIDIA Open Computer Agent (NOCA)：用于隔离目标机器上桌面、浏览器和终端工作流的计算机使用代理和 CLI。项目归入 AI 应用，主要使用 Python，今日新增 2,518 Star，累计获得 9,448 Star。",
+      "highlights": [
+        "今日新增 2,518 Star",
+        "累计 9,448 Star · 811 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description_raw": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars_total": 167627,
+      "forks": 17532,
+      "stars_today": 432,
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro",
+        "landing-page",
+        "mobile-ui",
+        "qoder",
+        "react",
+        "tailwindcss",
+        "trae",
+        "ui-design",
+        "uikit",
+        "windsurf-ai"
+      ],
+      "categories": [
+        "AI 应用",
+        "前端界面"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+      "zh_summary": "一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。项目归入 AI 应用、前端界面，主要使用 Python，今日新增 432 Star，累计获得 167,627 Star。",
+      "highlights": [
+        "今日新增 432 Star",
+        "累计 167,627 Star · 17,532 Fork",
+        "项目主题：ai-skills、antigravity、claude"
+      ],
+      "suitable_for": "关注 AI 应用、前端界面 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "hacksider/Deep-Live-Cam",
+      "owner": "hacksider",
+      "name": "Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description_raw": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars_total": 100904,
+      "forks": 14763,
+      "stars_today": 417,
+      "topics": [
+        "ai",
+        "ai-deep-fake",
+        "ai-face",
+        "ai-webcam",
+        "artificial-intelligence",
+        "deep-fake",
+        "deepfake",
+        "deepfake-webcam",
+        "faceswap",
+        "fake-webcam",
+        "gan",
+        "real-time-deepfake",
+        "realtime",
+        "realtime-deepfake",
+        "realtime-face-changer",
+        "video-deepfake",
+        "webcam",
+        "webcamera"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "实时换脸，只需一张照片即可一键生成视频换脸",
+      "zh_summary": "实时换脸，只需一张照片即可一键生成视频换脸。项目归入 AI 应用，主要使用 Python，今日新增 417 Star，累计获得 100,904 Star。",
+      "highlights": [
+        "今日新增 417 Star",
+        "累计 100,904 Star · 14,763 Fork",
+        "项目主题：ai、ai-deep-fake、ai-face"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "owner": "earendil-works",
+      "name": "pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description_raw": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars_total": 128661,
+      "forks": 16730,
+      "stars_today": 321,
+      "topics": [],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "AI 代理工具包：统一的 LLM API、代理循环、TUI、编码代理 CLI",
+      "zh_summary": "AI 代理工具包：统一的 LLM API、代理循环、TUI、编码代理 CLI。项目归入 AI 应用，主要使用 TypeScript，今日新增 321 Star，累计获得 128,661 Star。",
+      "highlights": [
+        "今日新增 321 Star",
+        "累计 128,661 Star · 16,730 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "Jakubantalik/transitions.dev",
+      "owner": "Jakubantalik",
+      "name": "transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "description_raw": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "language": "HTML",
+      "stars_total": 7602,
+      "forks": 359,
+      "stars_today": 127,
+      "topics": [
+        "design",
+        "motion",
+        "motionskill",
+        "product",
+        "skill",
+        "ui-design",
+        "ux",
+        "ux-design"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "UI Motion Agent 是一个包含 43 多种精心设计的转场效果的库，这项技能非常适合您的工作流程。",
+      "zh_summary": "UI Motion Agent 是一个包含 43 多种精心设计的转场效果的库，这项技能非常适合您的工作流程。项目归入 AI 应用、效率工具，主要使用 HTML，今日新增 127 Star，累计获得 7,602 Star。",
+      "highlights": [
+        "今日新增 127 Star",
+        "累计 7,602 Star · 359 Fork",
+        "项目主题：design、motion、motionskill"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "google/skills",
+      "owner": "google",
+      "name": "skills",
+      "url": "https://github.com/google/skills",
+      "description_raw": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars_total": 26838,
+      "forks": 2234,
+      "stars_today": 117,
+      "topics": [
+        "google",
+        "googlecloud",
+        "skills"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "Google产品和技术的代理商Skills",
+      "zh_summary": "Google产品和技术的代理商Skills。项目归入 AI 应用，主要使用 Python，今日新增 117 Star，累计获得 26,838 Star。",
+      "highlights": [
+        "今日新增 117 Star",
+        "累计 26,838 Star · 2,234 Fork",
+        "项目主题：google、googlecloud、skills"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description_raw": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars_total": 60110,
+      "forks": 4658,
+      "stars_today": 63,
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "安全、快速、高效，在 Alibaba 的规模下经过实战检验",
+      "zh_summary": "安全、快速、高效，在 Alibaba 的规模下经过实战检验。混合架构代码审查工具：确定性管道 + LLM 代理，精确的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。项目归入 AI 应用、效率工具，主要使用 Go，今日新增 63 Star，累计获得 60,110 Star。",
+      "highlights": [
+        "今日新增 63 Star",
+        "累计 60,110 Star · 4,658 Fork",
+        "项目主题：agent、agent-skills、code-review"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+      "owner": "jasersandi",
+      "name": "AI-Girlfriend-Photo-Video-Generator",
+      "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+      "description_raw": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+      "language": "",
+      "stars_total": 1673,
+      "forks": 1,
+      "stars_today": 0,
+      "topics": [
+        "9anime",
+        "ai-futa-generator",
+        "ai-girfriend-call",
+        "ai-waifu",
+        "aigirl",
+        "anime-app",
+        "anime-streaming",
+        "anime-tv",
+        "crunchyroll-api",
+        "hentai2read",
+        "janitor-ai",
+        "manga-downloader",
+        "sextoys",
+        "toonily",
+        "twist-moe",
+        "uncensored-ai-image-video-generator",
+        "uncensored-llm-2026",
+        "undres",
+        "virtual-girlfriend",
+        "wan-nsfw"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "AI女友照片和视频生成器：创建您自己的AI女友或男友，与他们聊天，并索取定制照片和短视频",
+      "zh_summary": "AI女友照片和视频生成器：创建您自己的AI女友或男友，与他们聊天，并索取定制照片和短视频。写实或动漫风格，无审查，仅限18岁以上。免费开始：https://dchai.in/g/github.com/sn。项目归入 AI 应用、效率工具，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,673 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,673 Star · 1 Fork",
+        "项目主题：9anime、ai-futa-generator、ai-girfriend-call"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "yushu-ing/MacOverseas",
+      "owner": "yushu-ing",
+      "name": "MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "description_raw": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+      "language": "Swift",
+      "stars_total": 1382,
+      "forks": 105,
+      "stars_today": 0,
+      "topics": [
+        "appkit",
+        "apple-intelligence",
+        "apple-maps",
+        "apple-news",
+        "apple-silicon",
+        "cat-app",
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "gemini",
+        "icloud-private-relay",
+        "liquid-glass",
+        "llm",
+        "macos",
+        "macos-app",
+        "macos-utility",
+        "qwen",
+        "siri",
+        "swift",
+        "unlock"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude…",
+      "zh_summary": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。在中国/全球版 Mac 上解锁 Apple Intelligence、Siri LLM、Apple News、全球版 Apple 地图和 iCloud 私有中继（Liquid Glass · 中文/日本語/EN）。项目归入 AI 应用，主要使用 Swift，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,382 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,382 Star · 105 Fork",
+        "项目主题：appkit、apple-intelligence、apple-maps"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "O2eg/prompt-and-agent-engineering",
+      "owner": "O2eg",
+      "name": "prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "description_raw": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "language": "Python",
+      "stars_total": 1325,
+      "forks": 17,
+      "stars_today": 0,
+      "topics": [
+        "agent-skills",
+        "agentic-coding",
+        "ai-agents",
+        "code-review",
+        "context-engineering",
+        "large-language-models",
+        "llm-evaluation",
+        "prompt-engineering",
+        "spec-driven-development",
+        "textbook"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "这是一份关于提示工程和智能体软件开发的实用指南，内容涵盖从撰写和评估提示到通过规范、项目说明和代码评审来指导编码智能体的方方面面。",
+      "zh_summary": "这是一份关于提示工程和智能体软件开发的实用指南，内容涵盖从撰写和评估提示到通过规范、项目说明和代码评审来指导编码智能体的方方面面。项目归入 AI 应用，主要使用 Python，近 14 天新建仓库，今日增星数据暂不可用，累计获得 1,325 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 1,325 Star · 17 Fork",
+        "项目主题：agent-skills、agentic-coding、ai-agents"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "stars_today": 2312,
+      "stars_total": 8461,
+      "categories": [
+        "开源项目"
+      ],
+      "streak_days": 4
+    },
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "stars_today": 1949,
+      "stars_total": 10761,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 5
+    },
+    {
+      "full_name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "stars_today": 1089,
+      "stars_total": 5194,
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "stars_today": 1025,
+      "stars_total": 12637,
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "stars_today": 920,
+      "stars_total": 13287,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 2
+    }
+  ]
+}
