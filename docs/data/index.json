@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-23",
-  "updated_at": "2026-12-23T14:23:18.550584+08:00",
+  "latest_date": "2026-12-24",
+  "updated_at": "2026-12-24T14:32:30.381775+08:00",
   "dates": [
+    {
+      "date": "2026-12-24",
+      "overall_top1": "kalil0321/reverse-api-engineer",
+      "top1_stars_today": 851,
+      "focus_in_overall": 3,
+      "file": "daily/2026-12-24.json"
+    },
     {
       "date": "2026-12-23",
       "overall_top1": "NVIDIA/NOCA",
