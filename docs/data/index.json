@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-24",
-  "updated_at": "2026-12-24T14:32:30.381775+08:00",
+  "latest_date": "2026-12-25",
+  "updated_at": "2026-12-25T14:42:33.301055+08:00",
   "dates": [
+    {
+      "date": "2026-12-25",
+      "overall_top1": "stablyai/orca",
+      "top1_stars_today": 3035,
+      "focus_in_overall": 3,
+      "file": "daily/2026-12-25.json"
+    },
     {
       "date": "2026-12-24",
       "overall_top1": "kalil0321/reverse-api-engineer",

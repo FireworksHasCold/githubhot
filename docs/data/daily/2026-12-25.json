@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T14:42:33.299623+08:00",
+  "source": "github_trending",
+  "summary_mode": "auto_zh",
+  "stats": {
+    "trending_pool_size": 18,
+    "overall_count": 5,
+    "focus_count": 5,
+    "focus_in_overall": 3,
+    "cooldown_days": 7,
+    "filtered_recent_count": 8,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "stablyai/orca",
+      "owner": "stablyai",
+      "name": "orca",
+      "url": "https://github.com/stablyai/orca",
+      "description_raw": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars_total": 211746,
+      "forks": 13756,
+      "stars_today": 3035,
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
+      "zh_summary": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。项目归入 AI 应用、效率工具，主要使用 TypeScript，今日新增 3,035 Star，累计获得 211,746 Star。",
+      "highlights": [
+        "今日新增 3,035 Star",
+        "累计 211,746 Star · 13,756 Fork",
+        "项目主题：ade、agent-ide、ai-agents"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "pingdotgg/t3code",
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description_raw": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars_total": 111308,
+      "forks": 18394,
+      "stars_today": 1051,
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
+      "zh_summary": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式。项目归入 AI 应用，主要使用 TypeScript，今日新增 1,051 Star，累计获得 111,308 Star。",
+      "highlights": [
+        "今日新增 1,051 Star",
+        "累计 111,308 Star · 18,394 Fork",
+        "项目主题：agent-orchestration、agents、ai"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "name": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description_raw": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars_total": 9611,
+      "forks": 602,
+      "stars_today": 560,
+      "topics": [],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+      "zh_summary": "用于构建和重现 Gemini 模型演示的技能、提示和脚本。项目归入 开源项目，主要使用 JavaScript，今日新增 560 Star，累计获得 9,611 Star。",
+      "highlights": [
+        "今日新增 560 Star",
+        "累计 9,611 Star · 602 Fork"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "anthropics/sandbox-runtime",
+      "owner": "anthropics",
+      "name": "sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "description_raw": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "language": "TypeScript",
+      "stars_total": 8488,
+      "forks": 760,
+      "stars_today": 435,
+      "topics": [],
+      "categories": [
+        "基础设施"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "一种轻量级沙箱工具，用于在操作系统级别对任意进程实施文件系统和网络限制，而无需容器。",
+      "zh_summary": "一种轻量级沙箱工具，用于在操作系统级别对任意进程实施文件系统和网络限制，而无需容器。项目归入 基础设施，主要使用 TypeScript，今日新增 435 Star，累计获得 8,488 Star。",
+      "highlights": [
+        "今日新增 435 Star",
+        "累计 8,488 Star · 760 Fork"
+      ],
+      "suitable_for": "关注 基础设施 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "anthropics/skills",
+      "owner": "anthropics",
+      "name": "skills",
+      "url": "https://github.com/anthropics/skills",
+      "description_raw": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars_total": 212026,
+      "forks": 24714,
+      "stars_today": 414,
+      "topics": [
+        "agent-skills"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "代理 Skills 的公共存储库",
+      "zh_summary": "代理 Skills 的公共存储库。项目归入 AI 应用，主要使用 Python，今日新增 414 Star，累计获得 212,026 Star。",
+      "highlights": [
+        "今日新增 414 Star",
+        "累计 212,026 Star · 24,714 Fork",
+        "项目主题：agent-skills"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description_raw": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars_total": 17229,
+      "forks": 2485,
+      "stars_today": 361,
+      "topics": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "📡 Your own AI-powered news radar. Generates daily briefings in English &…",
+      "zh_summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达。项目归入 AI 应用、效率工具，主要使用 Python，今日新增 361 Star，累计获得 17,229 Star。",
+      "highlights": [
+        "今日新增 361 Star",
+        "累计 17,229 Star · 2,485 Fork",
+        "项目主题：aggregator、feishu-bot、llm"
+      ],
+      "suitable_for": "关注 AI 应用、效率工具 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "pydantic/monty",
+      "owner": "pydantic",
+      "name": "monty",
+      "url": "https://github.com/pydantic/monty",
+      "description_raw": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "stars_total": 9941,
+      "forks": 588,
+      "stars_today": 118,
+      "topics": [
+        "python",
+        "rust",
+        "sandbox",
+        "sandboxing"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "一个安全的 Python 沙箱，用 Rust 编写，用于 AI 编写的代码。",
+      "zh_summary": "一个安全的 Python 沙箱，用 Rust 编写，用于 AI 编写的代码。项目归入 AI 应用，主要使用 Rust，今日新增 118 Star，累计获得 9,941 Star。",
+      "highlights": [
+        "今日新增 118 Star",
+        "累计 9,941 Star · 588 Fork",
+        "项目主题：python、rust、sandbox"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "BerriAI/litellm",
+      "owner": "BerriAI",
+      "name": "litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description_raw": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars_total": 65847,
+      "forks": 14391,
+      "stars_today": 75,
+      "topics": [
+        "ai-gateway",
+        "anthropic",
+        "azure-openai",
+        "bedrock",
+        "gateway",
+        "langchain",
+        "litellm",
+        "llm",
+        "llm-gateway",
+        "llmops",
+        "mcp-gateway",
+        "openai",
+        "openai-proxy",
+        "rust",
+        "rust-ai",
+        "vertex-ai"
+      ],
+      "categories": [
+        "AI 应用",
+        "开发框架"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "最快、最精简的AI网关",
+      "zh_summary": "最快、最精简的AI网关。 Rust 核心与 Python SDK。以 OpenAI（或本机）格式调用 100 多个 LLM API，具有成本跟踪、护栏、负载平衡和日志记录 [Bedrock、Azure、OpenAI、Anthropic、OpenAI、VertexAI、vLLM、Nvidia NIM]。项目归入 AI 应用、开发框架，主要使用 Python，今日新增 75 Star，累计获得 65,847 Star。",
+      "highlights": [
+        "今日新增 75 Star",
+        "累计 65,847 Star · 14,391 Fork",
+        "项目主题：ai-gateway、anthropic、azure-openai"
+      ],
+      "suitable_for": "关注 AI 应用、开发框架 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "yetone/alma",
+      "owner": "yetone",
+      "name": "alma",
+      "url": "https://github.com/yetone/alma",
+      "description_raw": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "stars_total": 2603,
+      "forks": 443,
+      "stars_today": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "AI 代理工具和适用于 macOS、Windows、Linux、iPhone 和 Android 上的 herdr 的 GUI 客户端",
+      "zh_summary": "AI 代理工具和适用于 macOS、Windows、Linux、iPhone 和 Android 上的 herdr 的 GUI 客户端。项目归入 AI 应用，主要使用 Go，近 14 天新建仓库，今日增星数据暂不可用，累计获得 2,603 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 2,603 Star · 443 Fork"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "cvhris144/uncensored-ai-photo-video-generators",
+      "owner": "cvhris144",
+      "name": "uncensored-ai-photo-video-generators",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "description_raw": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "language": "",
+      "stars_total": 2192,
+      "forks": 4,
+      "stars_today": 0,
+      "topics": [
+        "ai-chatbot",
+        "ai-girlfriend",
+        "ai-girlfriend-chatbot",
+        "chatbots",
+        "uncensored-ai-image-video-generator"
+      ],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "完全未经审查的 AI 图像和视频生成器，适合成人（18 岁以上），具有自然的语音和文本",
+      "zh_summary": "完全未经审查的 AI 图像和视频生成器，适合成人（18 岁以上），具有自然的语音和文本。在这里选择最好的生成器：https://aicompaniondesk.com。项目归入 AI 应用，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 2,192 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用",
+        "累计 2,192 Star · 4 Fork",
+        "项目主题：ai-chatbot、ai-girlfriend、ai-girlfriend-chatbot"
+      ],
+      "suitable_for": "关注 AI 应用 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "stars_today": 1669,
+      "stars_total": 12553,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars_today": 1251,
+      "stars_total": 170563,
+      "categories": [
+        "AI 应用",
+        "前端界面"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars_today": 986,
+      "stars_total": 10445,
+      "categories": [
+        "开源项目"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "stars_today": 450,
+      "stars_total": 102122,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "stars_today": 444,
+      "stars_total": 60955,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 3
+    }
+  ]
+}
