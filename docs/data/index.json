@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-25",
-  "updated_at": "2026-12-25T14:42:33.301055+08:00",
+  "latest_date": "2026-12-26",
+  "updated_at": "2026-12-26T14:25:32.982656+08:00",
   "dates": [
+    {
+      "date": "2026-12-26",
+      "overall_top1": "ccch1mneyyy/dsh-Go",
+      "top1_stars_today": 2375,
+      "focus_in_overall": 4,
+      "file": "daily/2026-12-26.json"
+    },
     {
       "date": "2026-12-25",
       "overall_top1": "stablyai/orca",
