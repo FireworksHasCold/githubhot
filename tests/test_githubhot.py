@@ -7,11 +7,11 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 
 from githubhot.config import Config
-from githubhot.fetcher import Fetcher, TrendingParser, project, number
-from githubhot.classifier import classify, boards
+from githubhot.fetcher import Fetcher, TrendingParser, project, number, extract_readme_profile
+from githubhot.classifier import classify, boards, is_low_quality, select_weekly_boards
 from githubhot.summarizer import summarize, translate, make_tagline
 from githubhot.notifier import notify, build_message, parse_bark, build_bark_body
-from githubhot.storage import save, now, load_recent_history, write_json
+from githubhot.storage import save, save_weekly, now, load_recent_history, load_daily_window, load_weekly_history, write_json, iso_week_id
 from githubhot.main import main
 
 HTML = '''<article class="Box-row"><h2><a href="/alice/agent">alice / agent</a></h2>
@@ -403,6 +403,170 @@ class MainTests(unittest.TestCase):
         html = (root / 'docs' / 'index.html').read_text(encoding='utf-8')
         self.assertNotIn('type="module"', html)
         self.assertTrue((root / 'scripts' / 'run_daily.py').exists())
+        wf = (root / '.github' / 'workflows' / 'daily.yml').read_text(encoding='utf-8')
+        self.assertIn('models: read', wf)
+        self.assertIn("cron: '0 8 * * 5'", wf)
+        self.assertIn('--mode weekly', wf)
+
+
+class WeeklyTests(unittest.TestCase):
+    def test_weekly_trending_parser_and_readme_profile(self):
+        weekly_html = '''<article class="Box-row"><h2><a href="/nvidia/noca">nvidia / noca</a></h2>
+        <p>Open Computer Agent for desktop and browser workflows.</p>
+        <span itemprop="programmingLanguage">Python</span>
+        <a href="/nvidia/noca/stargazers">12,345</a><a href="/nvidia/noca/forks">678</a>
+        <span>7,764 stars this week</span></article>'''
+        parser = TrendingParser(since='weekly')
+        parser.feed(weekly_html)
+        self.assertEqual(len(parser.items), 1)
+        self.assertEqual(parser.items[0]['stars_week'], 7764)
+        self.assertEqual(parser.items[0]['stars_today'], 0)
+
+        readme = """# Tool
+[![badge](https://img.shields.io/test.svg)](https://example.com)
+
+This tool automates desktop and browser workflows safely inside isolated sandboxes.
+
+## Features
+- Zero-container OS sandbox with fine-grained filesystem and network controls.
+- Works seamlessly with Claude Code, Codex, and local Ollama models.
+- pip install foo
+
+## License
+- MIT License applies to all files in this repo.
+
+## Disclaimer
+- Users are solely responsible for complying with local laws.
+"""
+        profile = extract_readme_profile(readme)
+        self.assertIn('isolated sandboxes', profile['intro'])
+        self.assertEqual(len(profile['bullets']), 2)
+        self.assertNotIn('MIT License', ' '.join(profile['bullets']))
+        self.assertNotIn('local laws', ' '.join(profile['bullets']))
+
+    def test_low_quality_filter_and_smart_return_control(self):
+        self.assertTrue(is_low_quality(sample('x/Rxinns-video-museum', 900, '收录某些奇怪的视频。')))
+        self.assertFalse(is_low_quality(sample('nvidia/noca', 2500, 'Open Computer Agent CLI')))
+
+        def wk_item(name, stars_week, desc='AI agent workflow tool'):
+            p = sample(name, 0, desc)
+            p['stars_week'] = stars_week
+            p['days_on_trending'] = 4
+            return p
+
+        candidates = [
+            wk_item('a/saturated', 9000),      # already recommended 2 consecutive weeks -> must rest
+            wk_item('a/mega_return1', 8000),   # last week 1st time -> return #1
+            wk_item('a/mega_return2', 7000),   # last week 1st time -> return #2
+            wk_item('a/mega_return3', 6500),   # exceeds max_returns=2 -> skipped
+            wk_item('x/video-museum', 6000, '收录某些奇怪的视频。'),  # low quality -> filtered
+            wk_item('b/fresh1', 5000),
+            wk_item('b/fresh2', 4500),
+            wk_item('b/fresh3', 4000),
+            wk_item('b/focus1', 3000),
+            wk_item('b/focus2', 2500),
+        ]
+        history = {
+            'last_week_overall': {'a/saturated', 'a/mega_return1', 'a/mega_return2', 'a/mega_return3'},
+            'consecutive_weeks': {'a/saturated': 2, 'a/mega_return1': 1, 'a/mega_return2': 1, 'a/mega_return3': 1},
+            'recent_overall': {'a/saturated', 'a/mega_return1', 'a/mega_return2', 'a/mega_return3'},
+            'recent_all': {'a/saturated', 'a/mega_return1', 'a/mega_return2', 'a/mega_return3'},
+            'recommend_counts': {'a/saturated': 2, 'a/mega_return1': 1, 'a/mega_return2': 1, 'a/mega_return3': 1},
+        }
+        overall, focus, skipped = select_weekly_boards(candidates, history, max_returns=2)
+        overall_names = [p['full_name'] for p in overall]
+        focus_names = [p['full_name'] for p in focus]
+        self.assertEqual(len(overall), 5)
+        self.assertNotIn('a/saturated', overall_names)
+        self.assertNotIn('x/video-museum', overall_names)
+        self.assertNotIn('a/mega_return3', overall_names)
+        self.assertEqual(sum(bool(p['is_return']) for p in overall), 2)
+        self.assertIn('a/mega_return1', overall_names)
+        self.assertIn('a/mega_return2', overall_names)
+        self.assertIn('b/fresh1', overall_names)
+        self.assertFalse(set(overall_names) & set(focus_names))
+        self.assertTrue(any(x['full_name'] == 'a/saturated' for x in skipped))
+
+    def test_weekly_storage_window_and_history_idempotency(self):
+        with tempfile.TemporaryDirectory() as directory:
+            for d in ('2026-12-22', '2026-12-23', '2026-12-24'):
+                write_json(Path(directory) / 'daily' / f'{d}.json', {
+                    'overall_top5': [{'full_name': 'org/hot', 'stars_today': 500, 'stars_total': 5000, 'description_raw': 'AI tool'}],
+                    'focus_top5': [],
+                })
+            window = load_daily_window(directory, '2026-12-27', days=7)
+            self.assertEqual(window['org/hot']['days_on_trending'], 3)
+            self.assertEqual(window['org/hot']['daily_stars_sum'], 1500)
+
+            for wk, names in (('2026-W50', ['a/sat']), ('2026-W51', ['a/sat', 'a/once']), ('2026-W52', ['a/same_week'])):
+                write_json(Path(directory) / 'weekly' / f'{wk}.json', {
+                    'overall_top5': [{'full_name': n} for n in names],
+                    'focus_top5': [],
+                })
+            hist = load_weekly_history(directory, '2026-W52', cooldown_weeks=4)
+            self.assertEqual(hist['last_week_overall'], {'a/sat', 'a/once'})
+            self.assertEqual(hist['consecutive_weeks'], {'a/sat': 2, 'a/once': 1})
+            self.assertNotIn('a/same_week', hist['recent_overall'])
+
+    def test_github_models_routing_and_protected_terms(self):
+        item = sample('org/app', 100, 'Open-source tool with Apache 2.0 and Cursor Agent support')
+        item['_readme_excerpt'] = 'Detailed README explaining architecture and capabilities.'
+        llm_reply = {
+            'zh_tagline': '面向团队的开源 AI Agent 工作台，支持 Cursor 协作',
+            'zh_summary': '这是一个采用 Apache 2.0 协议的开源 AI Agent 协作工具，可与 Cursor 无缝集成并完成自动化任务编排，大幅提升研发团队日常交付效率。',
+            'highlights': ['原生支持与 Cursor 和 MCP 工具链协作', '基于 Apache 2.0 开源，可零门槛私有化部署'],
+            'suitable_for': '关注 AI 编码与自动化研发流程的工程团队',
+        }
+        cfg = Config(github_token='ghs_mock', github_models_enabled=True)
+        with patch('githubhot.summarizer.request_json', return_value={'choices': [{'message': {'content': json.dumps(llm_reply, ensure_ascii=False)}}]}) as call:
+            res = summarize(item, cfg, edition='weekly')
+        self.assertEqual(res['summary_mode'], 'github_models')
+        self.assertIn('models.github.ai/inference/chat/completions', call.call_args.args[0])
+
+        # Verify short/incomplete description merges README intro and bullets in fallback mode.
+        short = sample('google/or-tools', 200, "Google's Operations Research tools:")
+        short['_readme_intro'] = 'OR-Tools is an open source software suite for optimization, tuned for tackling the toughest problems in vehicle routing and scheduling.'
+        short['_readme_bullets'] = ['Fast linear and integer programming solvers.', 'Built-in vehicle routing library for logistics.']
+        res2 = summarize(short, Config(disable_auto_translate=True), edition='weekly')
+        self.assertIn('vehicle routing', res2['zh_summary'])
+        self.assertTrue(any('solvers' in h for h in res2['highlights']))
+
+    def test_weekly_notifications_and_cli_e2e(self):
+        with tempfile.TemporaryDirectory() as directory, patch('githubhot.main.Fetcher') as factory, patch('githubhot.main.Config.from_env', return_value=Config()):
+            f = factory.return_value
+            pool = []
+            for i in range(10):
+                p = sample(f'org/repo{i}', 0, f'AI agent workflow tool number {i} for engineers')
+                p['stars_week'] = 3000 - i * 200
+                p['stars_total'] = 12000 + i * 500
+                pool.append(p)
+            f.fetch.return_value = (pool, 'github_trending_weekly')
+            f.search.return_value = []
+            def fake_readme(items):
+                for x in items:
+                    x['_readme_intro'] = 'Automates complex engineering workflows across desktop and terminal.'
+                    x['_readme_bullets'] = ['Supports local and cloud models.', 'Built-in OS sandbox isolation.']
+            f.enrich_readme_details.side_effect = fake_readme
+            rc = main(['--mode', 'weekly', '--date', '2026-12-28', '--output-dir', directory, '--no-translate', '--no-push'])
+            self.assertEqual(rc, 0)
+            wk = iso_week_id('2026-12-28')
+            saved = json.loads((Path(directory) / 'weekly' / f'{wk}.json').read_text(encoding='utf-8'))
+            self.assertEqual(saved['edition'], 'weekly')
+            self.assertEqual(len(saved['overall_top5']), 5)
+            self.assertEqual(len(saved['focus_top5']), 5)
+            self.assertFalse({x['full_name'] for x in saved['overall_top5']} & {x['full_name'] for x in saved['focus_top5']})
+            saved['overall_top5'][0]['is_return'] = True
+            saved['overall_top5'][0]['recommend_count'] = 2
+            saved['stats']['return_count'] = 1
+            msg = build_message(saved, 'https://example.com/')
+            bark = build_bark_body(saved)
+            self.assertIn('GitHub 每周精选', msg)
+            self.assertIn('第2次推荐', msg)
+            self.assertIn('亮点：', msg)
+            self.assertIn('适合：', msg)
+            self.assertLessEqual(len(msg.encode('utf-8')), 4000)
+            self.assertIn('[返场第2次]', bark)
+            self.assertLessEqual(len(bark.encode('utf-8')), 1500)
 
 
 if __name__ == '__main__': unittest.main()

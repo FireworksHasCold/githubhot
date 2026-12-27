@@ -1,23 +1,34 @@
-name: GitHub Hot Daily
+name: GitHub Hot Weekly
 on:
   schedule:
+    # 每天北京时间 08:30 静默采集日榜快照（不发推送，供周五周报聚合选品）
     - cron: '30 0 * * *'
-    - cron: '10 1 * * *'
-    - cron: '17 2 * * *'
+    # 每周五北京时间 16:00 推送每周精选周报（16:40 与 17:30 自动补跑防漏触发）
+    - cron: '0 8 * * 5'
+    - cron: '40 8 * * 5'
+    - cron: '30 9 * * 5'
   workflow_dispatch:
     inputs:
+      mode:
+        description: '运行模式（weekly 周报推送 / daily 日榜静默归档）'
+        type: choice
+        default: weekly
+        options:
+          - weekly
+          - daily
       dry_run:
-        description: '仅打印推送，不发送通知'
+        description: '仅打印推送，不发送真实通知'
         type: boolean
         default: false
       force_push:
-        description: '当天已发送时仍重新发送'
+        description: '本周已发送时仍重新发送周报'
         type: boolean
         default: false
 permissions:
   contents: write
   pages: write
   id-token: write
+  models: read
 concurrency:
   group: github-hot-daily
   cancel-in-progress: false
@@ -30,27 +41,43 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref }}
-      - name: 检查当天推送记录
-        id: daily
+      - name: 判定运行模式与防重检查
+        id: plan
         env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_MODE: ${{ inputs.mode }}
           DRY_RUN: ${{ inputs.dry_run }}
           FORCE_PUSH: ${{ inputs.force_push }}
         run: |
           day=$(TZ=Asia/Shanghai date +%F)
+          week=$(TZ=Asia/Shanghai date +%G-W%V)
           echo "day=$day" >> "$GITHUB_OUTPUT"
-          if [[ "$DRY_RUN" != 'true' && "$FORCE_PUSH" != 'true' && -f .github/last-daily-push ]] &&
-             [[ $(cat .github/last-daily-push) == "$day" ]]; then
-            echo "$day 已处理日榜推送，跳过本次运行"
+          echo "week=$week" >> "$GITHUB_OUTPUT"
+
+          if [[ "$EVENT_NAME" == 'workflow_dispatch' ]]; then
+            mode="${INPUT_MODE:-weekly}"
+          elif [[ "$SCHEDULE" == '30 0 * * *' ]]; then
+            mode='daily'
+          else
+            mode='weekly'
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+
+          if [[ "$mode" == 'weekly' && "$DRY_RUN" != 'true' && "$FORCE_PUSH" != 'true' && -f .github/last-weekly-push ]] &&
+             [[ $(cat .github/last-weekly-push) == "$week" ]]; then
+            echo "$week 本周精选周报已发送，跳过本次补跑"
             echo 'run=false' >> "$GITHUB_OUTPUT"
           else
+            echo "准备执行 mode=$mode (day=$day, week=$week)"
             echo 'run=true' >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/setup-python@v5
-        if: steps.daily.outputs.run == 'true'
+        if: steps.plan.outputs.run == 'true'
         with:
           python-version: '3.11'
-      - name: 测试与采集
-        if: steps.daily.outputs.run == 'true'
+      - name: 测试、采集与周报推送
+        if: steps.plan.outputs.run == 'true'
         env:
           PYTHONPATH: src
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -62,38 +89,49 @@ jobs:
           LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          USE_GITHUB_MODELS: ${{ vars.USE_GITHUB_MODELS || 'true' }}
+          GITHUB_MODELS_MODEL: ${{ vars.GITHUB_MODELS_MODEL }}
           DISABLE_AUTO_TRANSLATE: ${{ vars.DISABLE_AUTO_TRANSLATE }}
           COOLDOWN_DAYS: ${{ vars.COOLDOWN_DAYS }}
+          WEEKLY_MAX_RETURNS: ${{ vars.WEEKLY_MAX_RETURNS }}
+          WEEKLY_COOLDOWN_WEEKS: ${{ vars.WEEKLY_COOLDOWN_WEEKS }}
           DRY_RUN: ${{ inputs.dry_run }}
-          DAILY_DATE: ${{ steps.daily.outputs.day }}
+          RUN_MODE: ${{ steps.plan.outputs.mode }}
+          TARGET_DATE: ${{ steps.plan.outputs.day }}
+          TARGET_WEEK: ${{ steps.plan.outputs.week }}
         run: |
           python -m unittest discover -s tests -v
-          if [[ "$DRY_RUN" == 'true' ]]; then
-            python -m githubhot --date "$DAILY_DATE" --dry-run
-          elif python -m githubhot --date "$DAILY_DATE" --strict-push; then
-            printf '%s\n' "$DAILY_DATE" > .github/last-daily-push
+          if [[ "$RUN_MODE" == 'daily' ]]; then
+            # 日榜静默沉淀，不推送打扰手机
+            python -m githubhot --mode daily --date "$TARGET_DATE" --no-push
+          elif [[ "$DRY_RUN" == 'true' ]]; then
+            python -m githubhot --mode weekly --date "$TARGET_DATE" --week "$TARGET_WEEK" --dry-run
+          elif python -m githubhot --mode weekly --date "$TARGET_DATE" --week "$TARGET_WEEK" --strict-push; then
+            printf '%s\n' "$TARGET_WEEK" > .github/last-weekly-push
           else
             result=$?
             if [[ "$result" != '2' ]]; then
               exit "$result"
             fi
-            echo '::warning::所有已配置通道本次均发送失败，继续归档，后续补跑将再次尝试推送。'
+            echo '::warning::所有已配置通道本次均发送失败，继续归档周报，后续补跑将再次尝试推送。'
           fi
-      - name: 保存每日归档
+      - name: 保存归档
         id: archive
-        if: steps.daily.outputs.run == 'true'
+        if: steps.plan.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data/
-          if [[ -f .github/last-daily-push ]]; then
-            git add .github/last-daily-push
+          if [[ -f .github/last-weekly-push ]]; then
+            git add .github/last-weekly-push
           fi
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update daily trending [skip ci]"
+            git commit -m "chore: update ${RUN_MODE:-weekly} digest [skip ci]"
             git push
           fi
           echo 'published=true' >> "$GITHUB_OUTPUT"
+        env:
+          RUN_MODE: ${{ steps.plan.outputs.mode }}
       - uses: actions/upload-pages-artifact@v3
         if: steps.archive.outputs.published == 'true'
         with:
