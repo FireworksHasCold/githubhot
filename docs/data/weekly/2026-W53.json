@@ -3,7 +3,7 @@
   "week": "2026-W53",
   "date": "2026-12-28",
   "date_range": "12/22–12/28",
-  "generated_at": "2026-12-28T01:05:10.616170+08:00",
+  "generated_at": "2026-12-28T01:11:37.936814+08:00",
   "source": "github_trending_weekly",
   "summary_mode": "auto_zh",
   "stats": {
@@ -24,8 +24,8 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description_raw": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars_total": 39666,
-      "forks": 1292,
+      "stars_total": 39670,
+      "forks": 1293,
       "stars_today": 0,
       "stars_week": 11333,
       "topics": [
@@ -50,11 +50,11 @@
       "is_return": false,
       "recommend_count": 1,
       "return_note": "",
-      "zh_tagline": "现代 Windows 任务管理器 · 采用 Rust 和 GPUI Kit 构建的现代 Windows 任务…",
-      "zh_summary": "现代 Windows 任务管理器 · 采用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器。项目归入 效率工具，主要使用 Rust，本周新增 11,333 Star，累计获得 39,666 Star。",
+      "zh_tagline": "适用于 Windows 的现代任务管理器，使用 Rust 和 GPUI 套件构建。",
+      "zh_summary": "适用于 Windows 的现代任务管理器，使用 Rust 和 GPUI 套件构建。Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。项目归入 效率工具（主要语言 Rust），本周新增 11,333 Star，累计 39,670 Star。",
       "highlights": [
-        "本周新增 11,333 Star，累计 39,666 Star · 1,292 Fork",
-        "核心方向：gpui、process-manager、rust、system-monitor"
+        "操作系统：Windows 10 22H2（内部版本 19045）及以上版本（含 Windows 11），支持 x64 与…",
+        "图形：支持 DirectX 11 的图形设备与驱动"
       ],
       "suitable_for": "追求高频提效、自动化工作流与顺手工具的开发者和效率控",
       "summary_mode": "auto_zh",
@@ -67,7 +67,7 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description_raw": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars_total": 14201,
+      "stars_total": 14206,
       "forks": 894,
       "stars_today": 0,
       "stars_week": 8807,
@@ -93,11 +93,11 @@
       "is_return": false,
       "recommend_count": 1,
       "return_note": "",
-      "zh_tagline": "由您的代码agent执导，从代码中诞生的电影级发布影片和动态设计。",
-      "zh_summary": "由您的代码agent执导，从代码中诞生的电影级发布影片和动态设计。项目归入 AI 应用、效率工具，主要使用 TypeScript，本周新增 8,807 Star，累计获得 14,201 Star。",
+      "zh_tagline": "从代码中启动电影和动作设计，由您的编码 agent 指导。",
+      "zh_summary": "从代码中启动电影和动作设计，由您的编码 agent 指导。Cinetic Studio 是一种用于编码 agents 的运动设计技能。向您的 agent 提供发布简介、功能演示、产品更新或解释。Cinetic Studio 帮助其编写脚本、为图稿制作动画、剪辑音乐并检查导出。您可以获得胶片和更改它的代码。3.1 中的新功能 · 将移动镜头放入单词中，沿着路径弯曲打字，并根据您的声音为每个单词计时。动作设计指南展示了如何围绕。项目归入 AI 应用、效率工具（主要语言 TypeScript），本周新增 8,807 Star，累计 14,206 Star。",
       "highlights": [
-        "本周新增 8,807 Star，累计 14,201 Star · 894 Fork",
-        "核心方向：agent-skills、claude-code、claude-skills、launch-video"
+        "Cinetic Studio 是一种用于编码 agents 的运动设计技能。",
+        "向您的 agent 提供发布简介、功能演示、产品更新或解释。"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
       "summary_mode": "auto_zh",
@@ -129,11 +129,11 @@
       "is_return": false,
       "recommend_count": 1,
       "return_note": "",
-      "zh_tagline": "NVIDIA Open Computer Agent (NOCA)：一款用于台式机、浏览器和终端工作流的计算…",
-      "zh_summary": "NVIDIA Open Computer Agent (NOCA)：一款用于台式机、浏览器和终端工作流的计算机专用 Agent 和 CLI，适用于隔离的目标机器。项目归入 AI 应用、效率工具，主要使用 Python，本周新增 7,144 Star，累计获得 13,576 Star。",
+      "zh_tagline": "NVIDIA 打开计算机 Agent (NOCA)：计算机使用 Agent 和 CLI，用于隔离目标计算机上…",
+      "zh_summary": "NVIDIA 打开计算机 Agent (NOCA)：计算机使用 Agent 和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。从一个终端跨多个桌面运行 AI agents。NOCA 是一个实验工具包，供研究人员研究 AI agents 跨桌面应用程序、浏览器和终端的安全计算机使用。使用它在隔离的目标机器上运行任务，改变用于规划和执行的模型，并检查工具批准、记录的操作和结果。项目归入 AI 应用、效率工具（主要语言 Python），本周新增 7,144 Star，累计 13,576 Star。",
       "highlights": [
-        "安全控制：研究沙盒策略、凭据分离和工具审批如何限制 agent 的访问和操作。",
-        "规划和执行：研究 agents 如何将自然语言目标转化为跨图形应用程序、浏览器和 Shell 的操作。"
+        "安全控制：研究沙箱策略、凭证分离和工具批准如何限制 agent 访问和操作。",
+        "规划和执行：研究 agents 如何将自然语言目标转化为跨图形应用程序、浏览器和 shell 的操作。"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
       "summary_mode": "auto_zh",
@@ -185,11 +185,11 @@
       "is_return": false,
       "recommend_count": 1,
       "return_note": "",
-      "zh_tagline": "一项 AI 技能，可为跨多个平台构建专业的 UI/UX 提供设计智能。",
-      "zh_summary": "一项 AI 技能，可为跨多个平台构建专业的 UI/UX 提供设计智能。项目归入 AI 应用、效率工具，主要使用 Python，本周新增 6,193 Star，累计获得 173,698 Star。",
+      "zh_tagline": "一种 AI 技能，可为跨多个平台构建专业的 UI/UX 提供设计智能。",
+      "zh_summary": "一种 AI 技能，可为跨多个平台构建专业的 UI/UX 提供设计智能。一种人工智能技能，可为跨多个平台和框架构建专业的 UI/UX 提供设计智能。将想法转变为值得探索的 3D 场景。项目归入 AI 应用、效率工具（主要语言 Python），本周新增 6,193 Star，累计 173,698 Star。",
       "highlights": [
-        "本周新增 6,193 Star，累计 173,698 Star · 18,018 Fork",
-        "核心方向：ai-skills、antigravity、claude、claude-code"
+        "推荐模式 - 着陆页结构",
+        "样式优先 - 最佳匹配 UI 样式"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
       "summary_mode": "auto_zh",
@@ -202,8 +202,8 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description_raw": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars_total": 13687,
-      "forks": 1264,
+      "stars_total": 13695,
+      "forks": 1266,
       "stars_today": 0,
       "stars_week": 6164,
       "topics": [],
@@ -220,11 +220,11 @@
       "is_return": false,
       "recommend_count": 1,
       "return_note": "",
-      "zh_tagline": "将任何网站反向工程为类型化的 API 客户端",
-      "zh_summary": "将任何网站反向工程为类型化的 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 一起使用。项目归入 AI 应用，主要使用 Python，本周新增 6,164 Star，累计获得 13,687 Star。",
+      "zh_tagline": "将任何网站逆向工程到类型化的 API 客户端中",
+      "zh_summary": "将任何网站逆向工程到类型化的 API 客户端中。适用于 Claude Code、Codex、Cursor 和 OpenCode。说出您想从没有 API 的网站获得什么。自己浏览一下，或者让 agent 来做。rae 读取页面后面的请求，用您的语言编写客户端并检查它是否有效。在您的计算机上运行，​​使用您已使用的 agents：Claude Code、Codex、Cursor、OpenCode、Copilot 等。项目归入 AI 应用（主要语言 Python），本周新增 6,164 Star，累计 13,695 Star。",
       "highlights": [
-        "您为其提供一个网站和一个目标（“抓取所有苹果公司职位”）。",
-        "浏览器访问该网站，由您或 AI agent 驱动。"
+        "说出您想从没有 API 的网站获得什么。",
+        "自己浏览，或者让 agent 来做。"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
       "summary_mode": "auto_zh",
@@ -239,8 +239,8 @@
       "url": "https://github.com/openhackai/OpenHack",
       "description_raw": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
-      "stars_total": 6136,
-      "forks": 931,
+      "stars_total": 6138,
+      "forks": 932,
       "stars_today": 0,
       "stars_week": 3738,
       "topics": [
@@ -267,11 +267,11 @@
       "is_return": false,
       "recommend_count": 1,
       "return_note": "",
-      "zh_tagline": "排名第一的开源渗透测试工具 — OpenHack 是一款本地 AI 安全扫描器",
-      "zh_summary": "排名第一的开源渗透测试工具 — OpenHack 是一款本地 AI 安全扫描器。连接您的 AI 提供商，选择一个项目或一个目标，然后在浏览器仪表板或终端中查看发现结果。无需账号。扫描、发现结果和设置都保存在您的计算机上；您的 AI 提供商会收到每次审查所需的源代码摘录或请求。项目归入 AI 应用、安全运维，主要使用 TypeScript，本周新增 3,738 Star，累计获得 6,136 Star。",
+      "zh_tagline": "OpenHack是本地AI安全扫描仪",
+      "zh_summary": "OpenHack是本地AI安全扫描仪。连接您的人工智能提供商，选择一个项目或目标，然后在浏览器仪表板或终端中查看结果。无需帐户。扫描、结果和设置保留在您的计算机上；您的 AI 提供商会收到源代码摘录或请求每个审核需求。项目归入 AI 应用、安全运维，主要使用 TypeScript，本周新增 3,738 Star，累计获得 6,138 Star。",
       "highlights": [
         "项目：使用 Linux 路径，例如 /home/you/project 或 /mnt/c/Users/you/project",
-        "仪表板：如果没有浏览器打开，请运行 openhack --no-open ，然后在 Windows 中访问"
+        "仪表板：如果没有打开浏览器，请运行 openhack --no-open 并在 Windows 中访问"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
       "summary_mode": "auto_zh",
@@ -285,7 +285,7 @@
       "description_raw": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "stars_total": 14837,
-      "forks": 1081,
+      "forks": 1082,
       "stars_today": 0,
       "stars_week": 3827,
       "topics": [
@@ -317,11 +317,11 @@
       "is_return": false,
       "recommend_count": 1,
       "return_note": "",
-      "zh_tagline": "开源、本地优先的 AI 记事本，适用于私人会议",
-      "zh_summary": "开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。项目归入 AI 应用、效率工具，主要使用 Rust，本周新增 3,827 Star，累计获得 14,837 Star。",
+      "zh_tagline": "用于私人会议的开源、本地优先的人工智能记事本",
+      "zh_summary": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 格兰诺拉麦片替代品。本地优先的开源会议 AI 记事本。第一个命令添加 anarlog 所需的 Microsoft Visual C++ 运行时。第二个从 Microsoft Store 安装 anarlog。项目归入 AI 应用、效率工具（主要语言 Rust），本周新增 3,827 Star，累计 14,837 Star。",
       "highlights": [
-        "本周新增 3,827 Star，累计 14,837 Star · 1,081 Fork",
-        "核心方向：ai-notetaker、byok、gpui、local-first"
+        "没有机器人加入您的通话。anarlog 直接在您的设备上捕获音频。参与者列表中没有显示任何内容。",
+        "您的数据，采用您可以读取的格式。笔记和文字记录位于本地 SQLite 中，录音是本地文件，您可以随时导出 Markdown。"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
       "summary_mode": "auto_zh",
@@ -334,8 +334,8 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description_raw": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars_total": 44221,
-      "forks": 6937,
+      "stars_total": 44222,
+      "forks": 6938,
       "stars_today": 0,
       "stars_week": 3586,
       "topics": [
@@ -363,11 +363,11 @@
       "is_return": false,
       "recommend_count": 1,
       "return_note": "",
-      "zh_tagline": "\"Vibe-Trading：您的个人交易Agent\"",
-      "zh_summary": "\"Vibe-Trading：您的个人交易Agent\"。项目归入 AI 应用，主要使用 Python，本周新增 3,586 Star，累计获得 44,221 Star。",
+      "zh_tagline": "“Vibe-Trading：您的个人交易Agent”",
+      "zh_summary": "“Vibe-Trading：您的个人交易Agent”。🎮 如果你经营中央银行怎么办？在使用 Game-Anything 构建的银行十二个月中设定利率、对抗通货膨胀并避免经济衰退。项目归入 AI 应用（主要语言 Python），本周新增 3,586 Star，累计 44,222 Star。",
       "highlights": [
-        "本周新增 3,586 Star，累计 44,221 Star · 6,937 Fork",
-        "核心方向：ai-agent、algorithmic-trading、backtesting、fintech"
+        "结果和时间表。检查每个项目的最新链接回测，按帐户细分回报，并在交付和系统作业继续进行时暂停新的计划研究。",
+        "设置和文件。按名称跳转到设置，检查排队消息中的附件名称，并按符号和版本识别导出的报告。"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
       "summary_mode": "auto_zh",
@@ -380,8 +380,8 @@
       "url": "https://github.com/stablyai/orca",
       "description_raw": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars_total": 216691,
-      "forks": 14141,
+      "stars_total": 216699,
+      "forks": 14143,
       "stars_today": 3035,
       "stars_week": 0,
       "topics": [
@@ -420,11 +420,11 @@
       "is_return": false,
       "recommend_count": 1,
       "return_note": "",
-      "zh_tagline": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人",
-      "zh_summary": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。项目归入 AI 应用、效率工具，主要使用 TypeScript，本周新增 3,035 Star，累计获得 216,691 Star。",
+      "zh_tagline": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）",
+      "zh_summary": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。开源。带上您自己的一切：您的 Claude Code 或 Codex、您的本地或远程计算机、您的工具。通过 Slack 或您的手机询问。当它需要您时，只需一键即可完成。适用于任何 CLI agent — 如果它在终端中运行，则它在 Orca 中运行。项目归入 AI 应用、效率工具（主要语言 TypeScript），本周新增 3,035 Star，累计 216,699 Star。",
       "highlights": [
-        "本周新增 3,035 Star，累计 216,691 Star · 14,141 Fork",
-        "核心方向：ade、agent-ide、ai-agents、automation"
+        "机器人计划和触发器：每个工作日的 9 点，或者在拉取请求打开、检查失败或 Webhook 触发时运行机器人。",
+        "Markdown 中的机器人内存：机器人的灵魂和内存是您可以读取和编辑的纯 Markdown 文件（SOUL.md、MEMORY…"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
       "summary_mode": "auto_zh",
@@ -462,11 +462,11 @@
       "is_return": false,
       "recommend_count": 1,
       "return_note": "",
-      "zh_tagline": "LLM漏洞扫描器",
-      "zh_summary": "LLM漏洞扫描器——garak会检查基于LLM的应用程序是否会以我们不希望的方式出现故障。它拥有超过190个探测器，且数量还在不断增加，涵盖幻觉、数据泄露、提示注入、虚假信息、有害内容生成、越狱以及许多其他漏洞。如果您熟悉nmap或msf/Metasploit Framework，那么garak所做的事情与之有些类似。garak可以与任何东西配合使用，从裸模型到完整的应用程序。项目归入 AI 应用、安全运维，主要使用 Python，本周新增 2,811 Star，累计获得 13,460 Star。",
+      "zh_tagline": "garak 检查是否可以使 LLM 支持的应用程序以我们不希望的方式失败",
+      "zh_summary": "garak 检查是否可以使 LLM 支持的应用程序以我们不希望的方式失败。它拥有超过190个探针并且还在不断增加，涵盖了幻觉、数据泄露、提示注入、错误信息、毒性生成、越狱等诸多弱点。如果您了解 nmap 或 msf / Metasploit Framework，garak 会做一些类似的事情。garak 可以处理任何东西，从裸模型到带有护栏和工具的完整应用程序。它结合了静态、动态和自适应探头。项目归入 AI 应用、安全运维，主要使用 Python，本周新增 2,811 Star，累计获得 13,460 Star。",
       "highlights": [
-        "生成器将Garak连接到您正在测试的系统",
-        "探针发送旨在使其失败的提示"
+        "发电机将 garak 连接到您正在测试的系统",
+        "探测器发送旨在使其失败的提示"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
       "summary_mode": "auto_zh",
