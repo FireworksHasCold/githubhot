@@ -404,9 +404,9 @@ class MainTests(unittest.TestCase):
         self.assertNotIn('type="module"', html)
         self.assertTrue((root / 'scripts' / 'run_daily.py').exists())
         wf = (root / '.github' / 'workflows' / 'daily.yml').read_text(encoding='utf-8')
-        self.assertIn('models: read', wf)
         self.assertIn("cron: '0 8 * * 5'", wf)
         self.assertIn('--mode weekly', wf)
+        self.assertIn('运行离线单元测试', wf)
 
 
 class WeeklyTests(unittest.TestCase):

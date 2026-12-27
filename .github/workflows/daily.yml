@@ -28,7 +28,6 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  models: read
 concurrency:
   group: github-hot-daily
   cancel-in-progress: false
@@ -76,7 +75,12 @@ jobs:
         if: steps.plan.outputs.run == 'true'
         with:
           python-version: '3.11'
-      - name: 测试、采集与周报推送
+      - name: 运行离线单元测试
+        if: steps.plan.outputs.run == 'true'
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -v
+      - name: 采集与周报推送
         if: steps.plan.outputs.run == 'true'
         env:
           PYTHONPATH: src
@@ -89,8 +93,6 @@ jobs:
           LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
-          USE_GITHUB_MODELS: ${{ vars.USE_GITHUB_MODELS || 'true' }}
-          GITHUB_MODELS_MODEL: ${{ vars.GITHUB_MODELS_MODEL }}
           DISABLE_AUTO_TRANSLATE: ${{ vars.DISABLE_AUTO_TRANSLATE }}
           COOLDOWN_DAYS: ${{ vars.COOLDOWN_DAYS }}
           WEEKLY_MAX_RETURNS: ${{ vars.WEEKLY_MAX_RETURNS }}
@@ -100,7 +102,6 @@ jobs:
           TARGET_DATE: ${{ steps.plan.outputs.day }}
           TARGET_WEEK: ${{ steps.plan.outputs.week }}
         run: |
-          python -m unittest discover -s tests -v
           if [[ "$RUN_MODE" == 'daily' ]]; then
             # 日榜静默沉淀，不推送打扰手机
             python -m githubhot --mode daily --date "$TARGET_DATE" --no-push

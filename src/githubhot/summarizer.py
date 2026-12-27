@@ -201,6 +201,19 @@ def _suitable_text(categories):
     return f"关注 {'、'.join(categories or ['开源项目'])} 的开发者与技术选型人员"[:50]
 
 
+def _dedupe_bilingual_desc(text):
+    """Avoid translating both halves when a repo description is already '中文简介 · English mirror'."""
+    parts = [p.strip() for p in re.split(r'\s*[·|]\s*', text) if p.strip()]
+    if len(parts) == 2 and _is_mostly_chinese(parts[0]) and not _is_mostly_chinese(parts[1]):
+        # Keep the richer English half if it carries concrete tech details, otherwise keep Chinese.
+        return parts[1] if len(parts[1]) >= len(parts[0]) * 2 else parts[0]
+    return text
+
+
+def _split_sentences(text):
+    return [s.strip(' ·-—') for s in re.split(r'(?<=[.!?。！？])\s+', (text or '').strip()) if len(s.strip()) >= 16]
+
+
 def summarize(item, config, edition='daily'):
     endpoint, api_key, model_name, mode_name = _llm_target(config)
     if endpoint and api_key:
@@ -224,24 +237,29 @@ def summarize(item, config, edition='daily'):
         except Exception as exc:
             LOG.warning('模型深度总结降级 %s (%s)：%s', item['full_name'], mode_name, type(exc).__name__)
 
-    original = (item.get('description_raw') or '').strip()
+    original = _dedupe_bilingual_desc((item.get('description_raw') or '').strip())
     readme_intro_text = (item.get('_readme_intro') or '').strip()
-    # If the repository one-liner is incomplete or too short (e.g. "Google's Operations Research tools:"),
-    # combine it with the extracted README introduction for meaningful context.
-    combined_source = original
+
+    # For tagline: use repo description unless it is missing/too short/truncated.
+    tagline_source = original
     if readme_intro_text and (
         not original
-        or len(original) < 48
+        or len(original) < 42
         or original.endswith((':', '：', '-', '—'))
     ):
-        if original and original.lower() not in readme_intro_text.lower():
-            combined_source = f"{original.rstrip(':： ')} — {readme_intro_text}"
-        else:
-            combined_source = readme_intro_text
+        tagline_source = readme_intro_text
 
-    chinese = combined_source if _is_mostly_chinese(combined_source) else None
-    if not chinese and combined_source and not config.disable_auto_translate:
-        chinese = translate_description(item, combined_source)
+    zh_tagline_raw = tagline_source if _is_mostly_chinese(tagline_source) else None
+    if not zh_tagline_raw and tagline_source and not config.disable_auto_translate:
+        zh_tagline_raw = translate_description(item, tagline_source)
+
+    # For weekly rich summary: enrich with README intro when it adds substantive context beyond description_raw.
+    zh_detail = None
+    if edition == 'weekly' and readme_intro_text and readme_intro_text != tagline_source:
+        if _is_mostly_chinese(readme_intro_text):
+            zh_detail = readme_intro_text[:260]
+        elif not config.disable_auto_translate:
+            zh_detail = translate_description(item, readme_intro_text[:450])
 
     category = '、'.join(item['categories'])
     if edition == 'weekly':
@@ -252,12 +270,22 @@ def summarize(item, config, edition='daily'):
         heat = (f"今日新增 {item['stars_today']:,} Star" if item.get('source') != 'github_search_fallback'
                 else '近 14 天新建仓库，今日增星数据暂不可用')
 
-    positioning = chinese or combined_source or '仓库暂无项目简介'
+    positioning = zh_tagline_raw or tagline_source or '仓库暂无项目简介'
     language = item.get('language') or '未标注语言'
-    summary = f"{positioning.rstrip('。')}。项目归入 {category}，主要使用 {language}，{heat}，累计获得 {item['stars_total']:,} Star。"
+    if zh_detail and positioning[:16] not in zh_detail:
+        summary = f"{positioning.rstrip('。')}。{zh_detail.rstrip('。')}。项目归入 {category}（主要语言 {language}），{heat}，累计 {item['stars_total']:,} Star。"
+    else:
+        summary = f"{positioning.rstrip('。')}。项目归入 {category}，主要使用 {language}，{heat}，累计获得 {item['stars_total']:,} Star。"
 
     highlights = []
-    raw_bullets = (item.get('_readme_bullets') or [])[:2]
+    raw_bullets = list((item.get('_readme_bullets') or [])[:2])
+    if len(raw_bullets) < 2 and edition == 'weekly' and readme_intro_text:
+        for sent in _split_sentences(readme_intro_text):
+            if sent not in raw_bullets and sent.lower() != original.lower():
+                raw_bullets.append(sent)
+            if len(raw_bullets) >= 2:
+                break
+
     if raw_bullets:
         en_bullets = [b for b in raw_bullets if not _is_mostly_chinese(b)]
         zh_map = {}
@@ -287,6 +315,6 @@ def summarize(item, config, edition='daily'):
         zh_summary=summary,
         highlights=highlights[:3],
         suitable_for=_suitable_text(item['categories']),
-        summary_mode='auto_zh' if chinese else 'fallback',
+        summary_mode='auto_zh' if (zh_tagline_raw or zh_detail) else 'fallback',
     )
     return item

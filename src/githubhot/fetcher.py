@@ -87,6 +87,10 @@ def extract_readme_profile(readme):
         if skip_section:
             continue
 
+        # Skip Markdown pipe tables and promo/other-projects link bars.
+        if any(line.count('|') >= 2 for line in raw_lines):
+            continue
+
         # Collect bullet items inside a list block.
         bullet_lines = [line for line in raw_lines if re.match(r'^(?:[-*+•]|✅|🚀|✨|⚡|🔥|\d+[.)])\s+', line)]
         if bullet_lines and len(bullet_lines) >= len(raw_lines) / 2:
@@ -290,7 +294,7 @@ class Fetcher:
             except Exception as exc:
                 LOG.warning('元信息补全降级 %s：%s', item['full_name'], type(exc).__name__)
 
-    def readme(self, item, max_chars=4500):
+    def readme(self, item, max_chars=14000):
         result = self.request('https://api.github.com/repos/' + item['full_name'] + '/readme', True)
         return base64.b64decode(result.get('content', '')).decode('utf-8', errors='replace')[:max_chars]
 
