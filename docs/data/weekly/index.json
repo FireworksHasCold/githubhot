@@ -1,0 +1,15 @@
+{
+  "latest_week": "2026-W53",
+  "updated_at": "2026-12-28T01:05:10.618008+08:00",
+  "weeks": [
+    {
+      "week": "2026-W53",
+      "date": "2026-12-28",
+      "date_range": "12/22–12/28",
+      "overall_top1": "Ray-lea/Argus",
+      "top1_stars_week": 11333,
+      "return_count": 0,
+      "file": "weekly/2026-W53.json"
+    }
+  ]
+}
