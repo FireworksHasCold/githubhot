@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-26",
-  "updated_at": "2026-12-26T14:25:32.982656+08:00",
+  "latest_date": "2026-12-27",
+  "updated_at": "2026-12-27T14:15:59.990583+08:00",
   "dates": [
+    {
+      "date": "2026-12-27",
+      "overall_top1": "RxinnotRstar/Rxinns-video-museum",
+      "top1_stars_today": 930,
+      "focus_in_overall": 2,
+      "file": "daily/2026-12-27.json"
+    },
     {
       "date": "2026-12-26",
       "overall_top1": "ccch1mneyyy/dsh-Go",
