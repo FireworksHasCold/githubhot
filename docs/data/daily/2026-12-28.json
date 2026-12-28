@@ -1,0 +1,350 @@
+{
+  "edition": "daily",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T15:10:55.759170+08:00",
+  "source": "github_trending",
+  "summary_mode": "auto_zh",
+  "stats": {
+    "trending_pool_size": 13,
+    "overall_count": 5,
+    "focus_count": 2,
+    "focus_in_overall": 3,
+    "cooldown_days": 7,
+    "filtered_recent_count": 6,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description_raw": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars_total": 127481,
+      "forks": 11540,
+      "stars_today": 1913,
+      "stars_week": 0,
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code",
+        "cli",
+        "cursor",
+        "free-api",
+        "llm-tools",
+        "mcp",
+        "python",
+        "reddit-scraper",
+        "twitter-scraper",
+        "web-scraper",
+        "xiaohongshu",
+        "youtube-transcript"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "让您的 AI agent 拥有“眼睛”，看遍整个互联网",
+      "zh_summary": "让您的 AI agent 拥有“眼睛”，看遍整个互联网。阅读和搜索 Twitter、Reddit、YouTube、GitHub、哔哩哔哩、小红书——一个 CLI，零 API 费用。项目归入 AI 应用、效率工具，主要使用 Python，今日新增 1,913 Star，累计获得 127,481 Star。",
+      "highlights": [
+        "今日新增 1,913 Star，累计 127,481 Star · 11,540 Fork",
+        "核心方向：agent-infrastructure、ai-agent、ai-search、automation"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "HeyPuter/everything",
+      "owner": "HeyPuter",
+      "name": "everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description_raw": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars_total": 15266,
+      "forks": 1531,
+      "stars_today": 1529,
+      "stars_week": 0,
+      "topics": [
+        "adobe",
+        "cad",
+        "microsoft",
+        "office",
+        "photoshop",
+        "saas",
+        "spreadsheet"
+      ],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "我们正在从零开始重建并开源世界的软件。",
+      "zh_summary": "我们正在从零开始重建并开源世界的软件。项目归入 开源项目，主要使用 JavaScript，今日新增 1,529 Star，累计获得 15,266 Star。",
+      "highlights": [
+        "今日新增 1,529 Star，累计 15,266 Star · 1,531 Fork",
+        "核心方向：adobe、cad、microsoft、office"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "sergebulaev/linkedin-skills",
+      "owner": "sergebulaev",
+      "name": "linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description_raw": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars_total": 8317,
+      "forks": 1165,
+      "stars_today": 675,
+      "stars_week": 0,
+      "topics": [
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "ai-content",
+        "ai-marketing",
+        "anthropic",
+        "awesome-claude",
+        "claude-code",
+        "claude-skills",
+        "content-creation",
+        "content-engineering",
+        "linkedin",
+        "linkedin-automation",
+        "linkedin-engineering",
+        "llm-tools",
+        "openclaw-skill",
+        "personal-branding",
+        "prompt-engineering",
+        "skill-md",
+        "social-media-automation"
+      ],
+      "categories": [
+        "学习资源"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "适用于 LinkedIn 的 Claude 技能",
+      "zh_summary": "适用于 LinkedIn 的 Claude 技能。12 项 Claude Code 和 Codex 技能，可撰写像人写的 LinkedIn 帖子、撰写引人注目的评论、分析您的动态并建立发布节奏，所有这些都可以在您的终端上完成。内容工程由 Creative Content Crafts 提供。麻省理工学院。项目归入 学习资源，主要使用 Python，今日新增 675 Star，累计获得 8,317 Star。",
+      "highlights": [
+        "今日新增 675 Star，累计 8,317 Star · 1,165 Fork",
+        "核心方向：agent-skill、agent-skills、ai-agents、ai-content"
+      ],
+      "suitable_for": "希望系统学习开源实践与技术原理的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "NVIDIA/warp",
+      "owner": "NVIDIA",
+      "name": "warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description_raw": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "stars_total": 8232,
+      "forks": 845,
+      "stars_today": 230,
+      "stars_week": 0,
+      "topics": [
+        "cuda",
+        "differentiable-programming",
+        "gpu",
+        "gpu-acceleration",
+        "nvidia",
+        "nvidia-warp",
+        "python"
+      ],
+      "categories": [
+        "AI 应用",
+        "开发框架"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "用于 GPU 加速模拟、机器人技术和机器学习的 Python 框架。",
+      "zh_summary": "用于 GPU 加速模拟、机器人技术和机器学习的 Python 框架。项目归入 AI 应用、开发框架，主要使用 Python，今日新增 230 Star，累计获得 8,232 Star。",
+      "highlights": [
+        "今日新增 230 Star，累计 8,232 Star · 845 Fork",
+        "核心方向：cuda、differentiable-programming、gpu、gpu-acceleration"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "yushui2022/Moltskin-Browser",
+      "owner": "yushui2022",
+      "name": "Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description_raw": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "stars_total": 1415,
+      "forks": 256,
+      "stars_today": 227,
+      "stars_week": 0,
+      "topics": [
+        "ai-agent",
+        "anti-detect-browser",
+        "browser-automation",
+        "claude-code",
+        "fingerprint-browser",
+        "mcp",
+        "mcp-server",
+        "multi-profile"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "基于已修补的 Chromium 构建的开源反检测指纹浏览器",
+      "zh_summary": "基于已修补的 Chromium 构建的开源反检测指纹浏览器——隔离的配置文件、代理和本地运行时，适用于 AI agents（Claude、GPT/Codex、Antigravity 和 MCP）。项目归入 AI 应用、效率工具，主要使用 Python，今日新增 227 Star，累计获得 1,415 Star。",
+      "highlights": [
+        "今日新增 227 Star，累计 1,415 Star · 256 Fork",
+        "核心方向：ai-agent、anti-detect-browser、browser-automation、claude-code"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "openai/whisper",
+      "owner": "openai",
+      "name": "whisper",
+      "url": "https://github.com/openai/whisper",
+      "description_raw": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "language": "Python",
+      "stars_total": 116521,
+      "forks": 14130,
+      "stars_today": 204,
+      "stars_week": 0,
+      "topics": [],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "通过大规模弱监督实现稳健的语音识别",
+      "zh_summary": "通过大规模弱监督实现稳健的语音识别。项目归入 AI 应用，主要使用 Python，今日新增 204 Star，累计获得 116,521 Star。",
+      "highlights": [
+        "今日新增 204 Star，累计 116,521 Star · 14,130 Fork",
+        "技术栈：Python（归类：AI 应用）"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "lusor-ai/lusor",
+      "owner": "lusor-ai",
+      "name": "lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description_raw": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "stars_total": 2007,
+      "forks": 259,
+      "stars_today": 58,
+      "stars_week": 0,
+      "topics": [
+        "android",
+        "android-automation",
+        "blood",
+        "herdr-layout",
+        "herdr-mod",
+        "ios-automation",
+        "iphone",
+        "mobile-automation",
+        "phone-agent",
+        "phone-use"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "将 agents 带到移动端。在云端大规模部署真实的 iPhone 和安卓设备。",
+      "zh_summary": "将 agents 带到移动端。在云端大规模部署真实的 iPhone 和安卓设备。项目归入 AI 应用、效率工具，主要使用 TypeScript，今日新增 58 Star，累计获得 2,007 Star。",
+      "highlights": [
+        "今日新增 58 Star，累计 2,007 Star · 259 Fork",
+        "核心方向：android、android-automation、blood、herdr-layout"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "stars_today": 1579,
+      "stars_total": 21681,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "stars_today": 963,
+      "stars_total": 87555,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars_today": 770,
+      "stars_total": 9587,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "stars_today": 649,
+      "stars_total": 16155,
+      "categories": [
+        "数据工程"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "stars_today": 504,
+      "stars_total": 11478,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 4
+    }
+  ]
+}
