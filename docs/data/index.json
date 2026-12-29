@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-28",
-  "updated_at": "2026-12-28T15:10:55.760112+08:00",
+  "latest_date": "2026-12-29",
+  "updated_at": "2026-12-29T15:32:05.058156+08:00",
   "dates": [
+    {
+      "date": "2026-12-29",
+      "overall_top1": "BitterSecurity/Decepticon",
+      "top1_stars_today": 1546,
+      "focus_in_overall": 3,
+      "file": "daily/2026-12-29.json"
+    },
     {
       "date": "2026-12-28",
       "overall_top1": "Panniantong/Agent-Reach",

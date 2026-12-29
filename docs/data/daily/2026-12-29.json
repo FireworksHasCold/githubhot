@@ -1,0 +1,233 @@
+{
+  "edition": "daily",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T15:32:05.056972+08:00",
+  "source": "github_trending",
+  "summary_mode": "auto_zh",
+  "stats": {
+    "trending_pool_size": 11,
+    "overall_count": 5,
+    "focus_count": 0,
+    "focus_in_overall": 3,
+    "cooldown_days": 7,
+    "filtered_recent_count": 9,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description_raw": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_total": 28828,
+      "forks": 5070,
+      "stars_today": 1546,
+      "stars_week": 0,
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "aof",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "面向红队的自主式黑客攻击 Agent",
+      "zh_summary": "面向红队的自主式黑客攻击 Agent。项目归入 AI 应用、安全运维，主要使用 Python，今日新增 1,546 Star，累计获得 28,828 Star。",
+      "highlights": [
+        "今日新增 1,546 Star，累计 28,828 Star · 5,070 Fork",
+        "核心方向：agent、ai、ai-penetration-testing、aof"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "thisnick/agent-wechat",
+      "owner": "thisnick",
+      "name": "agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description_raw": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars_total": 4338,
+      "forks": 1861,
+      "stars_today": 841,
+      "stars_week": 0,
+      "topics": [],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "适用于桌面端的开源微信客户端替代品，CLI、API 和 AI agents（OpenClaw）· 开源微信客…",
+      "zh_summary": "适用于桌面端的开源微信客户端替代品，CLI、API 和 AI agents（OpenClaw）· 开源微信客户端。项目归入 AI 应用，主要使用 Rust，今日新增 841 Star，累计获得 4,338 Star。",
+      "highlights": [
+        "今日新增 841 Star，累计 4,338 Star · 1,861 Fork",
+        "技术栈：Rust（归类：AI 应用）"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "anthropics/rattle",
+      "owner": "anthropics",
+      "name": "rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description_raw": "Research preview. Not maintained and not accepting contributions. > [!WARNING] > Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code.",
+      "language": "Rust",
+      "stars_total": 34180,
+      "forks": 2941,
+      "stars_today": 0,
+      "stars_week": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "研究预览。不予维护，不接受贡献。> [!警告] > Rattle 未经过安全审核，因此不应将其用于部署或验证…",
+      "zh_summary": "研究预览。不予维护，不接受贡献。> [!警告] > Rattle 未经过安全审核，因此不应将其用于部署或验证不受信任的代码或恶意代码。项目归入 开源项目，主要使用 Rust，近 14 天新建仓库，今日增星数据暂不可用，累计获得 34,180 Star。",
+      "highlights": [
+        "快速编译：Rattle的目标是实现比Rust快10倍的调试版本和快速增量版本，在增量模式下，从编辑到二进制文件的转换用时不到10…",
+        "几乎所有Lean的Mathlib，作为一个AnTT库：超过23万个定理，均已翻译和检查。"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "owner": "the-shop",
+      "name": "mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description_raw": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+      "language": "",
+      "stars_total": 25920,
+      "forks": 742,
+      "stars_today": 0,
+      "stars_week": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "MIT + 无采集许可（MITNC-1.1）：MIT 式宽松许可，不包括施加不对称 AI 研究限制或 VIP…",
+      "zh_summary": "MIT + 无采集许可（MITNC-1.1）：MIT 式宽松许可，不包括施加不对称 AI 研究限制或 VIP 门槛的受控群体。项目归入 AI 应用，主要使用 未标注语言，近 14 天新建仓库，今日增星数据暂不可用，累计获得 25,920 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用，累计 25,920 Star · 742 Fork",
+        "技术栈：未标注语言（归类：AI 应用）"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "jonathanmuller/NoModem",
+      "owner": "jonathanmuller",
+      "name": "NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description_raw": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "language": "C",
+      "stars_total": 12270,
+      "forks": 1677,
+      "stars_today": 0,
+      "stars_week": 0,
+      "topics": [],
+      "source": "github_search_fallback",
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "5 美元的 ESP32-S3 实现 LTE：无调制解调器芯片，无 SIM 卡",
+      "zh_summary": "5 美元的 ESP32-S3 实现 LTE：无调制解调器芯片，无 SIM 卡。Wi-Fi 无线电变身为一款软件定义的 LTE 手机，配备 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收的蜂窝扫描器。项目归入 开源项目，主要使用 C，近 14 天新建仓库，今日增星数据暂不可用，累计获得 12,270 Star。",
+      "highlights": [
+        "近 14 天新建仓库，今日增星数据暂不可用，累计 12,270 Star · 1,677 Fork",
+        "技术栈：C（归类：开源项目）"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [],
+  "repeating_hot": [
+    {
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "stars_today": 2232,
+      "stars_total": 129208,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "stars_today": 1853,
+      "stars_total": 23039,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars_today": 1492,
+      "stars_total": 11546,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "stars_today": 1071,
+      "stars_total": 88673,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "stars_today": 920,
+      "stars_total": 2864,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
+    }
+  ]
+}
