@@ -1,0 +1,276 @@
+{
+  "edition": "daily",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T14:58:24.730757+08:00",
+  "source": "github_trending",
+  "summary_mode": "fallback",
+  "stats": {
+    "trending_pool_size": 11,
+    "overall_count": 5,
+    "focus_count": 0,
+    "focus_in_overall": 5,
+    "cooldown_days": 7,
+    "filtered_recent_count": 6,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description_raw": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_total": 361298,
+      "forks": 30569,
+      "stars_today": 1134,
+      "stars_week": 0,
+      "topics": [],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "Skills for Real Engineers. Straight from my .agents…",
+      "zh_summary": "Skills for Real Engineers. Straight from my .agents directory.。项目归入 AI 应用、效率工具，主要使用 Shell，今日新增 1,134 Star，累计获得 361,298 Star。",
+      "highlights": [
+        "今日新增 1,134 Star，累计 361,298 Star · 30,569 Fork",
+        "技术栈：Shell（归类：AI 应用、效率工具）"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "fallback",
+      "rank": 1
+    },
+    {
+      "full_name": "pbakaus/impeccable",
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description_raw": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars_total": 133280,
+      "forks": 8164,
+      "stars_today": 561,
+      "stars_week": 0,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "The design vocabulary for your coding agent. Steer…",
+      "zh_summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.。项目归入 AI 应用、效率工具，主要使用 Rust，今日新增 561 Star，累计获得 133,280 Star。",
+      "highlights": [
+        "今日新增 561 Star，累计 133,280 Star · 8,164 Fork",
+        "核心方向：agent-skills、ai、anti-slop、design"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "fallback",
+      "rank": 2
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description_raw": "The agent that grows with you",
+      "language": "Python",
+      "stars_total": 277715,
+      "forks": 63861,
+      "stars_today": 390,
+      "stars_week": 0,
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "The agent that grows with you",
+      "zh_summary": "The agent that grows with you。项目归入 AI 应用，主要使用 Python，今日新增 390 Star，累计获得 277,715 Star。",
+      "highlights": [
+        "今日新增 390 Star，累计 277,715 Star · 63,861 Fork",
+        "核心方向：ai、ai-agent、ai-agents、anthropic"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "fallback",
+      "rank": 3
+    },
+    {
+      "full_name": "shinyobjectz/raea",
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description_raw": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars_total": 8282,
+      "forks": 620,
+      "stars_today": 295,
+      "stars_week": 0,
+      "topics": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "bevy",
+        "claude-code",
+        "game-engine",
+        "gpu",
+        "linux",
+        "macos",
+        "motion-design",
+        "motion-graphics",
+        "react",
+        "rust",
+        "typescript",
+        "video-editing",
+        "video-rendering",
+        "wgpu",
+        "windows"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "Render Anything Engine: tell your AI what to make.…",
+      "zh_summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.。项目归入 AI 应用、效率工具，主要使用 TypeScript，今日新增 295 Star，累计获得 8,282 Star。",
+      "highlights": [
+        "今日新增 295 Star，累计 8,282 Star · 620 Fork",
+        "核心方向：3d、agent-skills、ai-agents、ai-video"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "fallback",
+      "rank": 4
+    },
+    {
+      "full_name": "infiniflow/ragflow",
+      "owner": "infiniflow",
+      "name": "ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description_raw": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "stars_total": 96851,
+      "forks": 11876,
+      "stars_today": 280,
+      "stars_week": 0,
+      "topics": [
+        "agent-harness",
+        "agent-native-database",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai",
+        "ai-agents",
+        "context-engine",
+        "context-engineering",
+        "context-management",
+        "harness-engineering",
+        "knowledge-compilation",
+        "rag",
+        "retrieval-augmented-generation",
+        "retrieval-harness",
+        "search-harness"
+      ],
+      "categories": [
+        "AI 应用",
+        "数据工程"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "RAGFlow is an agent-native database: a…",
+      "zh_summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.。项目归入 AI 应用、数据工程，主要使用 Go，今日新增 280 Star，累计获得 96,851 Star。",
+      "highlights": [
+        "今日新增 280 Star，累计 96,851 Star · 11,876 Fork",
+        "核心方向：agent-harness、agent-native-database、agentic-ai、agentic-retrieval"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "fallback",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [],
+  "repeating_hot": [
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_today": 2508,
+      "stars_total": 30866,
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars_today": 2086,
+      "stars_total": 13707,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "stars_today": 1877,
+      "stars_total": 5479,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "stars_today": 1676,
+      "stars_total": 130695,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "stars_today": 1197,
+      "stars_total": 24131,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 4
+    }
+  ]
+}
