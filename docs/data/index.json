@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-30",
-  "updated_at": "2026-12-30T14:58:24.731602+08:00",
+  "latest_date": "2026-12-31",
+  "updated_at": "2026-12-31T15:00:52.817679+08:00",
   "dates": [
+    {
+      "date": "2026-12-31",
+      "overall_top1": "cursor/plugins",
+      "top1_stars_today": 2574,
+      "focus_in_overall": 3,
+      "file": "daily/2026-12-31.json"
+    },
     {
       "date": "2026-12-30",
       "overall_top1": "mattpocock/skills",

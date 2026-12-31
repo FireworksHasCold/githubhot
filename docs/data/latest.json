@@ -1,276 +1,317 @@
 {
   "edition": "daily",
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T14:58:24.730757+08:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:00:52.816512+08:00",
   "source": "github_trending",
-  "summary_mode": "fallback",
+  "summary_mode": "auto_zh",
   "stats": {
-    "trending_pool_size": 11,
+    "trending_pool_size": 16,
     "overall_count": 5,
-    "focus_count": 0,
-    "focus_in_overall": 5,
+    "focus_count": 1,
+    "focus_in_overall": 3,
     "cooldown_days": 7,
-    "filtered_recent_count": 6,
+    "filtered_recent_count": 9,
     "repeating_hot_count": 5
   },
   "overall_top5": [
     {
-      "full_name": "mattpocock/skills",
-      "owner": "mattpocock",
-      "name": "skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description_raw": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars_total": 361298,
-      "forks": 30569,
-      "stars_today": 1134,
+      "full_name": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description_raw": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars_total": 33273,
+      "forks": 3534,
+      "stars_today": 2574,
       "stars_week": 0,
       "topics": [],
       "categories": [
-        "AI 应用",
-        "效率工具"
+        "效率工具",
+        "开发框架"
       ],
-      "is_ai_app": true,
+      "is_ai_app": false,
       "is_efficiency_tool": true,
       "focus_match": true,
-      "zh_tagline": "Skills for Real Engineers. Straight from my .agents…",
-      "zh_summary": "Skills for Real Engineers. Straight from my .agents directory.。项目归入 AI 应用、效率工具，主要使用 Shell，今日新增 1,134 Star，累计获得 361,298 Star。",
+      "zh_tagline": "Cursor 插件规范和官方插件",
+      "zh_summary": "Cursor 插件规范和官方插件。项目归入 效率工具、开发框架，主要使用 TypeScript，今日新增 2,574 Star，累计获得 33,273 Star。",
       "highlights": [
-        "今日新增 1,134 Star，累计 361,298 Star · 30,569 Fork",
-        "技术栈：Shell（归类：AI 应用、效率工具）"
+        "今日新增 2,574 Star，累计 33,273 Star · 3,534 Fork",
+        "技术栈：TypeScript（归类：效率工具、开发框架）"
       ],
-      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
-      "summary_mode": "fallback",
+      "suitable_for": "追求高频提效、自动化工作流与顺手工具的开发者和效率控",
+      "summary_mode": "auto_zh",
       "rank": 1
     },
     {
-      "full_name": "pbakaus/impeccable",
-      "owner": "pbakaus",
-      "name": "impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description_raw": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description_raw": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
-      "stars_total": 133280,
-      "forks": 8164,
-      "stars_today": 561,
+      "stars_total": 6427,
+      "forks": 484,
+      "stars_today": 1170,
       "stars_week": 0,
       "topics": [
-        "agent-skills",
-        "ai",
-        "anti-slop",
-        "design",
-        "slop"
-      ],
-      "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": true,
-      "focus_match": true,
-      "zh_tagline": "The design vocabulary for your coding agent. Steer…",
-      "zh_summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.。项目归入 AI 应用、效率工具，主要使用 Rust，今日新增 561 Star，累计获得 133,280 Star。",
-      "highlights": [
-        "今日新增 561 Star，累计 133,280 Star · 8,164 Fork",
-        "核心方向：agent-skills、ai、anti-slop、design"
-      ],
-      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
-      "summary_mode": "fallback",
-      "rank": 2
-    },
-    {
-      "full_name": "NousResearch/hermes-agent",
-      "owner": "NousResearch",
-      "name": "hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description_raw": "The agent that grows with you",
-      "language": "Python",
-      "stars_total": 277715,
-      "forks": 63861,
-      "stars_today": 390,
-      "stars_week": 0,
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
-        "llm",
-        "nous-research",
-        "openai"
-      ],
-      "categories": [
-        "AI 应用"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": false,
-      "focus_match": true,
-      "zh_tagline": "The agent that grows with you",
-      "zh_summary": "The agent that grows with you。项目归入 AI 应用，主要使用 Python，今日新增 390 Star，累计获得 277,715 Star。",
-      "highlights": [
-        "今日新增 390 Star，累计 277,715 Star · 63,861 Fork",
-        "核心方向：ai、ai-agent、ai-agents、anthropic"
-      ],
-      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
-      "summary_mode": "fallback",
-      "rank": 3
-    },
-    {
-      "full_name": "shinyobjectz/raea",
-      "owner": "shinyobjectz",
-      "name": "raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description_raw": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "stars_total": 8282,
-      "forks": 620,
-      "stars_today": 295,
-      "stars_week": 0,
-      "topics": [
-        "3d",
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "bevy",
-        "claude-code",
-        "game-engine",
-        "gpu",
+        "ad10x",
+        "ada",
+        "ampere",
+        "ga10x",
+        "gpc",
+        "gpu-unlock",
         "linux",
-        "macos",
-        "motion-design",
-        "motion-graphics",
-        "react",
-        "rust",
-        "typescript",
-        "video-editing",
-        "video-rendering",
-        "wgpu",
+        "nv-uefi-unlocker",
+        "nvidia-gpu",
+        "rebar",
+        "tensor",
+        "tpc",
+        "tu10x",
+        "tu11x",
+        "turing",
+        "uefi",
+        "uefi-boot",
         "windows"
       ],
       "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 预驱动程序…",
+      "zh_summary": "适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。项目归入 开源项目，主要使用 Rust，今日新增 1,170 Star，累计获得 6,427 Star。",
+      "highlights": [
+        "今日新增 1,170 Star，累计 6,427 Star · 484 Fork",
+        "核心方向：ad10x、ada、ampere、ga10x"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "togg53192-cmd/jailbreaks",
+      "owner": "togg53192-cmd",
+      "name": "jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "description_raw": "LIST OF ALL MY JAILBREAKS",
+      "language": "",
+      "stars_total": 33315,
+      "forks": 6863,
+      "stars_today": 1164,
+      "stars_week": 0,
+      "topics": [],
+      "categories": [
+        "开源项目"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "我的所有JAILBREAKS列表",
+      "zh_summary": "我的所有JAILBREAKS列表。项目归入 开源项目，主要使用 未标注语言，今日新增 1,164 Star，累计获得 33,315 Star。",
+      "highlights": [
+        "今日新增 1,164 Star，累计 33,315 Star · 6,863 Fork",
+        "技术栈：未标注语言（归类：开源项目）"
+      ],
+      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "obra/superpowers",
+      "owner": "obra",
+      "name": "superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description_raw": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars_total": 346294,
+      "forks": 30679,
+      "stars_today": 541,
+      "stars_week": 0,
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "categories": [
         "AI 应用",
         "效率工具"
       ],
       "is_ai_app": true,
       "is_efficiency_tool": true,
       "focus_match": true,
-      "zh_tagline": "Render Anything Engine: tell your AI what to make.…",
-      "zh_summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.。项目归入 AI 应用、效率工具，主要使用 TypeScript，今日新增 295 Star，累计获得 8,282 Star。",
+      "zh_tagline": "一个行之有效的代理技能框架和软件开发方法。",
+      "zh_summary": "一个行之有效的代理技能框架和软件开发方法。项目归入 AI 应用、效率工具，主要使用 Shell，今日新增 541 Star，累计获得 346,294 Star。",
       "highlights": [
-        "今日新增 295 Star，累计 8,282 Star · 620 Fork",
-        "核心方向：3d、agent-skills、ai-agents、ai-video"
+        "今日新增 541 Star，累计 346,294 Star · 30,679 Fork",
+        "核心方向：ai、brainstorming、coding、obra"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
-      "summary_mode": "fallback",
+      "summary_mode": "auto_zh",
       "rank": 4
     },
     {
-      "full_name": "infiniflow/ragflow",
-      "owner": "infiniflow",
-      "name": "ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "description_raw": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "stars_total": 96851,
-      "forks": 11876,
-      "stars_today": 280,
+      "full_name": "firecrawl/firecrawl",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description_raw": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars_total": 226684,
+      "forks": 11821,
+      "stars_today": 515,
       "stars_week": 0,
       "topics": [
-        "agent-harness",
-        "agent-native-database",
-        "agentic-ai",
-        "agentic-retrieval",
-        "agentic-search",
         "ai",
         "ai-agents",
-        "context-engine",
-        "context-engineering",
-        "context-management",
-        "harness-engineering",
-        "knowledge-compilation",
-        "rag",
-        "retrieval-augmented-generation",
-        "retrieval-harness",
-        "search-harness"
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler",
+        "data-extraction",
+        "html-to-markdown",
+        "llm",
+        "markdown",
+        "scraper",
+        "scraping",
+        "web-crawler",
+        "web-data",
+        "web-data-extraction",
+        "web-scraper",
+        "web-scraping",
+        "web-search",
+        "webscraping"
       ],
       "categories": [
         "AI 应用",
-        "数据工程"
+        "基础设施"
       ],
       "is_ai_app": true,
       "is_efficiency_tool": false,
       "focus_match": true,
-      "zh_tagline": "RAGFlow is an agent-native database: a…",
-      "zh_summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.。项目归入 AI 应用、数据工程，主要使用 Go，今日新增 280 Star，累计获得 96,851 Star。",
+      "zh_tagline": "Firecrawl是让您的agents变得更智能的知识基础设施",
+      "zh_summary": "Firecrawl是让您的agents变得更智能的知识基础设施。它将您的agents连接到网络，并连接到我们的万物图书馆Alexandria。项目归入 AI 应用、基础设施，主要使用 TypeScript，今日新增 515 Star，累计获得 226,684 Star。",
       "highlights": [
-        "今日新增 280 Star，累计 96,851 Star · 11,876 Fork",
-        "核心方向：agent-harness、agent-native-database、agentic-ai、agentic-retrieval"
+        "今日新增 515 Star，累计 226,684 Star · 11,821 Fork",
+        "核心方向：ai、ai-agents、ai-crawler、ai-scraping"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
-      "summary_mode": "fallback",
+      "summary_mode": "auto_zh",
       "rank": 5
     }
   ],
-  "focus_top5": [],
-  "repeating_hot": [
+  "focus_top5": [
     {
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars_today": 2508,
-      "stars_total": 30866,
+      "full_name": "coreyhaines31/marketingskills",
+      "owner": "coreyhaines31",
+      "name": "marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description_raw": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "language": "JavaScript",
+      "stars_total": 70139,
+      "forks": 10500,
+      "stars_today": 313,
+      "stars_week": 0,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-seo",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "content-marketing",
+        "conversion-rate-optimization",
+        "copywriting",
+        "cursor",
+        "email-marketing",
+        "generative-engine-optimization",
+        "growth-marketing",
+        "marketing",
+        "marketing-automation",
+        "saas-marketing",
+        "seo",
+        "skill-md"
+      ],
       "categories": [
         "AI 应用",
-        "安全运维"
+        "效率工具"
       ],
-      "streak_days": 2
-    },
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "适用于Claude Code和AI agents的营销技能。CRO、文案撰写、SEO、分析和增长工程。",
+      "zh_summary": "适用于Claude Code和AI agents的营销技能。CRO、文案撰写、SEO、分析和增长工程。项目归入 AI 应用、效率工具，主要使用 JavaScript，今日新增 313 Star，累计获得 70,139 Star。",
+      "highlights": [
+        "今日新增 313 Star，累计 70,139 Star · 10,500 Fork",
+        "核心方向：agent-skills、ai-agents、ai-seo、claude"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    }
+  ],
+  "repeating_hot": [
     {
       "full_name": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars_today": 2086,
-      "stars_total": 13707,
-      "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "streak_days": 3
-    },
-    {
-      "full_name": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "stars_today": 1877,
-      "stars_total": 5479,
-      "categories": [
-        "AI 应用"
-      ],
-      "streak_days": 2
-    },
-    {
-      "full_name": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars_today": 1676,
-      "stars_total": 130695,
-      "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "streak_days": 3
-    },
-    {
-      "full_name": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "stars_today": 1197,
-      "stars_total": 24131,
+      "stars_today": 2326,
+      "stars_total": 15157,
       "categories": [
         "AI 应用",
         "效率工具"
       ],
       "streak_days": 4
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_today": 2052,
+      "stars_total": 32466,
+      "categories": [
+        "AI 应用",
+        "安全运维"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_today": 1689,
+      "stars_total": 362773,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "stars_today": 1065,
+      "stars_total": 134268,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "stars_today": 1024,
+      "stars_total": 5814,
+      "categories": [
+        "AI 应用"
+      ],
+      "streak_days": 3
     }
   ]
 }
