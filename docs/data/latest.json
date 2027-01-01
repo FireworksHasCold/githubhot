@@ -1,78 +1,83 @@
 {
   "edition": "daily",
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T15:00:52.816512+08:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:26:15.284129+08:00",
   "source": "github_trending",
   "summary_mode": "auto_zh",
   "stats": {
-    "trending_pool_size": 16,
+    "trending_pool_size": 11,
     "overall_count": 5,
-    "focus_count": 1,
+    "focus_count": 0,
     "focus_in_overall": 3,
     "cooldown_days": 7,
-    "filtered_recent_count": 9,
+    "filtered_recent_count": 6,
     "repeating_hot_count": 5
   },
   "overall_top5": [
     {
-      "full_name": "cursor/plugins",
-      "owner": "cursor",
-      "name": "plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description_raw": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "stars_total": 33273,
-      "forks": 3534,
-      "stars_today": 2574,
+      "full_name": "bytedance/deer-flow",
+      "owner": "bytedance",
+      "name": "deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description_raw": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "stars_total": 88427,
+      "forks": 12668,
+      "stars_today": 376,
       "stars_week": 0,
-      "topics": [],
-      "categories": [
-        "效率工具",
-        "开发框架"
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "deep-research",
+        "harness",
+        "langchain",
+        "langgraph",
+        "langmanus",
+        "llm",
+        "multi-agent",
+        "nodejs",
+        "podcast",
+        "python",
+        "superagent",
+        "typescript"
       ],
-      "is_ai_app": false,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
       "is_efficiency_tool": true,
       "focus_match": true,
-      "zh_tagline": "Cursor 插件规范和官方插件",
-      "zh_summary": "Cursor 插件规范和官方插件。项目归入 效率工具、开发框架，主要使用 TypeScript，今日新增 2,574 Star，累计获得 33,273 Star。",
+      "zh_tagline": "一个开源的长期 SuperAgent 工具，用于研究、编码和创建",
+      "zh_summary": "一个开源的长期 SuperAgent 工具，用于研究、编码和创建。借助沙箱、内存、工具、技能、子代理和消息网关，它可以处理可能需要几分钟到几小时的不同级别的任务。项目归入 AI 应用、效率工具，主要使用 Python，今日新增 376 Star，累计获得 88,427 Star。",
       "highlights": [
-        "今日新增 2,574 Star，累计 33,273 Star · 3,534 Fork",
-        "技术栈：TypeScript（归类：效率工具、开发框架）"
+        "今日新增 376 Star，累计 88,427 Star · 12,668 Fork",
+        "核心方向：agent、agentic、agentic-framework、agentic-workflow"
       ],
-      "suitable_for": "追求高频提效、自动化工作流与顺手工具的开发者和效率控",
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
       "summary_mode": "auto_zh",
       "rank": 1
     },
     {
-      "full_name": "physicsdolphin/nv-uefi-unlocker",
-      "owner": "physicsdolphin",
-      "name": "nv-uefi-unlocker",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description_raw": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "language": "Rust",
-      "stars_total": 6427,
-      "forks": 484,
-      "stars_today": 1170,
+      "full_name": "OpenBMB/MiniCPM-o",
+      "owner": "OpenBMB",
+      "name": "MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description_raw": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars_total": 28141,
+      "forks": 2215,
+      "stars_today": 213,
       "stars_week": 0,
       "topics": [
-        "ad10x",
-        "ada",
-        "ampere",
-        "ga10x",
-        "gpc",
-        "gpu-unlock",
-        "linux",
-        "nv-uefi-unlocker",
-        "nvidia-gpu",
-        "rebar",
-        "tensor",
-        "tpc",
-        "tu10x",
-        "tu11x",
-        "turing",
-        "uefi",
-        "uefi-boot",
-        "windows"
+        "minicpm",
+        "minicpm-o",
+        "minicpm-v",
+        "multi-modal"
       ],
       "categories": [
         "开源项目"
@@ -80,64 +85,48 @@
       "is_ai_app": false,
       "is_efficiency_tool": false,
       "focus_match": false,
-      "zh_tagline": "适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 预驱动程序…",
-      "zh_summary": "适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。项目归入 开源项目，主要使用 Rust，今日新增 1,170 Star，累计获得 6,427 Star。",
+      "zh_tagline": "在思考和行动时看、听、说。",
+      "zh_summary": "在思考和行动时看、听、说。项目归入 开源项目，主要使用 Python，今日新增 213 Star，累计获得 28,141 Star。",
       "highlights": [
-        "今日新增 1,170 Star，累计 6,427 Star · 484 Fork",
-        "核心方向：ad10x、ada、ampere、ga10x"
+        "今日新增 213 Star，累计 28,141 Star · 2,215 Fork",
+        "核心方向：minicpm、minicpm-o、minicpm-v、multi-modal"
       ],
       "suitable_for": "关注 开源项目 的开发者与技术选型人员",
       "summary_mode": "auto_zh",
       "rank": 2
     },
     {
-      "full_name": "togg53192-cmd/jailbreaks",
-      "owner": "togg53192-cmd",
-      "name": "jailbreaks",
-      "url": "https://github.com/togg53192-cmd/jailbreaks",
-      "description_raw": "LIST OF ALL MY JAILBREAKS",
-      "language": "",
-      "stars_total": 33315,
-      "forks": 6863,
-      "stars_today": 1164,
-      "stars_week": 0,
-      "topics": [],
-      "categories": [
-        "开源项目"
-      ],
-      "is_ai_app": false,
-      "is_efficiency_tool": false,
-      "focus_match": false,
-      "zh_tagline": "我的所有JAILBREAKS列表",
-      "zh_summary": "我的所有JAILBREAKS列表。项目归入 开源项目，主要使用 未标注语言，今日新增 1,164 Star，累计获得 33,315 Star。",
-      "highlights": [
-        "今日新增 1,164 Star，累计 33,315 Star · 6,863 Fork",
-        "技术栈：未标注语言（归类：开源项目）"
-      ],
-      "suitable_for": "关注 开源项目 的开发者与技术选型人员",
-      "summary_mode": "auto_zh",
-      "rank": 3
-    },
-    {
-      "full_name": "obra/superpowers",
-      "owner": "obra",
-      "name": "superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description_raw": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars_total": 346294,
-      "forks": 30679,
-      "stars_today": 541,
+      "full_name": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description_raw": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars_total": 56113,
+      "forks": 6624,
+      "stars_today": 207,
       "stars_week": 0,
       "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
+        "ai-penetration-testing",
+        "ai-security",
+        "api-security",
+        "appsec",
+        "ci-cd",
+        "cybersecurity",
+        "devsecops",
+        "ethical-hacking",
+        "offensive-security",
+        "owasp",
+        "penetration-testing",
+        "pentesting",
+        "pentesting-tools",
+        "red-teaming",
+        "sarif",
+        "security",
+        "security-audit",
+        "security-automation",
+        "security-testing",
+        "security-tools"
       ],
       "categories": [
         "AI 应用",
@@ -146,172 +135,164 @@
       "is_ai_app": true,
       "is_efficiency_tool": true,
       "focus_match": true,
-      "zh_tagline": "一个行之有效的代理技能框架和软件开发方法。",
-      "zh_summary": "一个行之有效的代理技能框架和软件开发方法。项目归入 AI 应用、效率工具，主要使用 Shell，今日新增 541 Star，累计获得 346,294 Star。",
+      "zh_tagline": "Shannon 是一个用于 Web 应用程序和 API 的 AI 渗透测试人员",
+      "zh_summary": "Shannon 是一个用于 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。项目归入 AI 应用、效率工具，主要使用 TypeScript，今日新增 207 Star，累计获得 56,113 Star。",
       "highlights": [
-        "今日新增 541 Star，累计 346,294 Star · 30,679 Fork",
-        "核心方向：ai、brainstorming、coding、obra"
+        "今日新增 207 Star，累计 56,113 Star · 6,624 Fork",
+        "核心方向：ai-penetration-testing、ai-security、api-security、appsec"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "soxoj/maigret",
+      "owner": "soxoj",
+      "name": "maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description_raw": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars_total": 43139,
+      "forks": 3587,
+      "stars_today": 152,
+      "stars_week": 0,
+      "topics": [
+        "cli",
+        "cybersecurity",
+        "identification",
+        "information-gathering",
+        "infosec",
+        "investigation",
+        "open-source",
+        "osint",
+        "osint-framework",
+        "osint-python",
+        "pentesting",
+        "python",
+        "python3",
+        "reconnaissance",
+        "redteam",
+        "scraping",
+        "sherlock",
+        "social-network",
+        "socmint",
+        "username"
+      ],
+      "categories": [
+        "基础设施",
+        "开发框架"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": false,
+      "focus_match": false,
+      "zh_tagline": "🕵️‍♂️ 从 30K 网站按用户名收集某人的档案",
+      "zh_summary": "🕵️‍♂️ 从 30K 网站按用户名收集某人的档案。项目归入 基础设施、开发框架，主要使用 Python，今日新增 152 Star，累计获得 43,139 Star。",
+      "highlights": [
+        "今日新增 152 Star，累计 43,139 Star · 3,587 Fork",
+        "核心方向：cli、cybersecurity、identification、information-gathering"
+      ],
+      "suitable_for": "关注底层引擎、容器沙箱、高性能推理与架构选型的技术团队",
       "summary_mode": "auto_zh",
       "rank": 4
     },
     {
-      "full_name": "firecrawl/firecrawl",
-      "owner": "firecrawl",
-      "name": "firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "description_raw": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "language": "TypeScript",
-      "stars_total": 226684,
-      "forks": 11821,
-      "stars_today": 515,
+      "full_name": "hatchet-dev/hatchet",
+      "owner": "hatchet-dev",
+      "name": "hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description_raw": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars_total": 8847,
+      "forks": 603,
+      "stars_today": 35,
       "stars_week": 0,
       "topics": [
-        "ai",
-        "ai-agents",
-        "ai-crawler",
-        "ai-scraping",
-        "ai-search",
-        "crawler",
-        "data-extraction",
-        "html-to-markdown",
-        "llm",
-        "markdown",
-        "scraper",
-        "scraping",
-        "web-crawler",
-        "web-data",
-        "web-data-extraction",
-        "web-scraper",
-        "web-scraping",
-        "web-search",
-        "webscraping"
+        "concurrency",
+        "dag",
+        "distributed",
+        "distributed-systems",
+        "durable-execution",
+        "event-driven",
+        "fastapi",
+        "golang",
+        "nodejs",
+        "python",
+        "queue",
+        "typescript",
+        "workflow-engine"
       ],
       "categories": [
         "AI 应用",
-        "基础设施"
+        "效率工具"
       ],
       "is_ai_app": true,
-      "is_efficiency_tool": false,
+      "is_efficiency_tool": true,
       "focus_match": true,
-      "zh_tagline": "Firecrawl是让您的agents变得更智能的知识基础设施",
-      "zh_summary": "Firecrawl是让您的agents变得更智能的知识基础设施。它将您的agents连接到网络，并连接到我们的万物图书馆Alexandria。项目归入 AI 应用、基础设施，主要使用 TypeScript，今日新增 515 Star，累计获得 226,684 Star。",
+      "zh_tagline": "🪓 用于后台任务、AI agents 和持久工作流程的编排引擎",
+      "zh_summary": "🪓 用于后台任务、AI agents 和持久工作流程的编排引擎。项目归入 AI 应用、效率工具，主要使用 Go，今日新增 35 Star，累计获得 8,847 Star。",
       "highlights": [
-        "今日新增 515 Star，累计 226,684 Star · 11,821 Fork",
-        "核心方向：ai、ai-agents、ai-crawler、ai-scraping"
+        "今日新增 35 Star，累计 8,847 Star · 603 Fork",
+        "核心方向：concurrency、dag、distributed、distributed-systems"
       ],
       "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
       "summary_mode": "auto_zh",
       "rank": 5
     }
   ],
-  "focus_top5": [
-    {
-      "full_name": "coreyhaines31/marketingskills",
-      "owner": "coreyhaines31",
-      "name": "marketingskills",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "description_raw": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "language": "JavaScript",
-      "stars_total": 70139,
-      "forks": 10500,
-      "stars_today": 313,
-      "stars_week": 0,
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-seo",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "content-marketing",
-        "conversion-rate-optimization",
-        "copywriting",
-        "cursor",
-        "email-marketing",
-        "generative-engine-optimization",
-        "growth-marketing",
-        "marketing",
-        "marketing-automation",
-        "saas-marketing",
-        "seo",
-        "skill-md"
-      ],
-      "categories": [
-        "AI 应用",
-        "效率工具"
-      ],
-      "is_ai_app": true,
-      "is_efficiency_tool": true,
-      "focus_match": true,
-      "zh_tagline": "适用于Claude Code和AI agents的营销技能。CRO、文案撰写、SEO、分析和增长工程。",
-      "zh_summary": "适用于Claude Code和AI agents的营销技能。CRO、文案撰写、SEO、分析和增长工程。项目归入 AI 应用、效率工具，主要使用 JavaScript，今日新增 313 Star，累计获得 70,139 Star。",
-      "highlights": [
-        "今日新增 313 Star，累计 70,139 Star · 10,500 Fork",
-        "核心方向：agent-skills、ai-agents、ai-seo、claude"
-      ],
-      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
-      "summary_mode": "auto_zh",
-      "rank": 1
-    }
-  ],
+  "focus_top5": [],
   "repeating_hot": [
     {
-      "full_name": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars_today": 2326,
-      "stars_total": 15157,
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "stars_today": 1774,
+      "stars_total": 8112,
       "categories": [
-        "AI 应用",
-        "效率工具"
+        "开源项目"
       ],
-      "streak_days": 4
-    },
-    {
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars_today": 2052,
-      "stars_total": 32466,
-      "categories": [
-        "AI 应用",
-        "安全运维"
-      ],
-      "streak_days": 3
+      "streak_days": 2
     },
     {
       "full_name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars_today": 1689,
-      "stars_total": 362773,
+      "stars_today": 1489,
+      "stars_total": 363856,
       "categories": [
         "AI 应用",
         "效率工具"
       ],
-      "streak_days": 2
+      "streak_days": 3
     },
     {
-      "full_name": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "stars_today": 1065,
-      "stars_total": 134268,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "stars_today": 1260,
+      "stars_total": 16201,
       "categories": [
         "AI 应用",
         "效率工具"
       ],
+      "streak_days": 5
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars_today": 1189,
+      "stars_total": 227602,
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
       "streak_days": 2
     },
     {
-      "full_name": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "stars_today": 1024,
-      "stars_total": 5814,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "stars_today": 968,
+      "stars_total": 90773,
       "categories": [
         "AI 应用"
       ],
-      "streak_days": 3
+      "streak_days": 2
     }
   ]
 }

@@ -1,7 +1,14 @@
 {
-  "latest_date": "2026-12-31",
-  "updated_at": "2026-12-31T15:00:52.817679+08:00",
+  "latest_date": "2027-01-01",
+  "updated_at": "2027-01-01T15:26:15.285244+08:00",
   "dates": [
+    {
+      "date": "2027-01-01",
+      "overall_top1": "bytedance/deer-flow",
+      "top1_stars_today": 376,
+      "focus_in_overall": 3,
+      "file": "daily/2027-01-01.json"
+    },
     {
       "date": "2026-12-31",
       "overall_top1": "cursor/plugins",
