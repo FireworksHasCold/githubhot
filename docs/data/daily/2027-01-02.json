@@ -1,0 +1,374 @@
+{
+  "edition": "daily",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:54:51.844046+08:00",
+  "source": "github_trending",
+  "summary_mode": "auto_zh",
+  "stats": {
+    "trending_pool_size": 15,
+    "overall_count": 5,
+    "focus_count": 2,
+    "focus_in_overall": 5,
+    "cooldown_days": 7,
+    "filtered_recent_count": 7,
+    "repeating_hot_count": 5
+  },
+  "overall_top5": [
+    {
+      "full_name": "DavidHDev/react-bits",
+      "owner": "DavidHDev",
+      "name": "react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description_raw": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "stars_total": 56937,
+      "forks": 2969,
+      "stars_today": 397,
+      "stars_week": 0,
+      "topics": [
+        "3d",
+        "animations",
+        "component-library",
+        "components",
+        "components-library",
+        "components-react",
+        "css-animations",
+        "javascript",
+        "react",
+        "react-components",
+        "reactjs",
+        "tailwind",
+        "tailwindcss",
+        "ui-components",
+        "ui-library",
+        "web"
+      ],
+      "categories": [
+        "AI 应用",
+        "前端界面"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "最大的动画、交互式和可定制 React 和 Next.js 组件开源库，用于构建出色的 Web 产品和体验",
+      "zh_summary": "最大的动画、交互式和可定制 React 和 Next.js 组件开源库，用于构建出色的 Web 产品和体验。专为人类和 AI agents 打造。项目归入 AI 应用、前端界面，主要使用 JavaScript，今日新增 397 Star，累计获得 56,937 Star。",
+      "highlights": [
+        "今日新增 397 Star，累计 56,937 Star · 2,969 Fork",
+        "核心方向：3d、animations、component-library、components"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description_raw": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars_total": 86698,
+      "forks": 8139,
+      "stars_today": 200,
+      "stars_week": 0,
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "categories": [
+        "AI 应用",
+        "前端界面"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "在本地运行和训练 LLMs 和扩散模型",
+      "zh_summary": "在本地运行和训练 LLMs 和扩散模型。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。项目归入 AI 应用、前端界面，主要使用 Python，今日新增 200 Star，累计获得 86,698 Star。",
+      "highlights": [
+        "今日新增 200 Star，累计 86,698 Star · 8,139 Fork",
+        "核心方向：agent、ai、chatgpt、deepseek"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    },
+    {
+      "full_name": "huggingface/speech-to-speech",
+      "owner": "huggingface",
+      "name": "speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description_raw": "Build voice agents with open-source models",
+      "language": "Python",
+      "stars_total": 14888,
+      "forks": 1821,
+      "stars_today": 195,
+      "stars_week": 0,
+      "topics": [
+        "ai",
+        "assistant",
+        "language-model",
+        "machine-learning",
+        "python",
+        "speech",
+        "speech-synthesis",
+        "speech-to-text",
+        "speech-translation"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "使用开源模型构建语音 agents",
+      "zh_summary": "使用开源模型构建语音 agents。项目归入 AI 应用、效率工具，主要使用 Python，今日新增 195 Star，累计获得 14,888 Star。",
+      "highlights": [
+        "今日新增 195 Star，累计 14,888 Star · 1,821 Fork",
+        "核心方向：ai、assistant、language-model、machine-learning"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 3
+    },
+    {
+      "full_name": "NVIDIA/SkillEvaluator",
+      "owner": "NVIDIA",
+      "name": "SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description_raw": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "stars_total": 6052,
+      "forks": 531,
+      "stars_today": 177,
+      "stars_week": 0,
+      "topics": [
+        "agent-evaluation",
+        "agent-plugins",
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "benchmark",
+        "ci-templates",
+        "claude-code",
+        "codex",
+        "evaluation",
+        "github-actions",
+        "harbor-framework",
+        "harness",
+        "plugin",
+        "plugin-evaluation",
+        "security-scanner",
+        "skill-evaluation",
+        "skill-evaluator",
+        "skills"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "用于评估 AI agent 技能和插件的多层框架，包括质量门、安全扫描、线束兼容性检查、语义重叠检测、综合评…",
+      "zh_summary": "用于评估 AI agent 技能和插件的多层框架，包括质量门、安全扫描、线束兼容性检查、语义重叠检测、综合评估数据集生成以及衡量技能如何影响 agent 行为的实时 agent 评估。提供可重用的 CI 模板，将每次检查带到任何存储库。项目归入 AI 应用、效率工具，主要使用 Python，今日新增 177 Star，累计获得 6,052 Star。",
+      "highlights": [
+        "今日新增 177 Star，累计 6,052 Star · 531 Fork",
+        "核心方向：agent-evaluation、agent-plugins、agent-security、agent-skills"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 4
+    },
+    {
+      "full_name": "LadybirdBrowser/ladybird",
+      "owner": "LadybirdBrowser",
+      "name": "ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description_raw": "Truly independent web browser",
+      "language": "Rust",
+      "stars_total": 73711,
+      "forks": 3566,
+      "stars_today": 161,
+      "stars_week": 0,
+      "topics": [
+        "browser",
+        "browser-engine"
+      ],
+      "categories": [
+        "效率工具",
+        "基础设施"
+      ],
+      "is_ai_app": false,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "真正独立的网络浏览器",
+      "zh_summary": "真正独立的网络浏览器。项目归入 效率工具、基础设施，主要使用 Rust，今日新增 161 Star，累计获得 73,711 Star。",
+      "highlights": [
+        "今日新增 161 Star，累计 73,711 Star · 3,566 Fork",
+        "核心方向：browser、browser-engine"
+      ],
+      "suitable_for": "追求高频提效、自动化工作流与顺手工具的开发者和效率控",
+      "summary_mode": "auto_zh",
+      "rank": 5
+    }
+  ],
+  "focus_top5": [
+    {
+      "full_name": "t8y2/motty",
+      "owner": "t8y2",
+      "name": "motty",
+      "url": "https://github.com/t8y2/motty",
+      "description_raw": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "stars_total": 7090,
+      "forks": 642,
+      "stars_today": 124,
+      "stars_week": 0,
+      "topics": [
+        "ai-assistant",
+        "docker",
+        "golang",
+        "homelab",
+        "nas",
+        "native",
+        "port-forwarding",
+        "rdp",
+        "self-hosted",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "terminal",
+        "viva",
+        "vnc",
+        "web-terminal"
+      ],
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": true,
+      "focus_match": true,
+      "zh_tagline": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 在一个本机窗口中",
+      "zh_summary": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 在一个本机窗口中 - Viva 上的桌面应用程序，无 Web 视图。也可以通过 Docker 在浏览器中运行。项目归入 AI 应用、效率工具，主要使用 Go，今日新增 124 Star，累计获得 7,090 Star。",
+      "highlights": [
+        "今日新增 124 Star，累计 7,090 Star · 642 Fork",
+        "核心方向：ai-assistant、docker、golang、homelab"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 1
+    },
+    {
+      "full_name": "AlexsJones/llmfit",
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description_raw": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars_total": 42578,
+      "forks": 2816,
+      "stars_today": 45,
+      "stars_week": 0,
+      "topics": [
+        "gguf",
+        "llm",
+        "localai",
+        "mlx",
+        "skill",
+        "unsloth"
+      ],
+      "categories": [
+        "AI 应用"
+      ],
+      "is_ai_app": true,
+      "is_efficiency_tool": false,
+      "focus_match": true,
+      "zh_tagline": "数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。",
+      "zh_summary": "数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。项目归入 AI 应用，主要使用 Rust，今日新增 45 Star，累计获得 42,578 Star。",
+      "highlights": [
+        "今日新增 45 Star，累计 42,578 Star · 2,816 Fork",
+        "核心方向：gguf、llm、localai、mlx"
+      ],
+      "suitable_for": "探索 AI 应用落地、Agent 工作流与大模型工程的开发者",
+      "summary_mode": "auto_zh",
+      "rank": 2
+    }
+  ],
+  "repeating_hot": [
+    {
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "stars_today": 1564,
+      "stars_total": 10012,
+      "categories": [
+        "开源项目"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars_today": 1051,
+      "stars_total": 365209,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 4
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars_today": 909,
+      "stars_total": 228616,
+      "categories": [
+        "AI 应用",
+        "基础设施"
+      ],
+      "streak_days": 3
+    },
+    {
+      "full_name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "stars_today": 684,
+      "stars_total": 43944,
+      "categories": [
+        "基础设施",
+        "开发框架"
+      ],
+      "streak_days": 2
+    },
+    {
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "stars_today": 444,
+      "stars_total": 56570,
+      "categories": [
+        "AI 应用",
+        "效率工具"
+      ],
+      "streak_days": 2
+    }
+  ]
+}
